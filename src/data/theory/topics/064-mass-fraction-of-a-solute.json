@@ -1,0 +1,52 @@
+{
+	"n": 64,
+	"slug": "064-mass-fraction-of-a-solute",
+	"title": {
+		"en": "Mass fraction of a solute",
+		"ua": "Масова частка розчиненої речовини"
+	},
+	"short": {
+		"en": "The mass fraction of a solute shows what part of the mass of a solution is the dissolved substance. To find it, divide the mass of the solute by the mass of the whole solution. It is written as a part of one or as a percentage. For example, 100 g of a 5% sugar solution contain 5 g of sugar and 95 g of water. The mass of the solution is always the sum of the masses of the solute and the solvent.",
+		"ua": "Масова частка розчиненої речовини показує, яку частину маси розчину становить ця речовина. Щоб її знайти, масу розчиненої речовини ділять на масу всього розчину. Записують її часткою від одиниці або у відсотках. Наприклад, у 100 г розчину цукру з масовою часткою 5% є 5 г цукру та 95 г води. Маса розчину завжди дорівнює сумі мас розчиненої речовини та розчинника."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The properties of a solution depend on how much substance is dissolved in it. In medicine a 0.9% solution of sodium chloride is used, table vinegar is a dilute solution of ethanoic (acetic) acid, and brine for pickling is prepared with a certain share of salt. Words such as “strong” or “weak” solution are not exact. The mass fraction gives a number, so you can calculate how much substance and water to weigh out to prepare the solution you need, and check how its composition changes after adding water or evaporating it.",
+			"rules": "A solution consists of a solvent and a solute. In school tasks the solvent is usually water. The mass fraction of a solute is the ratio of its mass to the mass of the solution. It is denoted by w and calculated by the formula w = m(solute) : m(solution). The result is a number from 0 to 1, and to express it as a percentage you multiply it by 100%. The mass of the solution equals the mass of the solute plus the mass of the solvent: m(solution) = m(solute) + m(solvent).",
+			"method": "The three masses are linked: m(solute) = w · m(solution), m(solution) = m(solute) : w, m(solvent) = m(solution) − m(solute). In calculations a percentage is turned into a part of one: 15% is 0.15. The density of water is taken as 1 g/mL, so 200 mL of water have a mass of 200 g. When water is added or evaporated, the mass of the solute does not change if nothing crystallizes. When two solutions of the same substance are mixed, the masses of the solutions are added and the masses of the solute are added.",
+			"example": "First write down what is given and decide which mass each number describes: the solute, the solvent or the solution. Then find the mass of the solute, because it is the key to most tasks. For dilution or evaporation find the new mass of the solution and divide the same mass of solute by it. For mixing, add the masses of the solute from both solutions and divide by the total mass. At the end check common sense: dilution must lower the mass fraction, and evaporation must raise it.",
+			"mistakes": "Problem 1: 30 g of salt were dissolved in 170 g of water. Find the mass fraction of salt. Solution: m(solution) = 30 + 170 = 200 g; w = 30 : 200 = 0.15, or 15%. Problem 2: how much water must be added to 200 g of a 15% salt solution to get a 10% solution? Solution: m(salt) = 0.15 · 200 = 30 g; the new mass of the solution is 30 : 0.1 = 300 g; water to add: 300 − 200 = 100 g. Check: 30 : 300 = 0.1. Try it: what mass of sugar is in 250 g of a 12% solution? (Answer: 30 g.)",
+			"practice": "The first mistake is dividing the mass of the solute by the mass of water instead of the mass of the solution. The second is putting a percentage into the formula as a whole number and forgetting to divide it by 100%. The third is averaging the two mass fractions when solutions are mixed: this works only if the solutions have equal masses. Also remember that volume in milliliters equals mass in grams only for water, taken with a density of 1 g/mL. For other liquids the density is needed.",
+			"related": "Mass fraction of an element (#30); Mixtures and separation methods (#17); Electrolytic dissociation (#71)"
+		},
+		"ua": {
+			"idea": "Властивості розчину залежать від того, скільки речовини в ньому розчинено. У медицині застосовують розчин натрій хлориду з масовою часткою 0,9%, столовий оцет є розбавленим розчином етанової (оцтової) кислоти, а розсіл для соління готують із певним умістом солі. Слова «міцний» чи «слабкий» розчин неточні. Масова частка дає число, тож можна обчислити, скільки речовини та води відважити для потрібного розчину, і перевірити, як зміниться його склад після доливання води чи випарювання.",
+			"rules": "Розчин складається з розчинника та розчиненої речовини. У шкільних задачах розчинником зазвичай є вода. Масовою часткою розчиненої речовини називають відношення її маси до маси розчину. Позначають її буквою w і обчислюють за формулою w = m(речовини) : m(розчину). Дістають число від 0 до 1, а щоб подати його у відсотках, множать на 100%. Маса розчину дорівнює сумі мас розчиненої речовини та розчинника: m(розчину) = m(речовини) + m(розчинника).",
+			"method": "Три маси пов’язані між собою: m(речовини) = w · m(розчину), m(розчину) = m(речовини) : w, m(розчинника) = m(розчину) − m(речовини). Під час обчислень відсотки переводять у частку від одиниці: 15% це 0,15. Густину води беруть 1 г/мл, тому 200 мл води мають масу 200 г. Коли воду доливають або випаровують, маса розчиненої речовини не змінюється, якщо вона не кристалізується. Коли змішують два розчини тієї самої речовини, додають маси розчинів і додають маси розчиненої речовини.",
+			"example": "Спочатку запишіть, що дано, і визначте, чого стосується кожна маса: речовини, розчинника чи розчину. Потім знайдіть масу розчиненої речовини, бо вона є ключем до більшості задач. Для розбавляння чи випарювання знайдіть нову масу розчину та поділіть на неї ту саму масу речовини. Для змішування додайте маси речовини з обох розчинів і поділіть на загальну масу. Наприкінці перевірте здоровий глузд: розбавляння зменшує масову частку, а випарювання збільшує.",
+			"mistakes": "Задача 1: 30 г солі розчинили у 170 г води. Знайдіть масову частку солі. Розв’язання: m(розчину) = 30 + 170 = 200 г; w = 30 : 200 = 0,15, тобто 15%. Задача 2: скільки води треба долити до 200 г розчину солі з масовою часткою 15%, щоб дістати 10-відсотковий розчин? Розв’язання: m(солі) = 0,15 · 200 = 30 г; нова маса розчину 30 : 0,1 = 300 г; долити треба 300 − 200 = 100 г води. Перевірка: 30 : 300 = 0,1. Спробуйте самі: яка маса цукру є у 250 г розчину з масовою часткою 12%? (Відповідь: 30 г.)",
+			"practice": "Перша помилка: ділити масу речовини на масу води, а не на масу розчину. Друга: підставляти відсотки у формулу цілим числом і забувати поділити їх на 100%. Третя: під час змішування брати середнє двох масових часток, хоча це правильно лише тоді, коли маси розчинів рівні. Пам’ятайте також, що об’єм у мілілітрах чисельно дорівнює масі в грамах тільки для води з густиною 1 г/мл. Для інших рідин потрібно знати густину.",
+			"related": "Масова частка елемента у сполуці (#30); Суміші та способи їх розділення (#17); Електролітична дисоціація (#71)"
+		}
+	}
+}

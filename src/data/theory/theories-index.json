@@ -1,0 +1,242 @@
+[
+	{
+		"n": 10,
+		"slug": "010-simple-and-compound-substances-metals-and-non-metals",
+		"title": {
+			"en": "Simple and compound substances, metals and non-metals",
+			"ua": "Прості та складні речовини, метали й неметали"
+		}
+	},
+	{
+		"n": 12,
+		"slug": "012-chemical-formulas-and-valency",
+		"title": {
+			"en": "Chemical formulas and valency",
+			"ua": "Хімічна формула і валентність"
+		}
+	},
+	{
+		"n": 17,
+		"slug": "017-mixtures-and-separation-methods",
+		"title": {
+			"en": "Mixtures and separation methods",
+			"ua": "Суміші та способи їх розділення"
+		}
+	},
+	{
+		"n": 26,
+		"slug": "026-conservation-of-mass-and-balancing-equations",
+		"title": {
+			"en": "Conservation of mass and balancing equations",
+			"ua": "Закон збереження маси та хімічні рівняння"
+		}
+	},
+	{
+		"n": 29,
+		"slug": "029-relative-atomic-and-molecular-mass",
+		"title": {
+			"en": "Relative atomic and molecular mass",
+			"ua": "Відносна атомна та молекулярна маса"
+		}
+	},
+	{
+		"n": 30,
+		"slug": "030-mass-fraction-of-an-element",
+		"title": {
+			"en": "Mass fraction of an element",
+			"ua": "Масова частка елемента у сполуці"
+		}
+	},
+	{
+		"n": 31,
+		"slug": "031-amount-of-substance-and-molar-mass",
+		"title": {
+			"en": "Amount of substance and molar mass",
+			"ua": "Кількість речовини та молярна маса"
+		}
+	},
+	{
+		"n": 33,
+		"slug": "033-avogadros-law-and-molar-volume",
+		"title": {
+			"en": "Avogadro's law and molar volume",
+			"ua": "Закон Авогадро та молярний об’єм газів"
+		}
+	},
+	{
+		"n": 39,
+		"slug": "039-oxygen",
+		"title": {
+			"en": "Oxygen",
+			"ua": "Кисень"
+		}
+	},
+	{
+		"n": 48,
+		"slug": "048-atomic-composition-nuclides-and-isotopes",
+		"title": {
+			"en": "Atomic composition, nuclides and isotopes",
+			"ua": "Склад атома, нукліди та ізотопи"
+		}
+	},
+	{
+		"n": 49,
+		"slug": "049-electron-configurations",
+		"title": {
+			"en": "Electron configurations",
+			"ua": "Електронна будова атомів"
+		}
+	},
+	{
+		"n": 51,
+		"slug": "051-the-periodic-law-and-table",
+		"title": {
+			"en": "The periodic law and table",
+			"ua": "Періодичний закон і періодична система"
+		}
+	},
+	{
+		"n": 54,
+		"slug": "054-oxidation-numbers",
+		"title": {
+			"en": "Oxidation numbers",
+			"ua": "Ступінь окиснення"
+		}
+	},
+	{
+		"n": 56,
+		"slug": "056-covalent-bonding",
+		"title": {
+			"en": "Covalent bonding",
+			"ua": "Ковалентний зв’язок"
+		}
+	},
+	{
+		"n": 58,
+		"slug": "058-ionic-bonding",
+		"title": {
+			"en": "Ionic bonding",
+			"ua": "Йонний зв’язок"
+		}
+	},
+	{
+		"n": 64,
+		"slug": "064-mass-fraction-of-a-solute",
+		"title": {
+			"en": "Mass fraction of a solute",
+			"ua": "Масова частка розчиненої речовини"
+		}
+	},
+	{
+		"n": 71,
+		"slug": "071-electrolytic-dissociation",
+		"title": {
+			"en": "Electrolytic dissociation",
+			"ua": "Електролітична дисоціація"
+		}
+	},
+	{
+		"n": 75,
+		"slug": "075-ion-exchange-reactions",
+		"title": {
+			"en": "Ion exchange reactions",
+			"ua": "Реакції йонного обміну"
+		}
+	},
+	{
+		"n": 80,
+		"slug": "080-oxides",
+		"title": {
+			"en": "Oxides",
+			"ua": "Оксиди"
+		}
+	},
+	{
+		"n": 82,
+		"slug": "082-bases",
+		"title": {
+			"en": "Bases",
+			"ua": "Основи"
+		}
+	},
+	{
+		"n": 84,
+		"slug": "084-acids",
+		"title": {
+			"en": "Acids",
+			"ua": "Кислоти"
+		}
+	},
+	{
+		"n": 88,
+		"slug": "088-salts",
+		"title": {
+			"en": "Salts",
+			"ua": "Солі"
+		}
+	},
+	{
+		"n": 92,
+		"slug": "092-calculations-with-reaction-equations",
+		"title": {
+			"en": "Calculations with reaction equations",
+			"ua": "Обчислення за хімічними рівняннями"
+		}
+	},
+	{
+		"n": 100,
+		"slug": "100-structure-theory-and-isomerism",
+		"title": {
+			"en": "Structure theory and isomerism",
+			"ua": "Теорія будови органічних сполук та ізомерія"
+		}
+	},
+	{
+		"n": 106,
+		"slug": "106-alkanes",
+		"title": {
+			"en": "Alkanes",
+			"ua": "Алкани"
+		}
+	},
+	{
+		"n": 110,
+		"slug": "110-alkenes",
+		"title": {
+			"en": "Alkenes",
+			"ua": "Алкени"
+		}
+	},
+	{
+		"n": 118,
+		"slug": "118-saturated-monohydric-alcohols",
+		"title": {
+			"en": "Saturated monohydric alcohols",
+			"ua": "Насичені одноатомні спирти"
+		}
+	},
+	{
+		"n": 126,
+		"slug": "126-carboxylic-acids",
+		"title": {
+			"en": "Carboxylic acids",
+			"ua": "Карбонові кислоти"
+		}
+	},
+	{
+		"n": 146,
+		"slug": "146-oxidising-and-reducing-agents",
+		"title": {
+			"en": "Oxidising and reducing agents",
+			"ua": "Окисники та відновники"
+		}
+	},
+	{
+		"n": 164,
+		"slug": "164-metals-and-the-activity-series",
+		"title": {
+			"en": "Metals and the activity series",
+			"ua": "Метали та ряд активності"
+		}
+	}
+]

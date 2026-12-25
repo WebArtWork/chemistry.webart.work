@@ -1,0 +1,52 @@
+{
+	"n": 17,
+	"slug": "017-mixtures-and-separation-methods",
+	"title": {
+		"en": "Mixtures and separation methods",
+		"ua": "Суміші та способи їх розділення"
+	},
+	"short": {
+		"en": "A mixture consists of several substances that are not chemically bonded, so each keeps its own properties. Mixtures are homogeneous, like salt dissolved in water, or heterogeneous, like sand in water. They are separated by physical methods: settling, filtration, evaporation and distillation. For example, sand is removed from water with filter paper, and salt is recovered from its solution by evaporating the water.",
+		"ua": "Суміш складається з кількох речовин, не сполучених хімічно, тому кожна зберігає свої властивості. Суміші бувають однорідними, як розчин солі у воді, та неоднорідними, як пісок у воді. Їх розділяють фізичними способами: відстоюванням, фільтруванням, випарюванням і дистиляцією. Наприклад, пісок відокремлюють від води фільтрувальним папером, а сіль добувають із розчину, випаривши воду."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Pure substances are rare in nature. Air, sea water, soil and ores are all mixtures. People have to get drinking water, table salt, fuels and metals from them. To do this they use differences in the properties of the components. The same methods work in a school laboratory and in water treatment plants, salt works and oil refineries.",
+			"rules": "In a mixture the substances are only mixed, their ratio can be any, and no new substance appears. In a homogeneous mixture the particles of the components cannot be seen even with a microscope, and every part has the same composition: a sugar solution, air. In a heterogeneous mixture the components can be seen with the eye or a microscope: chalk in water, oil on water, granite. Separation does not change the substances themselves, so these are physical processes.",
+			"method": "Settling uses different density: heavy insoluble particles sink, and two liquids that do not dissolve in each other form layers, which are parted with a separating funnel. Filtration uses particle size: the solid stays on the filter, and the liquid that passes through is the filtrate. Evaporation removes the liquid and leaves the dissolved solid. Distillation uses different boiling points: the liquid turns into vapor, the vapor is cooled in a condenser and becomes liquid again, called the distillate. Ethanol boils at about 78 °C, water at 100 °C at normal pressure. A magnet separates iron filings from other powders. A suspension is a heterogeneous mixture of solid particles in a liquid, and an emulsion is a mixture of droplets of one liquid in another. A pure substance has fixed boiling and melting points: at normal pressure pure water boils at 100 °C and freezes at 0 °C, while salt water boils at a higher temperature and freezes at a lower one.",
+			"example": "First decide whether the mixture is homogeneous or heterogeneous. Then name the property in which the components differ: solubility, density, particle size, boiling point or attraction to a magnet. Choose the method that uses this property. If there are three components, make a chain of steps and say what you get after each one. Check what you want to keep: evaporation saves the salt but loses the water, distillation saves both. For example, chalk practically does not dissolve in water and its particles do not pass through a filter, so this mixture is separated by settling or filtration.",
+			"mistakes": "Task: separate a mixture of table salt, sand and iron filings. Solution: first pull out the iron with a magnet. Add water to the rest and stir: salt dissolves, sand does not. Filter the mixture: sand stays on the paper, the salt solution passes through. Evaporate the water from the filtrate and salt remains. Try it: which method gives clean water from sea water? (Answer: distillation.)",
+			"practice": "A real separation is rarely perfect, so a step is sometimes repeated, for example the sand is washed. Some mixtures of liquids cannot be fully separated by simple distillation. First mistake: trying to filter a dissolved substance: salt passes through the filter with water. Second mistake: confusing evaporation with distillation and expecting to collect water after simple evaporation. Third mistake: calling a solution a pure substance because it looks uniform. A solution is a mixture. When evaporating in class, heating is stopped while a little liquid is still left, so that the substance does not spatter.",
+			"related": "Simple and compound substances, metals and non-metals (#10); Mass fraction of a solute (#64)"
+		},
+		"ua": {
+			"idea": "Чисті речовини рідко трапляються в природі. Повітря, морська вода, ґрунт і руди є сумішами. Людям треба добувати з них питну воду, кухонну сіль, пальне та метали. Для цього використовують відмінності у властивостях складників. Ті самі способи працюють у шкільній лабораторії, на водоочисних станціях, соляних промислах і нафтопереробних заводах.",
+			"rules": "У суміші речовини лише перемішані, їхнє співвідношення може бути будь-яким, а нова речовина не утворюється. В однорідній суміші частинки складників не видно навіть у мікроскоп, і кожна її частина має той самий склад: розчин цукру, повітря. У неоднорідній суміші складники можна побачити оком або в мікроскоп: крейда у воді, олія на воді, граніт. Під час розділення самі речовини не змінюються, тому це фізичні процеси.",
+			"method": "Відстоювання ґрунтується на різній густині: важкі нерозчинні частинки осідають, а дві рідини, що не розчиняються одна в одній, утворюють шари, які розділяють ділильною лійкою. Фільтрування ґрунтується на різному розмірі частинок: тверда речовина лишається на фільтрі, а рідину, що пройшла крізь нього, називають фільтратом. Випарювання видаляє рідину й залишає розчинену тверду речовину. Дистиляція ґрунтується на різних температурах кипіння: рідину перетворюють на пару, пару охолоджують у холодильнику, і вона знову стає рідиною, яку називають дистилятом. Етанол кипить приблизно за 78 °C, а вода за нормального тиску за 100 °C. Магнітом відокремлюють залізні ошурки від інших порошків. Суспензія є неоднорідною сумішшю твердих частинок у рідині, а емульсія сумішшю крапельок однієї рідини в іншій. Чиста речовина має сталі температури кипіння та плавлення: чиста вода за нормального тиску кипить за 100 °C і замерзає за 0 °C, а солона вода кипить за вищої температури й замерзає за нижчої.",
+			"example": "Спочатку визначте, однорідна суміш чи неоднорідна. Потім назвіть властивість, за якою відрізняються складники: розчинність, густина, розмір частинок, температура кипіння чи притягання до магніту. Виберіть спосіб, який використовує цю властивість. Якщо складників три, складіть ланцюжок дій і назвіть, що отримаєте після кожної. Зважте, що треба зберегти: випарювання залишає сіль, але втрачає воду, а дистиляція дає змогу зібрати обидві речовини. Наприклад, крейда у воді практично не розчиняється, а її частинки не проходять крізь фільтр, тому таку суміш розділяють відстоюванням або фільтруванням.",
+			"mistakes": "Завдання: розділіть суміш кухонної солі, піску та залізних ошурків. Розв’язання: спочатку заберіть залізо магнітом. До решти додайте воду й перемішайте: сіль розчиниться, пісок ні. Профільтруйте суміш: пісок лишиться на папері, а розчин солі пройде крізь нього. Випаруйте воду з фільтрату, і залишиться сіль. Спробуйте самі: яким способом отримати чисту воду з морської? (Відповідь: дистиляцією.)",
+			"practice": "Справжнє розділення рідко буває ідеальним, тому дію інколи повторюють, наприклад промивають пісок. Деякі суміші рідин не можна повністю розділити простою дистиляцією. Перша помилка: намагатися відфільтрувати розчинену речовину: сіль проходить крізь фільтр разом із водою. Друга помилка: плутати випарювання з дистиляцією й чекати, що після простого випарювання вдасться зібрати воду. Третя помилка: вважати розчин чистою речовиною, бо він має однорідний вигляд. Розчин є сумішшю. Під час випарювання на уроці нагрівання припиняють, коли рідини лишається небагато, щоб речовина не розбризкувалася.",
+			"related": "Прості та складні речовини, метали й неметали (#10); Масова частка розчиненої речовини (#64)"
+		}
+	}
+}

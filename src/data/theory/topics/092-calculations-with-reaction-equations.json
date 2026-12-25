@@ -1,0 +1,52 @@
+{
+	"n": 92,
+	"slug": "092-calculations-with-reaction-equations",
+	"title": {
+		"en": "Calculations with reaction equations",
+		"ua": "Обчислення за хімічними рівняннями"
+	},
+	"short": {
+		"en": "The coefficients of a balanced equation show in what ratio of amounts of substance the reactants are used up and the products form. So from the mass or volume of one substance you can find another. For example, in 2H₂ + O₂ → 2H₂O, 2 mol of hydrogen need 1 mol of oxygen and give 2 mol of water. With 4 mol of hydrogen, you need 2 mol of oxygen and get 4 mol of water.",
+		"ua": "Коефіцієнти у збалансованому рівнянні показують, у якому співвідношенні кількостей речовини витрачаються реагенти й утворюються продукти. Тому за масою чи об’ємом однієї речовини можна знайти іншу. Наприклад, за рівнянням 2H₂ + O₂ → 2H₂O на 2 моль водню потрібен 1 моль кисню, а утворюється 2 моль води. Для 4 моль водню треба 2 моль кисню, і утвориться 4 моль води."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A chemist has to know how much of each substance to take and how much product to expect. A factory counts raw materials this way, and a laboratory chooses the right portions. Calculations with equations are one of the most frequent kinds of problems in school chemistry and on the exam. They join the skills of balancing equations, using moles and working with gas volumes.",
+			"rules": "Atoms do not vanish in a reaction, so substances react in fixed ratios. The coefficients give these ratios in amounts of substance (moles), not in grams. The amount of one substance is turned into the amount of another by multiplying by the ratio of their coefficients. Only after that is the answer turned back into mass or volume. For example, in 4P + 5O₂ → 2P₂O₅ the ratio P : O₂ is 4 : 5, so 0.4 mol of phosphorus needs 0.4 × 5 : 4 = 0.5 mol of oxygen.",
+			"method": "The amount of substance n is measured in moles. From mass: n = m : M, where M is the molar mass in g/mol. From gas volume at standard conditions: n = V : Vm, where the molar volume Vm = 22.4 L/mol. Back again: m = n × M and V = n × Vm. For gases measured under the same conditions, the volumes relate as the coefficients, so you may skip the moles. The molar volume applies only to gases, not to liquids or solids.",
+			"example": "Step one: write and balance the equation. Step two: write what is given and what you need above the formulas. Step three: find the amount of the known substance. Step four: use the coefficients to find the amount of the unknown substance. Step five: convert it into mass or volume. Finally check the units and whether the answer is sensible. You can also use a proportion: write the amounts from the equation under the formulas and the amounts from the task above them, then solve for the unknown x. Round only the final answer, and only if the task asks for it.",
+			"mistakes": "Problem 1: what mass of magnesium oxide forms when 4.8 g of magnesium burns? Equation: 2Mg + O₂ → 2MgO. Given m(Mg) = 4.8 g, find m(MgO). n(Mg) = 4.8 : 24 = 0.2 mol. The ratio Mg : MgO is 2 : 2, so n(MgO) = 0.2 mol. M(MgO) = 40 g/mol, m = 0.2 × 40 = 8 g. Answer: 8 g. Problem 2: what volume of hydrogen (standard conditions) is released when 13 g of zinc react with excess hydrochloric acid? Zn + 2HCl → ZnCl₂ + H₂↑. n(Zn) = 13 : 65 = 0.2 mol, n(H₂) = 0.2 mol, V = 0.2 × 22.4 = 4.48 L. Answer: 4.48 L. Try it: what volume of CO₂ (standard conditions) forms when 50 g of CaCO₃ decompose on heating, CaCO₃ → CaO + CO₂↑? (Answer: 11.2 L.)",
+			"practice": "Here the reactants are pure, one of them is taken in enough quantity, and the yield is complete; other cases need extra steps. The first common mistake is applying coefficients to grams: 2 g of hydrogen do not need 1 g of oxygen. The second is using an unbalanced equation, which spoils the ratio. The third is taking the atomic mass instead of the molar mass of the molecule: oxygen O₂ has M = 32 g/mol, hydrogen H₂ has M = 2 g/mol. Also do not use 22.4 L/mol for water, which is a liquid at standard conditions.",
+			"related": "Amount of substance and molar mass (#31); Avogadro's law and molar volume (#33); Conservation of mass and balancing equations (#26)"
+		},
+		"ua": {
+			"idea": "Хімікові треба знати, скільки якої речовини взяти та скільки продукту очікувати. Так на заводі розраховують сировину, а в лабораторії відмірюють порції. Обчислення за рівняннями є одним із найпоширеніших типів задач у шкільній хімії та на іспиті. Вони поєднують уміння складати рівняння, працювати з молями та з об’ємами газів.",
+			"rules": "Атоми в реакції не зникають, тому речовини реагують у сталих співвідношеннях. Коефіцієнти задають ці співвідношення в кількостях речовини (молях), а не в грамах. Кількість однієї речовини переводять у кількість іншої, помноживши на відношення їхніх коефіцієнтів. Лише після цього відповідь знову переводять у масу чи об’єм. Наприклад, у рівнянні 4P + 5O₂ → 2P₂O₅ співвідношення P : O₂ дорівнює 4 : 5, тому на 0,4 моль фосфору потрібно 0,4 × 5 : 4 = 0,5 моль кисню.",
+			"method": "Кількість речовини n вимірюють у молях. За масою: n = m : M, де M молярна маса в г/моль. За об’ємом газу за нормальних умов: n = V : Vm, де молярний об’єм Vm = 22,4 л/моль. У зворотному напрямку: m = n × M та V = n × Vm. Для газів, виміряних за однакових умов, об’єми відносяться як коефіцієнти, тому молі можна не рахувати. Молярний об’єм застосовують лише до газів, а не до рідин чи твердих речовин.",
+			"example": "Крок перший: запишіть рівняння та доберіть коефіцієнти. Крок другий: над формулами позначте, що дано і що треба знайти. Крок третій: знайдіть кількість речовини відомої сполуки. Крок четвертий: за коефіцієнтами знайдіть кількість речовини невідомої. Крок п’ятий: переведіть її в масу чи об’єм. Наприкінці перевірте одиниці та чи розумна відповідь. Можна також скласти пропорцію: під формулами записати кількості речовини за рівнянням, над формулами кількості за умовою, а потім знайти невідоме x. Округлюйте лише кінцеву відповідь і лише тоді, коли цього вимагає умова.",
+			"mistakes": "Задача 1: яка маса магній оксиду утвориться під час згоряння 4,8 г магнію? Рівняння: 2Mg + O₂ → 2MgO. Дано m(Mg) = 4,8 г, знайти m(MgO). n(Mg) = 4,8 : 24 = 0,2 моль. Співвідношення Mg : MgO дорівнює 2 : 2, тому n(MgO) = 0,2 моль. M(MgO) = 40 г/моль, m = 0,2 × 40 = 8 г. Відповідь: 8 г. Задача 2: який об’єм водню (н. у.) виділиться під час взаємодії 13 г цинку з надлишком хлоридної кислоти? Zn + 2HCl → ZnCl₂ + H₂↑. n(Zn) = 13 : 65 = 0,2 моль, n(H₂) = 0,2 моль, V = 0,2 × 22,4 = 4,48 л. Відповідь: 4,48 л. Спробуйте самі: який об’єм CO₂ (н. у.) утвориться під час розкладання 50 г CaCO₃ нагріванням, CaCO₃ → CaO + CO₂↑? (Відповідь: 11,2 л.)",
+			"practice": "Тут реагенти чисті, одного з них взято достатньо, а вихід продукту повний; інші випадки потребують додаткових дій. Перша типова помилка: застосовувати коефіцієнти до грамів, адже на 2 г водню не потрібен 1 г кисню. Друга: користуватися незбалансованим рівнянням, що псує співвідношення. Третя: брати атомну масу замість молярної маси молекули: кисень O₂ має M = 32 г/моль, водень H₂ має M = 2 г/моль. Також не застосовуйте 22,4 л/моль до води, яка за нормальних умов є рідиною.",
+			"related": "Кількість речовини та молярна маса (#31); Закон Авогадро та молярний об’єм газів (#33); Закон збереження маси та хімічні рівняння (#26)"
+		}
+	}
+}

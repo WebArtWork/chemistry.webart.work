@@ -1,0 +1,52 @@
+{
+	"n": 49,
+	"slug": "049-electron-configurations",
+	"title": {
+		"en": "Electron configurations",
+		"ua": "Електронна будова атомів"
+	},
+	"short": {
+		"en": "Electrons in an atom are arranged in energy levels, and the levels are divided into sublevels. The order of filling is shown by an electron configuration. For example, sodium has 11 electrons: 1s²2s²2p⁶3s¹. The first level holds 2 electrons, the second 8, and only 1 electron is on the outer level. These outer electrons mostly decide how an element behaves in chemical reactions.",
+		"ua": "Електрони в атомі розміщуються на енергетичних рівнях, а рівні поділяються на підрівні. Порядок їх заповнення показує електронна формула. Наприклад, у Натрію 11 електронів: 1s²2s²2p⁶3s¹. На першому рівні є 2 електрони, на другому 8, а на зовнішньому лише 1. Саме ці зовнішні електрони здебільшого визначають, як елемент поводиться в хімічних реакціях."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "An atom consists of a nucleus and electrons around it. Chemical reactions do not change the nucleus: the atoms give away, take or share electrons. So to understand why sodium reacts violently with water while neon reacts with nothing, you need to know how the electrons are arranged. The same knowledge explains the structure of the periodic table, the valency of elements and the formation of chemical bonds.",
+			"rules": "A neutral atom has as many electrons as protons, so their number equals the atomic number of the element. Electrons differ in energy. Those with similar energy form an energy level, also called an electron shell. A level is divided into sublevels, marked with the letters s, p, d and f. An electron first takes a free place with the lowest energy. Therefore the levels near the nucleus are filled first. The levels are numbered from the nucleus outward: 1, 2, 3, 4. The farther a level is, the higher the energy of its electrons and the weaker the nucleus holds them.",
+			"method": "An s sublevel holds up to 2 electrons, p up to 6, d up to 10, f up to 14. The first level has only the s sublevel, the second has s and p, the third has s, p and d. The largest number of electrons on a level is 2n², where n is the level number: 2, 8, 18, 32. The order of filling for the first 20 elements is 1s, 2s, 2p, 3s, 3p, 4s. The outer level holds no more than 8 electrons. The 4s sublevel is filled before 3d, so potassium and calcium already start the fourth level. Elements whose last electron goes to an s sublevel are called s-elements (for example, Sodium and Calcium), and to a p sublevel p-elements (from Boron to Neon and from Aluminium to Argon). The noble gases Neon and Argon have a complete outer level of 8 electrons, and Helium of 2.",
+			"example": "Find the atomic number in the periodic table: this is the number of electrons. Fill the sublevels in order until all electrons are used. The superscript shows how many electrons are on a sublevel. Check that the superscripts add up to the atomic number. The number of occupied levels equals the period number. For elements of the main subgroups the number of outer electrons equals the group number. Helium is an exception: it is in group VIII but has 2 electrons. In the record 3p⁴ the large digit 3 is the number of the level, the letter p is the sublevel, and the superscript 4 is the number of electrons on it.",
+			"mistakes": "Task: write the electron configuration of Phosphorus and find the number of outer electrons. Solution: the atomic number of Phosphorus is 15, so there are 15 electrons. Fill in order: 1s²2s²2p⁶3s²3p³. Check: 2 + 2 + 6 + 2 + 3 = 15. By levels this is 2, 8, 5. The outer third level has 5 electrons (3s²3p³), which matches group V, and three occupied levels match period 3. The last electrons fill the p sublevel, so Phosphorus is a p-element. Try it: write the configuration of Sulfur, number 16. (Answer: 1s²2s²2p⁶3s²3p⁴.)",
+			"practice": "These rules are enough for elements 1–20 in the ground state, that is, the state with the lowest energy. For heavier elements the order is more complex, and there are exceptions. The first common mistake is to put 8 electrons on a p sublevel: it holds only 6, and 8 is the sum of s and p. The second is to write potassium as 2, 8, 9 instead of 2, 8, 8, 1. The third is to confuse the period number with the number of outer electrons.",
+			"related": "Atomic composition, nuclides and isotopes (#48); The periodic law and table (#51); Covalent bonding (#56); Ionic bonding (#58)"
+		},
+		"ua": {
+			"idea": "Атом складається з ядра та електронів навколо нього. Під час хімічних реакцій ядро не змінюється: атоми віддають, приймають або усуспільнюють електрони. Тому, щоб зрозуміти, чому натрій бурхливо реагує з водою, а неон не реагує ні з чим, треба знати, як розміщені електрони. Ці самі знання пояснюють будову періодичної системи, валентність елементів і утворення хімічних зв’язків.",
+			"rules": "У нейтральному атомі електронів стільки ж, скільки протонів, тому їхня кількість дорівнює порядковому номеру елемента. Електрони мають різну енергію. Електрони з близькими значеннями енергії утворюють енергетичний рівень, який також називають електронним шаром. Рівень поділяється на підрівні, позначені літерами s, p, d і f. Електрон спочатку займає вільне місце з найменшою енергією. Тому першими заповнюються рівні, ближчі до ядра. Рівні нумерують від ядра назовні: 1, 2, 3, 4. Що далі рівень, то більша енергія його електронів і то слабше їх утримує ядро.",
+			"method": "На s-підрівні вміщується до 2 електронів, на p-підрівні до 6, на d до 10, на f до 14. Перший рівень має лише s-підрівень, другий s і p, третій s, p і d. Найбільша кількість електронів на рівні дорівнює 2n², де n є номером рівня: 2, 8, 18, 32. Порядок заповнення для перших 20 елементів: 1s, 2s, 2p, 3s, 3p, 4s. На зовнішньому рівні буває не більше 8 електронів. Підрівень 4s заповнюється раніше за 3d, тому Калій і Кальцій уже починають четвертий рівень. Елементи, в яких останній електрон потрапляє на s-підрівень, називають s-елементами (наприклад, Натрій і Кальцій), а на p-підрівень p-елементами (від Бору до Неону та від Алюмінію до Аргону). Інертні гази Неон та Аргон мають завершений зовнішній рівень із 8 електронів, а Гелій із 2.",
+			"example": "Знайдіть порядковий номер елемента в періодичній системі: це кількість електронів. Заповнюйте підрівні по черзі, доки не розмістите всі електрони. Верхній індекс показує, скільки електронів на підрівні. Перевірте, чи сума верхніх індексів дорівнює порядковому номеру. Кількість зайнятих рівнів дорівнює номеру періоду. В елементів головних підгруп кількість зовнішніх електронів дорівнює номеру групи. Гелій є винятком: він у VIII групі, але має 2 електрони. У записі 3p⁴ велика цифра 3 означає номер рівня, літера p підрівень, а верхній індекс 4 кількість електронів на ньому.",
+			"mistakes": "Завдання: складіть електронну формулу атома Фосфору та визначте кількість зовнішніх електронів. Розв’язання: порядковий номер Фосфору 15, отже електронів 15. Заповнюємо по черзі: 1s²2s²2p⁶3s²3p³. Перевірка: 2 + 2 + 6 + 2 + 3 = 15. За рівнями це 2, 8, 5. На зовнішньому третьому рівні 5 електронів (3s²3p³), що відповідає V групі, а три зайняті рівні відповідають 3 періоду. Останні електрони заповнюють p-підрівень, тому Фосфор є p-елементом. Спробуйте самі: складіть формулу Сульфуру, номер 16. (Відповідь: 1s²2s²2p⁶3s²3p⁴.)",
+			"practice": "Цих правил досить для елементів 1–20 в основному стані, тобто в стані з найменшою енергією. Для важчих елементів порядок складніший і є винятки. Перша типова помилка: записати на p-підрівень 8 електронів, хоча він вміщує лише 6, а 8 є сумою для s і p. Друга: записати для Калію 2, 8, 9 замість 2, 8, 8, 1. Третя: сплутати номер періоду з кількістю зовнішніх електронів.",
+			"related": "Склад атома, нукліди та ізотопи (#48); Періодичний закон і періодична система (#51); Ковалентний зв’язок (#56); Йонний зв’язок (#58)"
+		}
+	}
+}

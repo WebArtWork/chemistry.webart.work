@@ -1,0 +1,52 @@
+{
+	"n": 30,
+	"slug": "030-mass-fraction-of-an-element",
+	"title": {
+		"en": "Mass fraction of an element",
+		"ua": "Масова частка елемента у сполуці"
+	},
+	"short": {
+		"en": "The mass fraction of an element shows what part of the mass of a compound belongs to that element. It is found by dividing the mass of all the atoms of the element in the formula by the relative molecular (formula) mass of the substance. For example, in water H₂O, with a relative mass of 18, two hydrogen atoms give 2. So the mass fraction of Hydrogen is 2 : 18, about 0.111 or 11.1 %, and all the rest, about 88.9 %, is Oxygen.",
+		"ua": "Масова частка елемента показує, яка частина маси сполуки припадає на цей елемент. Щоб її знайти, масу всіх атомів елемента у формулі ділять на відносну молекулярну (формульну) масу речовини. Наприклад, у воді H₂O з відносною масою 18 на два атоми Гідрогену припадає 2. Тому масова частка Гідрогену дорівнює 2 : 18, тобто приблизно 0,111 або 11,1 %, а решта, близько 88,9 %, припадає на Оксиген."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A chemical formula tells which elements a substance contains and how many atoms of each there are, but not how much of its mass each element gives. That is what people need in practice. A farmer compares fertilizers by the share of Nitrogen in them, and a metallurgist estimates how much iron can be obtained from a certain mass of iron ore. The mass fraction answers such questions from the formula alone, without any experiment.",
+			"rules": "The mass fraction of an element is the ratio of the mass of this element in a compound to the mass of the whole compound. It is written with the letter w. Atoms have different masses, so the share by mass differs from the share by number of atoms. In water two atoms out of three are Hydrogen, yet it gives only one ninth of the mass, because an Oxygen atom is 16 times heavier than a Hydrogen atom. The mass fraction of an element in a pure compound is the same for any sample of it.",
+			"method": "The formula is w(E) = n · Ar(E) : Mr, where n is the number of atoms of the element in the formula, Ar is its relative atomic mass and Mr is the relative molecular or formula mass of the substance. The mass fraction is given as a decimal part of one or as a percentage: 0.4 is the same as 40 %. It has no units. It is always greater than 0 and less than 1. The mass fractions of all the elements of a compound add up to 1, or 100 %. The mass of the element in a sample is m(E) = w(E) · m(substance).",
+			"example": "First, write the correct formula of the substance. Second, calculate Mr: multiply each atomic mass by the number of atoms and add the results, remembering that an index after brackets multiplies everything inside them. Third, divide the mass of the atoms of the element you need by Mr and multiply by 100 %. If the mass of the element in a sample is asked for, multiply the mass of the sample by the fraction written as a decimal. If the mass of the substance is asked for, divide the mass of the element by that fraction.",
+			"mistakes": "Problem 1: find the mass fraction of Calcium in calcium carbonate CaCO₃. Ar: Ca 40, C 12, O 16. Solution: Mr = 40 + 12 + 3 · 16 = 100; w(Ca) = 40 : 100 = 0.4, or 40 %. Problem 2: what mass of Iron is contained in 320 g of iron(III) oxide Fe₂O₃? Ar: Fe 56, O 16. Solution: Mr = 2 · 56 + 3 · 16 = 160; w(Fe) = 112 : 160 = 0.7; m(Fe) = 0.7 · 320 g = 224 g. Answer: 224 g. Try it: find the mass fraction of Sulfur in sulfur(IV) oxide SO₂, with Ar: S 32, O 16. (Answer: 50 %.)",
+			"practice": "The formulas work for a pure substance with a constant composition. If a sample contains impurities, first find the mass of the pure substance. The first common mistake is to forget the index and take the mass of one atom instead of two or three. The second is to multiply only one element when there is an index after brackets: Ca(OH)₂ has two Oxygen atoms and two Hydrogen atoms. The third is to multiply the mass of a sample by 40 instead of 0.4 when the fraction is 40 %.",
+			"related": "Chemical formulas and valency (#12); Relative atomic and molecular mass (#29); Mass fraction of a solute (#64)"
+		},
+		"ua": {
+			"idea": "Хімічна формула показує, з яких елементів складається речовина і скільки атомів кожного в ній є, але не показує, яку частину маси дає кожен елемент. А на практиці потрібне саме це. Агроном порівнює добрива за вмістом Нітрогену, а металург оцінює, скільки заліза можна добути з певної маси залізної руди. Масова частка дає відповідь на такі запитання лише за формулою, без жодного досліду.",
+			"rules": "Масова частка елемента є відношенням маси цього елемента у сполуці до маси всієї сполуки. Її позначають буквою w. Атоми мають різну масу, тому частка за масою не збігається з часткою за кількістю атомів. У воді два атоми з трьох є атомами Гідрогену, але вони дають лише одну дев’яту маси, бо атом Оксигену в 16 разів важчий за атом Гідрогену. Масова частка елемента в чистій сполуці однакова для будь-якої її порції.",
+			"method": "Формула має вигляд w(E) = n · Ar(E) : Mr, де n є числом атомів елемента у формулі, Ar є його відносною атомною масою, а Mr є відносною молекулярною або формульною масою речовини. Масову частку записують десятковим дробом у частках одиниці або у відсотках: 0,4 це те саме, що 40 %. Одиниць вимірювання вона не має. Вона завжди більша за 0 і менша за 1. Сума масових часток усіх елементів сполуки дорівнює 1, тобто 100 %. Масу елемента в порції речовини знаходять так: m(E) = w(E) · m(речовини).",
+			"example": "Спочатку запишіть правильну формулу речовини. Потім обчисліть Mr: кожну атомну масу помножте на кількість атомів і додайте результати, пам’ятаючи, що індекс після дужок множить усе, що стоїть у дужках. Далі поділіть масу атомів потрібного елемента на Mr і помножте на 100 %. Якщо треба знайти масу елемента в зразку, помножте масу зразка на частку, записану десятковим дробом. Якщо треба знайти масу речовини, поділіть масу елемента на цю частку.",
+			"mistakes": "Задача 1: знайдіть масову частку Кальцію в кальцій карбонаті CaCO₃. Ar: Ca 40, C 12, O 16. Розв’язання: Mr = 40 + 12 + 3 · 16 = 100; w(Ca) = 40 : 100 = 0,4, тобто 40 %. Задача 2: яка маса Феруму міститься в 320 г ферум(III) оксиду Fe₂O₃? Ar: Fe 56, O 16. Розв’язання: Mr = 2 · 56 + 3 · 16 = 160; w(Fe) = 112 : 160 = 0,7; m(Fe) = 0,7 · 320 г = 224 г. Відповідь: 224 г. Спробуйте самі: знайдіть масову частку Сульфуру в сульфур(IV) оксиді SO₂, якщо Ar: S 32, O 16. (Відповідь: 50 %.)",
+			"practice": "Формули справедливі для чистої речовини зі сталим складом. Якщо зразок містить домішки, спершу знайдіть масу чистої речовини. Перша типова помилка: забути про індекс і взяти масу одного атома замість двох чи трьох. Друга: помножити лише один елемент, коли індекс стоїть після дужок: у Ca(OH)₂ є два атоми Оксигену і два атоми Гідрогену. Третя: помножити масу зразка на 40 замість 0,4, коли масова частка дорівнює 40 %.",
+			"related": "Хімічна формула і валентність (#12); Відносна атомна та молекулярна маса (#29); Масова частка розчиненої речовини (#64)"
+		}
+	}
+}

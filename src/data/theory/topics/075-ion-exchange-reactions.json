@@ -1,0 +1,52 @@
+{
+	"n": 75,
+	"slug": "075-ion-exchange-reactions",
+	"title": {
+		"en": "Ion exchange reactions",
+		"ua": "Реакції йонного обміну"
+	},
+	"short": {
+		"en": "In an ion exchange reaction two electrolytes in solution swap ions. Such a reaction goes to the end when the ions bind into a precipitate, a gas or water. For example, when solutions of sodium chloride and silver nitrate are mixed, Ag⁺ and Cl⁻ ions form a white precipitate of silver chloride, AgCl↓. If none of these products can form, the ions simply stay together in the solution and no reaction happens.",
+		"ua": "Під час реакції йонного обміну два електроліти в розчині обмінюються йонами. Така реакція відбувається до кінця, якщо йони зв’язуються в осад, газ або воду. Наприклад, коли змішують розчини натрій хлориду й аргентум(I) нітрату, йони Ag⁺ і Cl⁻ утворюють білий осад аргентум(I) хлориду AgCl↓. Якщо жоден із таких продуктів не може утворитися, йони просто лишаються разом у розчині й реакція не відбувається."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "When two solutions are mixed, sometimes a precipitate forms, sometimes gas bubbles appear, and sometimes nothing visible changes. The rules of ion exchange let you predict the result before the experiment. With them you can detect certain ions in a solution, obtain an insoluble salt or base, and neutralize an acid with an alkali. Tasks of this kind are very common: you are asked to choose a pair of substances that react or to match a net ionic equation with a molecular one. Without them it is hard to explain why some substances can be mixed in solution without change while others react at once.",
+			"rules": "Electrolytes in solution exist as ions. After mixing, the ions can meet new partners. A reaction takes place in practice if some of the ions leave the solution or stop being free: they form an insoluble substance, a gas, water or another weak electrolyte. The oxidation numbers of the elements do not change. A full ionic equation shows all the ions. A net ionic equation shows only the particles that really take part, without the ions that stay unchanged, called spectator ions. If all the possible products are soluble strong electrolytes, the solution just keeps a mixture of ions.",
+			"method": "Three conditions are: a precipitate ↓, a gas ↑ or water. Precipitate: BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl, net Ba²⁺ + SO₄²⁻ → BaSO₄↓. Gas: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑, net CO₃²⁻ + 2H⁺ → H₂O + CO₂↑. Water: NaOH + HCl → NaCl + H₂O, net OH⁻ + H⁺ → H₂O. Solubility is checked in the solubility table. Insoluble substances, gases, water, weak electrolytes and oxides are written as formulas, not as ions. Some products are unstable: carbonic acid breaks down at once into water and carbon(IV) oxide.",
+			"example": "Step one: write the molecular equation, swapping the parts of the substances, and balance it, keeping the charges of the ions in mind. Step two: check with the solubility table whether there is a precipitate, gas or water. Step three: split strong soluble electrolytes into ions with their coefficients. Step four: cross out the identical ions on both sides. Step five: check that the atoms and the total charge are the same on the left and on the right. The coefficients in the net equation should be the smallest whole numbers. If nothing is left after crossing out, there is no reaction.",
+			"mistakes": "Task: write the net ionic equation for the reaction between solutions of copper(II) sulfate and sodium hydroxide. Solution: CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄. Full ionic: Cu²⁺ + SO₄²⁻ + 2Na⁺ + 2OH⁻ → Cu(OH)₂↓ + 2Na⁺ + SO₄²⁻. Cross out Na⁺ and SO₄²⁻: Cu²⁺ + 2OH⁻ → Cu(OH)₂↓. A blue precipitate forms. Charge check: on the left (+2) + 2 · (−1) = 0, and on the right the charge is also zero. Try it: write the net ionic equation for the reaction of potassium carbonate with nitric acid. (Answer: CO₃²⁻ + 2H⁺ → H₂O + CO₂↑.)",
+			"practice": "First mistake: splitting a precipitate such as BaSO₄ or Cu(OH)₂ into ions. Second: losing coefficients, so that the charges do not balance. Third: believing that any two salts must react. Solutions of potassium nitrate and sodium chloride only mix, because all possible products are soluble. A net equation may include a solid reactant: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂↑. Hydrolysis of salts is a separate topic. Weak acids such as ethanoic acid or hydrogen sulfide are written as molecules in ionic equations.",
+			"related": "Electrolytic dissociation (#71); Salts (#88); Acids (#84); Bases (#82)"
+		},
+		"ua": {
+			"idea": "Коли змішують два розчини, інколи випадає осад, інколи виділяються бульбашки газу, а інколи видимих змін немає. Правила йонного обміну дають змогу передбачити результат ще до досліду. За їх допомогою можна виявити певні йони в розчині, добути нерозчинну сіль чи основу та нейтралізувати кислоту лугом. Такі завдання дуже поширені: треба вибрати пару речовин, які реагують, або зіставити скорочене йонне рівняння з молекулярним. Без них важко пояснити, чому одні речовини можна змішувати в розчині без змін, а інші одразу реагують.",
+			"rules": "Електроліти в розчині існують у вигляді йонів. Після змішування йони можуть зустріти нових партнерів. Реакція практично відбувається, якщо частина йонів залишає розчин або перестає бути вільною: утворюється нерозчинна речовина, газ, вода чи інший слабкий електроліт. Ступені окиснення елементів не змінюються. Повне йонне рівняння показує всі йони. Скорочене йонне рівняння показує лише частинки, що справді взаємодіють, без тих йонів, які залишилися незмінними. Якщо ж усі можливі продукти є розчинними сильними електролітами, у розчині просто залишається суміш йонів.",
+			"method": "Три умови: осад ↓, газ ↑ або вода. Осад: BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl, скорочено Ba²⁺ + SO₄²⁻ → BaSO₄↓. Газ: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑, скорочено CO₃²⁻ + 2H⁺ → H₂O + CO₂↑. Вода: NaOH + HCl → NaCl + H₂O, скорочено OH⁻ + H⁺ → H₂O. Розчинність перевіряють за таблицею розчинності. Нерозчинні речовини, гази, воду, слабкі електроліти та оксиди записують формулами, а не йонами. Деякі продукти нестійкі: карбонатна кислота одразу розкладається на воду та карбон(IV) оксид.",
+			"example": "Крок перший: запишіть молекулярне рівняння, помінявши складові частини речовин, і доберіть коефіцієнти, зважаючи на заряди йонів. Крок другий: перевірте за таблицею розчинності, чи є осад, газ або вода. Крок третій: розпишіть сильні розчинні електроліти на йони з урахуванням коефіцієнтів. Крок четвертий: викресліть однакові йони з обох частин. Крок п’ятий: перевірте, що атоми та сумарний заряд ліворуч і праворуч однакові. Коефіцієнти в скороченому рівнянні мають бути найменшими цілими числами. Якщо після викреслення не лишилося жодної частинки, реакція не відбувається.",
+			"mistakes": "Завдання: складіть скорочене йонне рівняння реакції між розчинами купрум(II) сульфату та натрій гідроксиду. Розв’язання: CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄. Повне йонне: Cu²⁺ + SO₄²⁻ + 2Na⁺ + 2OH⁻ → Cu(OH)₂↓ + 2Na⁺ + SO₄²⁻. Викреслюємо Na⁺ та SO₄²⁻: Cu²⁺ + 2OH⁻ → Cu(OH)₂↓. Випадає блакитний осад. Перевірка зарядів: ліворуч (+2) + 2 · (−1) = 0, праворуч заряд теж нульовий. Спробуйте самі: складіть скорочене йонне рівняння реакції калій карбонату з нітратною кислотою. (Відповідь: CO₃²⁻ + 2H⁺ → H₂O + CO₂↑.)",
+			"practice": "Перша помилка: розписувати на йони осад, наприклад BaSO₄ чи Cu(OH)₂. Друга: губити коефіцієнти, через що заряди не сходяться. Третя: вважати, що будь-які дві солі обов’язково реагують. Розчини калій нітрату та натрій хлориду лише змішуються, бо всі можливі продукти розчинні. У скороченому рівнянні може бути й твердий реагент: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂↑. Гідроліз солей є окремою темою. Слабкі кислоти, наприклад етанову чи сірководневу, записують у йонних рівняннях молекулами.",
+			"related": "Електролітична дисоціація (#71); Солі (#88); Кислоти (#84); Основи (#82)"
+		}
+	}
+}

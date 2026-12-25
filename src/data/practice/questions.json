@@ -1,0 +1,7472 @@
+[
+	{
+		"id": "q10-1",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these substances is a simple substance?",
+			"ua": "Яка з цих речовин є простою?"
+		},
+		"solution": {
+			"en": "Ozone contains atoms of one element, Oxygen. The other substances contain two elements each.",
+			"ua": "Озон містить атоми одного елемента, Оксигену. Інші речовини містять по два елементи."
+		},
+		"options": [
+			{
+				"en": "Ozone O₃",
+				"ua": "Озон O₃"
+			},
+			{
+				"en": "Water H₂O",
+				"ua": "Вода H₂O"
+			},
+			{
+				"en": "Carbon dioxide CO₂",
+				"ua": "Вуглекислий газ CO₂"
+			},
+			{
+				"en": "Calcium oxide CaO",
+				"ua": "Кальцій оксид CaO"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q10-2",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A substance made of atoms of two or more chemical elements is called a ___ substance.",
+			"ua": "Речовину, утворену атомами двох або більше хімічних елементів, називають ___ речовиною."
+		},
+		"solution": {
+			"en": "A simple substance has atoms of one element, a compound substance has atoms of several.",
+			"ua": "Проста речовина містить атоми одного елемента, а складна атоми кількох."
+		},
+		"accepted": {
+			"en": [
+				"compound",
+				"complex"
+			],
+			"ua": [
+				"складною",
+				"складна"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q10-3",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "match",
+		"text": {
+			"en": "Match each element symbol with the name of the element.",
+			"ua": "Установіть відповідність між символом елемента та його назвою."
+		},
+		"solution": {
+			"en": "A symbol is one capital letter or a capital and a small letter taken from the Latin name of the element.",
+			"ua": "Символ складається з великої літери або великої та малої, узятих із латинської назви елемента."
+		},
+		"options": [
+			{
+				"en": "Cu",
+				"ua": "Cu"
+			},
+			{
+				"en": "Ca",
+				"ua": "Ca"
+			},
+			{
+				"en": "C",
+				"ua": "C"
+			},
+			{
+				"en": "Cl",
+				"ua": "Cl"
+			}
+		],
+		"targets": [
+			{
+				"en": "Copper",
+				"ua": "Купрум"
+			},
+			{
+				"en": "Calcium",
+				"ua": "Кальцій"
+			},
+			{
+				"en": "Carbon",
+				"ua": "Карбон"
+			},
+			{
+				"en": "Chlorine",
+				"ua": "Хлор"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q10-4",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "In the sentence \"Water contains Oxygen\", the word \"Oxygen\" means a chemical element, not a gas.",
+			"ua": "У реченні «Вода містить Оксиген» слово «Оксиген» означає хімічний елемент, а не газ."
+		},
+		"solution": {
+			"en": "Water contains atoms of the element Oxygen. It does not contain the simple substance oxygen as a part of its molecules.",
+			"ua": "Вода містить атоми елемента Оксигену. Проста речовина кисень не входить до складу її молекул."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q10-5",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which properties are typical of most metals?",
+			"ua": "Які властивості характерні для більшості металів?"
+		},
+		"solution": {
+			"en": "Metals shine, conduct current and are malleable. Brittleness and the gaseous state are found among non-metals.",
+			"ua": "Метали блищать, проводять струм і куються. Крихкість і газуватий стан трапляються серед неметалів."
+		},
+		"options": [
+			{
+				"en": "Metallic luster",
+				"ua": "Металічний блиск"
+			},
+			{
+				"en": "Good electrical conductivity",
+				"ua": "Добра електропровідність"
+			},
+			{
+				"en": "Ability to be hammered into thin sheets",
+				"ua": "Здатність куватися в тонкі листи"
+			},
+			{
+				"en": "Brittleness in the solid state",
+				"ua": "Крихкість у твердому стані"
+			},
+			{
+				"en": "Gaseous state at room temperature",
+				"ua": "Газуватий стан за кімнатної температури"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q10-6",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many compounds are there in the list: H₂, HCl, Zn, MgO, N₂, CH₄, P₄?",
+			"ua": "Скільки складних речовин є в переліку: H₂, HCl, Zn, MgO, N₂, CH₄, P₄?"
+		},
+		"solution": {
+			"en": "HCl, MgO and CH₄ each contain two elements. The other four contain one element.",
+			"ua": "HCl, MgO і CH₄ містять по два елементи. Решта чотири речовини містять по одному."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q10-7",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "In which sentence does the name mean a simple substance and not a chemical element?",
+			"ua": "У якому реченні назва означає просту речовину, а не хімічний елемент?"
+		},
+		"solution": {
+			"en": "Attraction to a magnet is a property of a piece of metal, that is, of a substance. The other sentences speak about atoms.",
+			"ua": "Притягання до магніту є властивістю шматка металу, тобто речовини. Інші речення говорять про атоми."
+		},
+		"options": [
+			{
+				"en": "Iron is attracted by a magnet",
+				"ua": "Залізо притягується магнітом"
+			},
+			{
+				"en": "The formula Fe₂O₃ contains two atoms of Iron",
+				"ua": "У формулі Fe₂O₃ є два атоми Феруму"
+			},
+			{
+				"en": "Water consists of Hydrogen and Oxygen",
+				"ua": "Вода складається з Гідрогену та Оксигену"
+			},
+			{
+				"en": "Carbon dioxide molecules contain Carbon",
+				"ua": "Молекули вуглекислого газу містять Карбон"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q10-8",
+		"theory": 10,
+		"group": "atoms-elements-and-substances",
+		"level": 3,
+		"kind": "multi",
+		"text": {
+			"en": "Which statements about simple substances, metals and non-metals are correct?",
+			"ua": "Які твердження про прості речовини, метали й неметали правильні?"
+		},
+		"solution": {
+			"en": "Oxygen forms oxygen and ozone, and graphite conducts current. Mercury is a liquid metal, and air is a mixture.",
+			"ua": "Оксиген утворює кисень і озон, а графіт проводить струм. Ртуть є рідким металом, а повітря сумішшю."
+		},
+		"options": [
+			{
+				"en": "Graphite is a non-metal that conducts electric current",
+				"ua": "Графіт є неметалом, що проводить електричний струм"
+			},
+			{
+				"en": "One element can form more than one simple substance",
+				"ua": "Один елемент може утворювати більше ніж одну просту речовину"
+			},
+			{
+				"en": "Every metal is solid at room temperature",
+				"ua": "Кожен метал за кімнатної температури твердий"
+			},
+			{
+				"en": "Air is a compound of nitrogen and oxygen",
+				"ua": "Повітря є сполукою азоту та кисню"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q12-1",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does the index 4 show in the formula CH₄?",
+			"ua": "Що показує індекс 4 у формулі CH₄?"
+		},
+		"solution": {
+			"en": "An index refers to the symbol before it, here H. A number of molecules is shown by a coefficient.",
+			"ua": "Індекс стосується символу, що стоїть перед ним, тут H. Кількість молекул показує коефіцієнт."
+		},
+		"options": [
+			{
+				"en": "The number of Hydrogen atoms",
+				"ua": "Кількість атомів Гідрогену"
+			},
+			{
+				"en": "The number of methane molecules",
+				"ua": "Кількість молекул метану"
+			},
+			{
+				"en": "The valency of Hydrogen",
+				"ua": "Валентність Гідрогену"
+			},
+			{
+				"en": "The number of Carbon atoms",
+				"ua": "Кількість атомів Карбону"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q12-2",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The large number written in front of a chemical formula, such as 2 in 2NaCl, is called a ___.",
+			"ua": "Велику цифру перед хімічною формулою, як-от 2 у записі 2NaCl, називають ___."
+		},
+		"solution": {
+			"en": "A coefficient counts molecules or formula units, while an index counts atoms inside a formula.",
+			"ua": "Коефіцієнт лічить молекули чи формульні одиниці, а індекс лічить атоми у формулі."
+		},
+		"accepted": {
+			"en": [
+				"coefficient"
+			],
+			"ua": [
+				"коефіцієнтом",
+				"коефіцієнт"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q12-3",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In its compounds Aluminium has the constant valency II.",
+			"ua": "У сполуках Алюміній має сталу валентність II."
+		},
+		"solution": {
+			"en": "Aluminium belongs to the elements with constant valency, and it is III.",
+			"ua": "Алюміній належить до елементів зі сталою валентністю, і вона дорівнює III."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q12-4",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each oxide formula with the valency of the element bonded to Oxygen.",
+			"ua": "Установіть відповідність між формулою оксиду та валентністю елемента, сполученого з Оксигеном."
+		},
+		"solution": {
+			"en": "Multiply the valency II of Oxygen by its index and divide by the number of atoms of the other element.",
+			"ua": "Помножте валентність II Оксигену на його індекс і поділіть на кількість атомів другого елемента."
+		},
+		"options": [
+			{
+				"en": "Na₂O",
+				"ua": "Na₂O"
+			},
+			{
+				"en": "CaO",
+				"ua": "CaO"
+			},
+			{
+				"en": "Al₂O₃",
+				"ua": "Al₂O₃"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			}
+		],
+		"targets": [
+			{
+				"en": "I",
+				"ua": "I"
+			},
+			{
+				"en": "II",
+				"ua": "II"
+			},
+			{
+				"en": "III",
+				"ua": "III"
+			},
+			{
+				"en": "IV",
+				"ua": "IV"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q12-5",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "What is the formula of the compound of Iron with valency III and Chlorine with valency I?",
+			"ua": "Яка формула сполуки Феруму з валентністю III та Хлору з валентністю I?"
+		},
+		"solution": {
+			"en": "One Iron atom with valency III joins three Chlorine atoms with valency I.",
+			"ua": "Один атом Феруму з валентністю III приєднує три атоми Хлору з валентністю I."
+		},
+		"options": [
+			{
+				"en": "FeCl₃",
+				"ua": "FeCl₃"
+			},
+			{
+				"en": "Fe₃Cl",
+				"ua": "Fe₃Cl"
+			},
+			{
+				"en": "FeCl₂",
+				"ua": "FeCl₂"
+			},
+			{
+				"en": "Fe₃Cl₃",
+				"ua": "Fe₃Cl₃"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q12-6",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many Oxygen atoms are shown by the record 2Ca(OH)₂?",
+			"ua": "Скільки атомів Оксигену показує запис 2Ca(OH)₂?"
+		},
+		"solution": {
+			"en": "One formula unit Ca(OH)₂ has 2 Oxygen atoms, and two units have 4.",
+			"ua": "Одна формульна одиниця Ca(OH)₂ містить 2 атоми Оксигену, а дві одиниці містять 4."
+		},
+		"answer": 4
+	},
+	{
+		"id": "q12-7",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many atoms in total are in one formula unit of the oxide of Phosphorus with valency V?",
+			"ua": "Скільки всього атомів в одній формульній одиниці оксиду Фосфору з валентністю V?"
+		},
+		"solution": {
+			"en": "The formula is P₂O₅, so there are 2 + 5 = 7 atoms.",
+			"ua": "Формула оксиду P₂O₅, отже атомів 2 + 5 = 7."
+		},
+		"answer": 7
+	},
+	{
+		"id": "q12-8",
+		"theory": 12,
+		"group": "atoms-elements-and-substances",
+		"level": 3,
+		"kind": "multi",
+		"text": {
+			"en": "Which formulas are written correctly according to the valencies of the elements?",
+			"ua": "Які формули складено правильно відповідно до валентностей елементів?"
+		},
+		"solution": {
+			"en": "In K₂S and Mg₃N₂ the products of valency and number of atoms are equal. The correct formulas of the others are Al₂O₃ and CaCl₂.",
+			"ua": "У K₂S і Mg₃N₂ добутки валентності на кількість атомів рівні. Правильні формули інших сполук: Al₂O₃ і CaCl₂."
+		},
+		"options": [
+			{
+				"en": "K₂S, where Sulfur has valency II",
+				"ua": "K₂S, де Сульфур двовалентний"
+			},
+			{
+				"en": "Mg₃N₂, where Nitrogen has valency III",
+				"ua": "Mg₃N₂, де Нітроген тривалентний"
+			},
+			{
+				"en": "AlO₃, where Oxygen has valency II",
+				"ua": "AlO₃, де Оксиген двовалентний"
+			},
+			{
+				"en": "CaCl, where Chlorine has valency I",
+				"ua": "CaCl, де Хлор одновалентний"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q17-1",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these mixtures is homogeneous?",
+			"ua": "Яка з цих сумішей є однорідною?"
+		},
+		"solution": {
+			"en": "In a solution the particles of the components cannot be seen. In the other mixtures they can.",
+			"ua": "У розчині частинки складників не видно. В інших сумішах їх можна побачити."
+		},
+		"options": [
+			{
+				"en": "Sugar dissolved in water",
+				"ua": "Цукор, розчинений у воді"
+			},
+			{
+				"en": "Sand stirred in water",
+				"ua": "Пісок, збовтаний з водою"
+			},
+			{
+				"en": "Vegetable oil on water",
+				"ua": "Олія на воді"
+			},
+			{
+				"en": "Iron filings with sulfur powder",
+				"ua": "Залізні ошурки з порошком сірки"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q17-2",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The liquid that has passed through a filter is called the ___.",
+			"ua": "Рідину, що пройшла крізь фільтр, називають ___."
+		},
+		"solution": {
+			"en": "The solid stays on the filter, and the liquid that passes through is the filtrate.",
+			"ua": "Тверда речовина лишається на фільтрі, а рідина, що проходить крізь нього, є фільтратом."
+		},
+		"accepted": {
+			"en": [
+				"filtrate"
+			],
+			"ua": [
+				"фільтратом",
+				"фільтрат"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q17-3",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Salt dissolved in water can be separated from the water by filtration.",
+			"ua": "Розчинену у воді сіль можна відокремити від води фільтруванням."
+		},
+		"solution": {
+			"en": "Dissolved particles pass through the filter together with water. The water has to be evaporated or distilled.",
+			"ua": "Розчинені частинки проходять крізь фільтр разом із водою. Воду треба випарувати або відігнати."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q17-4",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each mixture with the best way to separate it.",
+			"ua": "Установіть відповідність між сумішшю та найкращим способом її розділення."
+		},
+		"solution": {
+			"en": "The methods use magnetism, particle size, separate layers of different density and different boiling points.",
+			"ua": "Ці способи використовують притягання до магніту, розмір частинок, утворення шарів різної густини та різні температури кипіння."
+		},
+		"options": [
+			{
+				"en": "Iron filings and sand",
+				"ua": "Залізні ошурки та пісок"
+			},
+			{
+				"en": "Chalk powder in water",
+				"ua": "Порошок крейди у воді"
+			},
+			{
+				"en": "Vegetable oil and water",
+				"ua": "Олія та вода"
+			},
+			{
+				"en": "Alcohol and water",
+				"ua": "Спирт і вода"
+			}
+		],
+		"targets": [
+			{
+				"en": "Using a magnet",
+				"ua": "Дія магнітом"
+			},
+			{
+				"en": "Filtration",
+				"ua": "Фільтрування"
+			},
+			{
+				"en": "Separating funnel",
+				"ua": "Ділильна лійка"
+			},
+			{
+				"en": "Distillation",
+				"ua": "Дистиляція"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q17-5",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A student needs to get both pure water and dry salt from a salt solution. Which method should be chosen?",
+			"ua": "Учневі треба отримати з розчину солі і чисту воду, і суху сіль. Який спосіб вибрати?"
+		},
+		"solution": {
+			"en": "In distillation the vapor is condensed and collected, and the salt stays in the flask. In an open dish the water is lost.",
+			"ua": "Під час дистиляції пару конденсують і збирають, а сіль лишається в колбі. У відкритій чашці вода випаровується в повітря і втрачається."
+		},
+		"options": [
+			{
+				"en": "Distillation",
+				"ua": "Дистиляція"
+			},
+			{
+				"en": "Filtration",
+				"ua": "Фільтрування"
+			},
+			{
+				"en": "Settling",
+				"ua": "Відстоювання"
+			},
+			{
+				"en": "Evaporation in an open dish",
+				"ua": "Випарювання у відкритій чашці"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q17-6",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put in order the steps of separating salt from a mixture of salt and sand.",
+			"ua": "Розташуйте за порядком дії для виділення солі із суміші солі та піску."
+		},
+		"solution": {
+			"en": "The salt is first dissolved, then the sand is removed, and at last the water is evaporated.",
+			"ua": "Спочатку розчиняють сіль, потім відокремлюють пісок і наприкінці випаровують воду."
+		},
+		"options": [
+			{
+				"en": "Add water and stir",
+				"ua": "Додати воду та перемішати"
+			},
+			{
+				"en": "Filter the mixture",
+				"ua": "Профільтрувати суміш"
+			},
+			{
+				"en": "Evaporate the water from the filtrate",
+				"ua": "Випарувати воду з фільтрату"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q17-7",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 3,
+		"kind": "multi",
+		"text": {
+			"en": "Which statements about mixtures and their separation are correct?",
+			"ua": "Які твердження про суміші та їх розділення правильні?"
+		},
+		"solution": {
+			"en": "Separation is a physical process. A solution looks uniform but consists of at least two substances.",
+			"ua": "Розділення є фізичним процесом. Розчин має однорідний вигляд, але складається щонайменше з двох речовин."
+		},
+		"options": [
+			{
+				"en": "The components of a mixture keep their own properties",
+				"ua": "Складники суміші зберігають свої властивості"
+			},
+			{
+				"en": "Distillation uses a difference in boiling points",
+				"ua": "Дистиляція використовує різницю температур кипіння"
+			},
+			{
+				"en": "A solution is a pure substance because it looks uniform",
+				"ua": "Розчин є чистою речовиною, бо має однорідний вигляд"
+			},
+			{
+				"en": "Separating a mixture produces new substances",
+				"ua": "Під час розділення суміші утворюються нові речовини"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q17-8",
+		"theory": 17,
+		"group": "mixtures",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A mixture contains water, fine sand and dissolved sugar. What is obtained right after it is filtered?",
+			"ua": "Суміш містить воду, дрібний пісок і розчинений цукор. Що отримають одразу після її фільтрування?"
+		},
+		"solution": {
+			"en": "The filter holds back only the insoluble sand. Dissolved sugar passes through with the water.",
+			"ua": "Фільтр затримує лише нерозчинний пісок. Розчинений цукор проходить крізь нього разом із водою."
+		},
+		"options": [
+			{
+				"en": "Sand on the filter and sugar solution below",
+				"ua": "Пісок на фільтрі та розчин цукру під ним"
+			},
+			{
+				"en": "Sand and sugar on the filter and water below",
+				"ua": "Пісок і цукор на фільтрі та воду під ним"
+			},
+			{
+				"en": "Sugar on the filter and water with sand below",
+				"ua": "Цукор на фільтрі та воду з піском під ним"
+			},
+			{
+				"en": "Sand on the filter and pure water below",
+				"ua": "Пісок на фільтрі та чисту воду під ним"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q26-1",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Why is mass conserved in a chemical reaction?",
+			"ua": "Чому під час хімічної реакції маса зберігається?"
+		},
+		"solution": {
+			"en": "Atoms only regroup. The substances, the number of molecules and the volume may change.",
+			"ua": "Атоми лише перегруповуються. Речовини, кількість молекул та об’єм можуть змінюватися."
+		},
+		"options": [
+			{
+				"en": "The atoms of each element stay in the same number",
+				"ua": "Кількість атомів кожного елемента не змінюється"
+			},
+			{
+				"en": "The number of molecules always stays the same",
+				"ua": "Кількість молекул завжди лишається такою самою"
+			},
+			{
+				"en": "The substances themselves do not change",
+				"ua": "Самі речовини не змінюються"
+			},
+			{
+				"en": "The volume of all substances stays the same",
+				"ua": "Об’єм усіх речовин лишається таким самим"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q26-2",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In a chemical equation, the number placed before a formula to balance the atoms is called a ___.",
+			"ua": "Число, яке ставлять перед формулою в хімічному рівнянні, щоб зрівняти атоми, називають ___."
+		},
+		"solution": {
+			"en": "Coefficients are chosen to balance an equation, while indices inside formulas stay unchanged.",
+			"ua": "Під час урівнювання добирають коефіцієнти, а індекси у формулах не змінюють."
+		},
+		"accepted": {
+			"en": [
+				"coefficient"
+			],
+			"ua": [
+				"коефіцієнтом",
+				"коефіцієнт"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q26-3",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "To balance an equation, you may change the indices in the formulas.",
+			"ua": "Щоб зрівняти хімічне рівняння, можна змінювати індекси у формулах."
+		},
+		"solution": {
+			"en": "A changed index means a different substance. Only coefficients are chosen.",
+			"ua": "Зі зміною індексу виходить інша речовина. Добирають лише коефіцієнти."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q26-4",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation of the reaction of methane combustion is balanced correctly?",
+			"ua": "У якому рівнянні реакції горіння метану коефіцієнти дібрано правильно?"
+		},
+		"solution": {
+			"en": "Only in the first equation are there 1 C, 4 H and 4 O on both sides.",
+			"ua": "Лише в першому рівнянні з обох боків по 1 атому C, 4 атоми H і 4 атоми O."
+		},
+		"options": [
+			{
+				"en": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+				"ua": "CH₄ + 2O₂ → CO₂ + 2H₂O"
+			},
+			{
+				"en": "CH₄ + O₂ → CO₂ + 2H₂O",
+				"ua": "CH₄ + O₂ → CO₂ + 2H₂O"
+			},
+			{
+				"en": "CH₄ + 2O₂ → CO₂ + H₂O",
+				"ua": "CH₄ + 2O₂ → CO₂ + H₂O"
+			},
+			{
+				"en": "CH₄ + 3O₂ → CO₂ + 2H₂O",
+				"ua": "CH₄ + 3O₂ → CO₂ + 2H₂O"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q26-5",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "When calcium carbonate decomposes, 100 g of it gives 56 g of calcium oxide and carbon dioxide. What mass of carbon dioxide in grams is formed?",
+			"ua": "Під час розкладання 100 г кальцій карбонату утворюється 56 г кальцій оксиду та вуглекислий газ. Яка маса вуглекислого газу в грамах?"
+		},
+		"solution": {
+			"en": "By the law of conservation of mass 100 − 56 = 44 g.",
+			"ua": "За законом збереження маси 100 − 56 = 44 г."
+		},
+		"answer": 44
+	},
+	{
+		"id": "q26-6",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each reaction scheme with the sum of all coefficients in the balanced equation.",
+			"ua": "Установіть відповідність між схемою реакції та сумою всіх коефіцієнтів у рівнянні."
+		},
+		"solution": {
+			"en": "The equations are H₂ + Cl₂ → 2HCl, 2H₂ + O₂ → 2H₂O, N₂ + 3H₂ ⇄ 2NH₃ and 4Al + 3O₂ → 2Al₂O₃. A coefficient 1 is counted too.",
+			"ua": "Рівняння такі: H₂ + Cl₂ → 2HCl, 2H₂ + O₂ → 2H₂O, N₂ + 3H₂ ⇄ 2NH₃ та 4Al + 3O₂ → 2Al₂O₃. Коефіцієнт 1 теж враховують."
+		},
+		"options": [
+			{
+				"en": "H₂ + Cl₂ → HCl",
+				"ua": "H₂ + Cl₂ → HCl"
+			},
+			{
+				"en": "H₂ + O₂ → H₂O",
+				"ua": "H₂ + O₂ → H₂O"
+			},
+			{
+				"en": "N₂ + H₂ → NH₃",
+				"ua": "N₂ + H₂ → NH₃"
+			},
+			{
+				"en": "Al + O₂ → Al₂O₃",
+				"ua": "Al + O₂ → Al₂O₃"
+			}
+		],
+		"targets": [
+			{
+				"en": "4",
+				"ua": "4"
+			},
+			{
+				"en": "5",
+				"ua": "5"
+			},
+			{
+				"en": "6",
+				"ua": "6"
+			},
+			{
+				"en": "9",
+				"ua": "9"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q26-7",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What is the sum of all coefficients in the balanced equation Fe₂O₃ + H₂ → Fe + H₂O (with heating)?",
+			"ua": "Чому дорівнює сума всіх коефіцієнтів у рівнянні Fe₂O₃ + H₂ → Fe + H₂O (за нагрівання)?"
+		},
+		"solution": {
+			"en": "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O, so 1 + 3 + 2 + 3 = 9.",
+			"ua": "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O, отже 1 + 3 + 2 + 3 = 9."
+		},
+		"answer": 9
+	},
+	{
+		"id": "q26-8",
+		"theory": 26,
+		"group": "phenomena-and-chemical-equations",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A piece of magnesium was burned in air, and all the white powder was collected. It is heavier than the magnesium. Why?",
+			"ua": "Шматок магнію спалили на повітрі й зібрали весь білий порошок. Він важчий за магній. Чому?"
+		},
+		"solution": {
+			"en": "In 2Mg + O₂ → 2MgO the mass of magnesium oxide equals the mass of magnesium plus the mass of oxygen taken from the air.",
+			"ua": "У реакції 2Mg + O₂ → 2MgO маса магній оксиду дорівнює масі магнію та приєднаного з повітря кисню."
+		},
+		"options": [
+			{
+				"en": "Oxygen from the air joined the magnesium",
+				"ua": "До магнію приєднався Оксиген із повітря"
+			},
+			{
+				"en": "Heating created new Magnesium atoms",
+				"ua": "Під час нагрівання виникли нові атоми Магнію"
+			},
+			{
+				"en": "The law of conservation of mass does not apply to burning",
+				"ua": "Закон збереження маси не діє під час горіння"
+			},
+			{
+				"en": "The light of the flame turned into mass of powder",
+				"ua": "Світло полум’я перетворилося на масу порошку"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q29-1",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "With what is the mass of an atom compared to get its relative atomic mass?",
+			"ua": "З чим порівнюють масу атома, щоб отримати його відносну атомну масу?"
+		},
+		"solution": {
+			"en": "The atomic mass unit is defined as 1/12 of the mass of a Carbon-12 atom.",
+			"ua": "Атомну одиницю маси визначено як 1/12 маси атома Карбону-12."
+		},
+		"options": [
+			{
+				"en": "1/12 of the mass of a Carbon-12 atom",
+				"ua": "З 1/12 маси атома Карбону-12"
+			},
+			{
+				"en": "The whole mass of a Carbon-12 atom",
+				"ua": "З усією масою атома Карбону-12"
+			},
+			{
+				"en": "1/16 of the mass of a Carbon-12 atom",
+				"ua": "З 1/16 маси атома Карбону-12"
+			},
+			{
+				"en": "A mass of 1 gram",
+				"ua": "З масою 1 грам"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q29-2",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Relative molecular mass is measured in grams.",
+			"ua": "Відносну молекулярну масу вимірюють у грамах."
+		},
+		"solution": {
+			"en": "It shows how many times one mass is greater than another, so it has no units.",
+			"ua": "Вона показує, у скільки разів одна маса більша за іншу, тому не має одиниць вимірювання."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q29-3",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The relative molecular mass of a substance is the ___ of the relative atomic masses of all atoms in its molecule.",
+			"ua": "Відносна молекулярна маса речовини дорівнює ___ відносних атомних мас усіх атомів її молекули."
+		},
+		"solution": {
+			"en": "Each Ar is multiplied by the number of atoms, and the products are added.",
+			"ua": "Кожну Ar множать на кількість атомів, а добутки додають."
+		},
+		"accepted": {
+			"en": [
+				"sum"
+			],
+			"ua": [
+				"сумі",
+				"сума"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q29-4",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "Calculate the relative molecular mass of sulfuric acid H₂SO₄ (Ar: H 1, S 32, O 16).",
+			"ua": "Обчисліть відносну молекулярну масу сульфатної кислоти H₂SO₄ (Ar: H 1, S 32, O 16)."
+		},
+		"solution": {
+			"en": "2 · 1 + 32 + 4 · 16 = 98.",
+			"ua": "2 · 1 + 32 + 4 · 16 = 98."
+		},
+		"answer": 98
+	},
+	{
+		"id": "q29-5",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "Calculate the relative formula mass of copper(II) hydroxide Cu(OH)₂ (Ar: Cu 64, O 16, H 1).",
+			"ua": "Обчисліть відносну формульну масу купрум(II) гідроксиду Cu(OH)₂ (Ar: Cu 64, O 16, H 1)."
+		},
+		"solution": {
+			"en": "64 + 2 · (16 + 1) = 98.",
+			"ua": "64 + 2 · (16 + 1) = 98."
+		},
+		"answer": 98
+	},
+	{
+		"id": "q29-6",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each substance with its relative molecular mass (Ar: H 1, C 12, N 14, O 16).",
+			"ua": "Установіть відповідність між речовиною та її відносною молекулярною масою (Ar: H 1, C 12, N 14, O 16)."
+		},
+		"solution": {
+			"en": "NH₃: 14 + 3 = 17; H₂O: 2 + 16 = 18; O₂: 2 · 16 = 32; CO₂: 12 + 32 = 44.",
+			"ua": "NH₃: 14 + 3 = 17; H₂O: 2 + 16 = 18; O₂: 2 · 16 = 32; CO₂: 12 + 32 = 44."
+		},
+		"options": [
+			{
+				"en": "NH₃",
+				"ua": "NH₃"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "O₂",
+				"ua": "O₂"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			}
+		],
+		"targets": [
+			{
+				"en": "17",
+				"ua": "17"
+			},
+			{
+				"en": "18",
+				"ua": "18"
+			},
+			{
+				"en": "32",
+				"ua": "32"
+			},
+			{
+				"en": "44",
+				"ua": "44"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q29-7",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "Calculate the relative formula mass of magnesium nitrate Mg(NO₃)₂ (Ar: Mg 24, N 14, O 16).",
+			"ua": "Обчисліть відносну формульну масу магній нітрату Mg(NO₃)₂ (Ar: Mg 24, N 14, O 16)."
+		},
+		"solution": {
+			"en": "There are 1 Mg, 2 N and 6 O atoms: 24 + 28 + 96 = 148.",
+			"ua": "У формулі 1 атом Mg, 2 атоми N і 6 атомів O: 24 + 28 + 96 = 148."
+		},
+		"answer": 148
+	},
+	{
+		"id": "q29-8",
+		"theory": 29,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "An oxide of an element E has the formula EO₂ and a relative molecular mass of 64 (Ar of O is 16). Which element is E?",
+			"ua": "Оксид елемента E має формулу EO₂ та відносну молекулярну масу 64 (Ar(O) = 16). Який це елемент?"
+		},
+		"solution": {
+			"en": "Ar(E) = 64 − 2 · 16 = 32, which is Sulfur. Choosing Copper means taking the whole Mr for the Ar of the element.",
+			"ua": "Ar(E) = 64 − 2 · 16 = 32, це Сульфур. Купрум виходить, якщо помилково взяти всю Mr за Ar елемента."
+		},
+		"options": [
+			{
+				"en": "Sulfur, Ar 32",
+				"ua": "Сульфур, Ar 32"
+			},
+			{
+				"en": "Carbon, Ar 12",
+				"ua": "Карбон, Ar 12"
+			},
+			{
+				"en": "Nitrogen, Ar 14",
+				"ua": "Нітроген, Ar 14"
+			},
+			{
+				"en": "Copper, Ar 64",
+				"ua": "Купрум, Ar 64"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q30-1",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does the mass fraction of an element in a compound show?",
+			"ua": "Що показує масова частка елемента в сполуці?"
+		},
+		"solution": {
+			"en": "The mass fraction compares masses: the mass of the element and the mass of the whole compound. The share by number of atoms is usually different.",
+			"ua": "Масова частка порівнює маси: масу елемента та масу всієї сполуки. Частка за кількістю атомів зазвичай інша."
+		},
+		"options": [
+			{
+				"en": "What part of the mass of the compound belongs to the element",
+				"ua": "Яка частина маси сполуки припадає на елемент"
+			},
+			{
+				"en": "What part of all the atoms in the compound are atoms of the element",
+				"ua": "Яка частина всіх атомів сполуки є атомами елемента"
+			},
+			{
+				"en": "How many atoms of the element the formula contains",
+				"ua": "Скільки атомів елемента містить формула"
+			},
+			{
+				"en": "How many times an atom of the element is heavier than a Hydrogen atom",
+				"ua": "У скільки разів атом елемента важчий за атом Гідрогену"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q30-2",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The mass fractions of all the elements in a compound add up to ___ percent.",
+			"ua": "Сума масових часток усіх елементів у сполуці дорівнює ___ відсоткам."
+		},
+		"solution": {
+			"en": "All the elements together make up the whole mass of the compound.",
+			"ua": "Усі елементи разом становлять усю масу сполуки."
+		},
+		"accepted": {
+			"en": [
+				"100",
+				"one hundred",
+				"a hundred"
+			],
+			"ua": [
+				"100",
+				"ста",
+				"сто"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q30-3",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "number",
+		"text": {
+			"en": "Find the mass fraction of Magnesium in magnesium oxide MgO, in percent (Ar: Mg 24, O 16).",
+			"ua": "Знайдіть масову частку Магнію в магній оксиді MgO у відсотках (Ar: Mg 24, O 16)."
+		},
+		"solution": {
+			"en": "Mr = 24 + 16 = 40, and 24 : 40 = 0.6, which is 60 %.",
+			"ua": "Mr = 24 + 16 = 40, а 24 : 40 = 0,6, тобто 60 %."
+		},
+		"answer": 60
+	},
+	{
+		"id": "q30-4",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "Find the mass fraction of Nitrogen in ammonium nitrate NH₄NO₃, in percent (Ar: N 14, H 1, O 16).",
+			"ua": "Знайдіть масову частку Нітрогену в амоній нітраті NH₄NO₃ у відсотках (Ar: N 14, H 1, O 16)."
+		},
+		"solution": {
+			"en": "Mr = 80 and the formula has two Nitrogen atoms: 28 : 80 = 0.35, or 35 %. Counting only one atom is a common mistake.",
+			"ua": "Mr = 80, а у формулі два атоми Нітрогену: 28 : 80 = 0,35, тобто 35 %. Типова помилка: врахувати лише один атом."
+		},
+		"answer": 35
+	},
+	{
+		"id": "q30-5",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each compound with the mass fraction of Sulfur or Carbon in it (Ar: H 1, C 12, O 16, S 32).",
+			"ua": "Установіть відповідність між сполукою та масовою часткою Сульфуру або Карбону в ній (Ar: H 1, C 12, O 16, S 32)."
+		},
+		"solution": {
+			"en": "The fractions are 32 : 64, 32 : 80, 12 : 16 and 24 : 30.",
+			"ua": "Частки дорівнюють 32 : 64, 32 : 80, 12 : 16 та 24 : 30."
+		},
+		"options": [
+			{
+				"en": "SO₂",
+				"ua": "SO₂"
+			},
+			{
+				"en": "SO₃",
+				"ua": "SO₃"
+			},
+			{
+				"en": "CH₄",
+				"ua": "CH₄"
+			},
+			{
+				"en": "C₂H₆",
+				"ua": "C₂H₆"
+			}
+		],
+		"targets": [
+			{
+				"en": "50 % of Sulfur",
+				"ua": "50 % Сульфуру"
+			},
+			{
+				"en": "40 % of Sulfur",
+				"ua": "40 % Сульфуру"
+			},
+			{
+				"en": "75 % of Carbon",
+				"ua": "75 % Карбону"
+			},
+			{
+				"en": "80 % of Carbon",
+				"ua": "80 % Карбону"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q30-6",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "In the compound CuSO₄ the mass fractions of Copper and Oxygen are equal (Ar: Cu 64, S 32, O 16).",
+			"ua": "У сполуці CuSO₄ масові частки Купруму та Оксигену однакові (Ar: Cu 64, S 32, O 16)."
+		},
+		"solution": {
+			"en": "One Copper atom has a mass of 64, and four Oxygen atoms also give 4 · 16 = 64. Each fraction is 64 : 160, or 40 %.",
+			"ua": "Один атом Купруму має масу 64, і чотири атоми Оксигену також дають 4 · 16 = 64. Кожна частка дорівнює 64 : 160, тобто 40 %."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q30-7",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of Iron, in grams, is contained in 80 g of iron(III) oxide Fe₂O₃ (Ar: Fe 56, O 16)?",
+			"ua": "Яка маса Феруму в грамах міститься у 80 г ферум(III) оксиду Fe₂O₃ (Ar: Fe 56, O 16)?"
+		},
+		"solution": {
+			"en": "Mr = 160, w(Fe) = 112 : 160 = 0.7, so the mass of Iron is 0.7 · 80 = 56 g.",
+			"ua": "Mr = 160, w(Fe) = 112 : 160 = 0,7, тому маса Феруму 0,7 · 80 = 56 г."
+		},
+		"answer": 56
+	},
+	{
+		"id": "q30-8",
+		"theory": 30,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of calcium carbonate CaCO₃, in grams, contains 20 g of Calcium (Ar: Ca 40, C 12, O 16)?",
+			"ua": "Яка маса кальцій карбонату CaCO₃ в грамах містить 20 г Кальцію (Ar: Ca 40, C 12, O 16)?"
+		},
+		"solution": {
+			"en": "w(Ca) = 40 : 100 = 0.4, so the mass of the substance is 20 : 0.4 = 50 g. Multiplying by 0.4 would give less than the mass of Calcium itself in the sample.",
+			"ua": "w(Ca) = 40 : 100 = 0,4, тому маса речовини 20 : 0,4 = 50 г. Множити на 0,4 не можна: вийшло б менше за масу самого Кальцію."
+		},
+		"answer": 50
+	},
+	{
+		"id": "q31-1",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In what units is molar mass usually expressed in school chemistry?",
+			"ua": "У яких одиницях у шкільній хімії зазвичай виражають молярну масу?"
+		},
+		"solution": {
+			"en": "Molar mass is the mass of one mole, so grams are divided by moles. The mole alone is the unit of amount of substance.",
+			"ua": "Молярна маса є масою одного моля, тому грами ділять на молі. Сам моль є одиницею кількості речовини."
+		},
+		"options": [
+			{
+				"en": "g/mol",
+				"ua": "г/моль"
+			},
+			{
+				"en": "mol/g",
+				"ua": "моль/г"
+			},
+			{
+				"en": "mol",
+				"ua": "моль"
+			},
+			{
+				"en": "g/L",
+				"ua": "г/л"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q31-2",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The SI unit of amount of substance is the ___.",
+			"ua": "Одиницею кількості речовини в SI є ___."
+		},
+		"solution": {
+			"en": "Amount of substance is measured in moles. One mole contains 6.02·10²³ particles.",
+			"ua": "Кількість речовини вимірюють у молях. Один моль містить 6,02·10²³ частинок."
+		},
+		"accepted": {
+			"en": [
+				"mole",
+				"mol"
+			],
+			"ua": [
+				"моль"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q31-3",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "One mole of hydrogen H₂ and one mole of oxygen O₂ have the same mass.",
+			"ua": "Один моль водню H₂ і один моль кисню O₂ мають однакову масу."
+		},
+		"solution": {
+			"en": "They contain the same number of molecules, but the molecules differ in mass: the portions weigh 2 g and 32 g.",
+			"ua": "У них однакова кількість молекул, але молекули мають різну масу: ці порції важать 2 г і 32 г."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q31-4",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each substance with its molar mass (Ar: H 1, C 12, O 16, Na 23, S 32, Ca 40).",
+			"ua": "Установіть відповідність між речовиною та її молярною масою (Ar: H 1, C 12, O 16, Na 23, S 32, Ca 40)."
+		},
+		"solution": {
+			"en": "A molar mass is the sum of the atomic masses of all the atoms in the formula, in g/mol.",
+			"ua": "Молярна маса дорівнює сумі атомних мас усіх атомів у формулі, виражених у г/моль."
+		},
+		"options": [
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			},
+			{
+				"en": "H₂SO₄",
+				"ua": "H₂SO₄"
+			},
+			{
+				"en": "CaCO₃",
+				"ua": "CaCO₃"
+			}
+		],
+		"targets": [
+			{
+				"en": "18 g/mol",
+				"ua": "18 г/моль"
+			},
+			{
+				"en": "40 g/mol",
+				"ua": "40 г/моль"
+			},
+			{
+				"en": "44 g/mol",
+				"ua": "44 г/моль"
+			},
+			{
+				"en": "98 g/mol",
+				"ua": "98 г/моль"
+			},
+			{
+				"en": "100 g/mol",
+				"ua": "100 г/моль"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q31-5",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "What is the mass, in grams, of 0.5 mol of sodium hydroxide NaOH (Ar: Na 23, O 16, H 1)?",
+			"ua": "Яка маса в грамах 0,5 моль натрій гідроксиду NaOH (Ar: Na 23, O 16, H 1)?"
+		},
+		"solution": {
+			"en": "M = 40 g/mol, and m = 0.5 · 40 = 20 g.",
+			"ua": "M = 40 г/моль, а m = 0,5 · 40 = 20 г."
+		},
+		"answer": 20
+	},
+	{
+		"id": "q31-6",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many moles of carbon dioxide CO₂ are there in 11 g of it (Ar: C 12, O 16)?",
+			"ua": "Скільки молів вуглекислого газу CO₂ міститься в 11 г цієї речовини (Ar: C 12, O 16)?"
+		},
+		"solution": {
+			"en": "M = 44 g/mol, and n = 11 : 44 = 0.25 mol.",
+			"ua": "M = 44 г/моль, а n = 11 : 44 = 0,25 моль."
+		},
+		"answer": 0.25
+	},
+	{
+		"id": "q31-7",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "How many molecules are contained in 8 g of oxygen O₂ (Ar: O 16)?",
+			"ua": "Скільки молекул міститься у 8 г кисню O₂ (Ar: O 16)?"
+		},
+		"solution": {
+			"en": "n = 8 : 32 = 0.25 mol, and N = 0.25 · 6.02·10²³ = 1.505·10²³. Taking M = 16 g/mol gives the wrong value 3.01·10²³.",
+			"ua": "n = 8 : 32 = 0,25 моль, а N = 0,25 · 6,02·10²³ = 1,505·10²³. Якщо взяти M = 16 г/моль, вийде хибне значення 3,01·10²³."
+		},
+		"options": [
+			{
+				"en": "1.505·10²³",
+				"ua": "1,505·10²³"
+			},
+			{
+				"en": "3.01·10²³",
+				"ua": "3,01·10²³"
+			},
+			{
+				"en": "6.02·10²³",
+				"ua": "6,02·10²³"
+			},
+			{
+				"en": "4.816·10²⁴",
+				"ua": "4,816·10²⁴"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q31-8",
+		"theory": 31,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of water, in grams, contains as many molecules as 22 g of carbon dioxide CO₂ (Ar: H 1, C 12, O 16)?",
+			"ua": "Яка маса води в грамах містить стільки ж молекул, скільки 22 г вуглекислого газу CO₂ (Ar: H 1, C 12, O 16)?"
+		},
+		"solution": {
+			"en": "n(CO₂) = 22 : 44 = 0.5 mol. Equal numbers of molecules mean equal amounts, so m(H₂O) = 0.5 · 18 = 9 g.",
+			"ua": "n(CO₂) = 22 : 44 = 0,5 моль. Однакове число молекул означає однакову кількість речовини, тому m(H₂O) = 0,5 · 18 = 9 г."
+		},
+		"answer": 9
+	},
+	{
+		"id": "q33-1",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the molar volume of any gas at standard conditions?",
+			"ua": "Чому дорівнює молярний об’єм будь-якого газу за нормальних умов?"
+		},
+		"solution": {
+			"en": "At 0 °C and 101.3 kPa one mole of any gas occupies 22.4 L.",
+			"ua": "За 0 °C і 101,3 кПа один моль будь-якого газу займає 22,4 л."
+		},
+		"options": [
+			{
+				"en": "22.4 L/mol",
+				"ua": "22,4 л/моль"
+			},
+			{
+				"en": "22.4 mL/mol",
+				"ua": "22,4 мл/моль"
+			},
+			{
+				"en": "11.2 L/mol",
+				"ua": "11,2 л/моль"
+			},
+			{
+				"en": "44.8 L/mol",
+				"ua": "44,8 л/моль"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q33-2",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "By Avogadro's law, equal volumes of gases at the same temperature and pressure contain the same number of ___.",
+			"ua": "За законом Авогадро, в однакових об’ємах газів за однакових температури й тиску міститься однакове число ___."
+		},
+		"solution": {
+			"en": "The law is about the number of molecules. The masses of equal volumes of different gases are usually different.",
+			"ua": "Закон говорить про число молекул. Маси однакових об’ємів різних газів зазвичай різні."
+		},
+		"accepted": {
+			"en": [
+				"molecules",
+				"molecule"
+			],
+			"ua": [
+				"молекул"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q33-3",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The molar volume of 22.4 L/mol can be used for liquid water at standard conditions.",
+			"ua": "Молярний об’єм 22,4 л/моль можна застосовувати до рідкої води за нормальних умов."
+		},
+		"solution": {
+			"en": "This value is only for gases. A mole of liquid water takes about 18 mL.",
+			"ua": "Це значення стосується лише газів. Моль рідкої води займає близько 18 мл."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q33-4",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each amount of a gas with its volume at standard conditions.",
+			"ua": "Установіть відповідність між кількістю речовини газу та його об’ємом за нормальних умов."
+		},
+		"solution": {
+			"en": "The volume is V = n · 22.4 L/mol.",
+			"ua": "Об’єм дорівнює V = n · 22,4 л/моль."
+		},
+		"options": [
+			{
+				"en": "0.1 mol",
+				"ua": "0,1 моль"
+			},
+			{
+				"en": "0.5 mol",
+				"ua": "0,5 моль"
+			},
+			{
+				"en": "2 mol",
+				"ua": "2 моль"
+			},
+			{
+				"en": "5 mol",
+				"ua": "5 моль"
+			}
+		],
+		"targets": [
+			{
+				"en": "2.24 L",
+				"ua": "2,24 л"
+			},
+			{
+				"en": "11.2 L",
+				"ua": "11,2 л"
+			},
+			{
+				"en": "44.8 L",
+				"ua": "44,8 л"
+			},
+			{
+				"en": "112 L",
+				"ua": "112 л"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q33-5",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "What volume at standard conditions, in liters, do 4 g of hydrogen H₂ occupy (Ar: H 1)?",
+			"ua": "Який об’єм за нормальних умов у літрах займають 4 г водню H₂ (Ar: H 1)?"
+		},
+		"solution": {
+			"en": "M = 2 g/mol, n = 4 : 2 = 2 mol, and V = 2 · 22.4 = 44.8 L.",
+			"ua": "M = 2 г/моль, n = 4 : 2 = 2 моль, а V = 2 · 22,4 = 44,8 л."
+		},
+		"answer": 44.8
+	},
+	{
+		"id": "q33-6",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Equal volumes of which gases, taken under the same conditions, have equal masses (Ar: C 12, N 14, O 16)?",
+			"ua": "Однакові об’єми яких газів, узятих за однакових умов, мають однакову масу (Ar: C 12, N 14, O 16)?"
+		},
+		"solution": {
+			"en": "Equal volumes hold equal amounts of gas, so the masses are equal when the molar masses are equal: both N₂ and CO have 28 g/mol.",
+			"ua": "В однакових об’ємах однакова кількість речовини, тому маси рівні за рівних молярних мас: і N₂, і CO мають 28 г/моль."
+		},
+		"options": [
+			{
+				"en": "N₂ and CO",
+				"ua": "N₂ і CO"
+			},
+			{
+				"en": "N₂ and O₂",
+				"ua": "N₂ і O₂"
+			},
+			{
+				"en": "CO and CO₂",
+				"ua": "CO і CO₂"
+			},
+			{
+				"en": "O₂ and CO₂",
+				"ua": "O₂ і CO₂"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q33-7",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "Find the mass, in grams, of 6.72 L of carbon dioxide CO₂ at standard conditions (Ar: C 12, O 16).",
+			"ua": "Знайдіть масу в грамах 6,72 л вуглекислого газу CO₂ за нормальних умов (Ar: C 12, O 16)."
+		},
+		"solution": {
+			"en": "n = 6.72 : 22.4 = 0.3 mol, M = 44 g/mol, and m = 0.3 · 44 = 13.2 g.",
+			"ua": "n = 6,72 : 22,4 = 0,3 моль, M = 44 г/моль, а m = 0,3 · 44 = 13,2 г."
+		},
+		"answer": 13.2
+	},
+	{
+		"id": "q33-8",
+		"theory": 33,
+		"group": "quantitative-laws-of-chemistry",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A gas sample contains 1.204·10²⁴ molecules. What volume, in liters, does it occupy at standard conditions (Avogadro's number 6.02·10²³)?",
+			"ua": "Порція газу містить 1,204·10²⁴ молекул. Який об’єм у літрах вона займає за нормальних умов (число Авогадро 6,02·10²³)?"
+		},
+		"solution": {
+			"en": "n = 1.204·10²⁴ : 6.02·10²³ = 2 mol, and V = 2 · 22.4 = 44.8 L.",
+			"ua": "n = 1,204·10²⁴ : 6,02·10²³ = 2 моль, а V = 2 · 22,4 = 44,8 л."
+		},
+		"answer": 44.8
+	},
+	{
+		"id": "q39-1",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "How is the presence of oxygen in a vessel usually proved in a school laboratory?",
+			"ua": "Як у шкільній лабораторії зазвичай доводять наявність кисню в посудині?"
+		},
+		"solution": {
+			"en": "Oxygen supports burning, so a glowing splint flares up. Cloudy limewater shows carbon dioxide, and a pop shows hydrogen.",
+			"ua": "Кисень підтримує горіння, тому жевріюча скіпка спалахує. Каламутна вапняна вода свідчить про вуглекислий газ, а хлопок про водень."
+		},
+		"options": [
+			{
+				"en": "A glowing splint bursts into flame",
+				"ua": "Жевріюча скіпка спалахує"
+			},
+			{
+				"en": "A burning splint goes out",
+				"ua": "Запалена скіпка гасне"
+			},
+			{
+				"en": "Limewater turns cloudy",
+				"ua": "Вапняна вода каламутніє"
+			},
+			{
+				"en": "The gas burns with a quiet pop",
+				"ua": "Газ згоряє з легким хлопком"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q39-2",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A substance that speeds up the decomposition of hydrogen peroxide into water and oxygen but is not used up is called a ___.",
+			"ua": "Речовину, що прискорює розкладання гідроген пероксиду на воду й кисень, але сама не витрачається, називають ___."
+		},
+		"solution": {
+			"en": "A catalyst, here MnO₂, speeds up the reaction and remains after it.",
+			"ua": "Каталізатор, у цьому разі MnO₂, прискорює реакцію і залишається після неї."
+		},
+		"accepted": {
+			"en": [
+				"catalyst"
+			],
+			"ua": [
+				"каталізатором",
+				"каталізатор"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q39-3",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Oxygen is a combustible gas: it burns itself when a lit splint is brought to it.",
+			"ua": "Кисень є горючим газом: він сам загоряється, коли до нього підносять запалену скіпку."
+		},
+		"solution": {
+			"en": "Oxygen does not burn. It supports the burning of other substances, here of the splint.",
+			"ua": "Кисень не горить. Він підтримує горіння інших речовин, у цьому разі скіпки."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q39-4",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each substance burned in oxygen with the product that forms.",
+			"ua": "Установіть відповідність між речовиною, яку спалюють у кисні, та продуктом реакції."
+		},
+		"solution": {
+			"en": "When a simple substance burns in oxygen, an oxide of that element forms.",
+			"ua": "Під час горіння простої речовини в кисні утворюється оксид відповідного елемента."
+		},
+		"options": [
+			{
+				"en": "Carbon",
+				"ua": "Вуглець"
+			},
+			{
+				"en": "Sulfur",
+				"ua": "Сірка"
+			},
+			{
+				"en": "Phosphorus",
+				"ua": "Фосфор"
+			},
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Iron",
+				"ua": "Залізо"
+			}
+		],
+		"targets": [
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			},
+			{
+				"en": "SO₂",
+				"ua": "SO₂"
+			},
+			{
+				"en": "P₂O₅",
+				"ua": "P₂O₅"
+			},
+			{
+				"en": "MgO",
+				"ua": "MgO"
+			},
+			{
+				"en": "Fe₃O₄",
+				"ua": "Fe₃O₄"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q39-5",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Why can oxygen be collected by displacement of air into a vessel with its mouth up?",
+			"ua": "Чому кисень можна збирати витісненням повітря в посудину, повернуту отвором догори?"
+		},
+		"solution": {
+			"en": "Its molar mass is 32 g/mol against about 29 g/mol for air, so it settles at the bottom and pushes the air out. Poor solubility matters only for collection over water.",
+			"ua": "Його молярна маса 32 г/моль проти приблизно 29 г/моль у повітря, тому він збирається внизу й витісняє повітря. Мала розчинність важлива лише для збирання над водою."
+		},
+		"options": [
+			{
+				"en": "Oxygen is heavier than air",
+				"ua": "Кисень важчий за повітря"
+			},
+			{
+				"en": "Oxygen is lighter than air",
+				"ua": "Кисень легший за повітря"
+			},
+			{
+				"en": "Oxygen dissolves poorly in water",
+				"ua": "Кисень мало розчиняється у воді"
+			},
+			{
+				"en": "Oxygen has no color or smell",
+				"ua": "Кисень не має кольору та запаху"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q39-6",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which substances are used in a school laboratory to obtain oxygen by their decomposition?",
+			"ua": "Які речовини використовують у шкільній лабораторії, щоб добути кисень їхнім розкладанням?"
+		},
+		"solution": {
+			"en": "Hydrogen peroxide with a catalyst and heated potassium permanganate release oxygen. Heated calcium carbonate gives carbon dioxide.",
+			"ua": "Гідроген пероксид із каталізатором та нагрітий калій перманганат виділяють кисень. Кальцій карбонат під час нагрівання дає вуглекислий газ."
+		},
+		"options": [
+			{
+				"en": "Hydrogen peroxide H₂O₂",
+				"ua": "Гідроген пероксид H₂O₂"
+			},
+			{
+				"en": "Potassium permanganate KMnO₄",
+				"ua": "Калій перманганат KMnO₄"
+			},
+			{
+				"en": "Sodium chloride NaCl",
+				"ua": "Натрій хлорид NaCl"
+			},
+			{
+				"en": "Calcium carbonate CaCO₃",
+				"ua": "Кальцій карбонат CaCO₃"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q39-7",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation of the burning of phosphorus in oxygen is balanced correctly?",
+			"ua": "Яке рівняння горіння фосфору в кисні складено правильно?"
+		},
+		"solution": {
+			"en": "Both sides have 4 Phosphorus atoms and 10 Oxygen atoms. Oxygen as a substance is written O₂, not O.",
+			"ua": "В обох частинах 4 атоми Фосфору та 10 атомів Оксигену. Кисень як речовину записують O₂, а не O."
+		},
+		"options": [
+			{
+				"en": "4P + 5O₂ → 2P₂O₅",
+				"ua": "4P + 5O₂ → 2P₂O₅"
+			},
+			{
+				"en": "2P + 5O → P₂O₅",
+				"ua": "2P + 5O → P₂O₅"
+			},
+			{
+				"en": "4P + 3O₂ → 2P₂O₅",
+				"ua": "4P + 3O₂ → 2P₂O₅"
+			},
+			{
+				"en": "2P + 5O₂ → P₂O₅",
+				"ua": "2P + 5O₂ → P₂O₅"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q39-8",
+		"theory": 39,
+		"group": "gases-around-us",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many grams of oxygen are formed when 68 g of hydrogen peroxide decompose completely by 2H₂O₂ → 2H₂O + O₂ (Ar: H 1, O 16)?",
+			"ua": "Скільки грамів кисню утворюється під час повного розкладання 68 г гідроген пероксиду за рівнянням 2H₂O₂ → 2H₂O + O₂ (Ar: H 1, O 16)?"
+		},
+		"solution": {
+			"en": "n(H₂O₂) = 68 : 34 = 2 mol. By the equation this gives 1 mol of O₂, or 32 g.",
+			"ua": "n(H₂O₂) = 68 : 34 = 2 моль. За рівнянням з них утворюється 1 моль O₂, тобто 32 г."
+		},
+		"answer": 32
+	},
+	{
+		"id": "q48-1",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which particle in an atom has no electric charge?",
+			"ua": "Яка частинка в атомі не має електричного заряду?"
+		},
+		"solution": {
+			"en": "A neutron is neutral. A proton is positive, an electron is negative, and the nucleus is positive because of its protons.",
+			"ua": "Нейтрон нейтральний. Протон позитивний, електрон негативний, а ядро позитивне завдяки протонам."
+		},
+		"options": [
+			{
+				"en": "Neutron",
+				"ua": "Нейтрон"
+			},
+			{
+				"en": "Proton",
+				"ua": "Протон"
+			},
+			{
+				"en": "Electron",
+				"ua": "Електрон"
+			},
+			{
+				"en": "Nucleus",
+				"ua": "Ядро"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q48-2",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "Atoms of one element that differ in the number of neutrons are called ___.",
+			"ua": "Атоми одного елемента, які відрізняються числом нейтронів, називають ___."
+		},
+		"solution": {
+			"en": "Isotopes have the same proton number but different nucleon numbers.",
+			"ua": "Ізотопи мають однакове протонне число, але різні нуклонні числа."
+		},
+		"accepted": {
+			"en": [
+				"isotopes",
+				"isotope"
+			],
+			"ua": [
+				"ізотопами",
+				"ізотопи"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q48-3",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "match",
+		"text": {
+			"en": "Match each term of atomic composition with its meaning.",
+			"ua": "Установіть відповідність між поняттям про склад атома та його значенням."
+		},
+		"solution": {
+			"en": "The proton number sets the element, and the nucleon number counts all the particles of the nucleus.",
+			"ua": "Протонне число визначає елемент, а нуклонне число враховує всі частинки ядра."
+		},
+		"options": [
+			{
+				"en": "Proton number",
+				"ua": "Протонне число"
+			},
+			{
+				"en": "Nucleon number",
+				"ua": "Нуклонне число"
+			},
+			{
+				"en": "Nuclide",
+				"ua": "Нуклід"
+			},
+			{
+				"en": "Ion",
+				"ua": "Йон"
+			}
+		],
+		"targets": [
+			{
+				"en": "number of protons in the nucleus",
+				"ua": "число протонів у ядрі"
+			},
+			{
+				"en": "number of protons and neutrons together",
+				"ua": "сумарне число протонів і нейтронів"
+			},
+			{
+				"en": "kind of atoms with definite numbers of protons and neutrons",
+				"ua": "вид атомів із певними числами протонів і нейтронів"
+			},
+			{
+				"en": "charged particle formed when an atom gains or loses electrons",
+				"ua": "заряджена частинка, утворена внаслідок приєднання чи віддавання електронів"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q48-4",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many neutrons are there in the nucleus of the nuclide ⁵⁶₂₆Fe?",
+			"ua": "Скільки нейтронів міститься в ядрі нукліда ⁵⁶₂₆Fe?"
+		},
+		"solution": {
+			"en": "N = A − Z = 56 − 26 = 30.",
+			"ua": "N = A − Z = 56 − 26 = 30."
+		},
+		"answer": 30
+	},
+	{
+		"id": "q48-5",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "The nuclides ¹²C and ¹⁴C have the same number of protons but different numbers of neutrons.",
+			"ua": "Нукліди ¹²C і ¹⁴C мають однакове число протонів, але різне число нейтронів."
+		},
+		"solution": {
+			"en": "Both are Carbon with 6 protons. They have 6 and 8 neutrons.",
+			"ua": "Обидва є Карбоном з 6 протонами. Нейтронів у них 6 і 8."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q48-6",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "How many protons and electrons does the ion ²³Na⁺ have (Sodium is element number 11)?",
+			"ua": "Скільки протонів та електронів має йон ²³Na⁺ (Натрій є елементом номер 11)?"
+		},
+		"solution": {
+			"en": "The charge +1 means one electron was lost, while the number of protons did not change.",
+			"ua": "Заряд +1 означає, що втрачено один електрон, а число протонів не змінилося."
+		},
+		"options": [
+			{
+				"en": "11 protons and 10 electrons",
+				"ua": "11 протонів і 10 електронів"
+			},
+			{
+				"en": "11 protons and 12 electrons",
+				"ua": "11 протонів і 12 електронів"
+			},
+			{
+				"en": "10 protons and 11 electrons",
+				"ua": "10 протонів і 11 електронів"
+			},
+			{
+				"en": "23 protons and 22 electrons",
+				"ua": "23 протони і 22 електрони"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q48-7",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "Natural chlorine consists of 75 % of atoms ³⁵Cl and 25 % of atoms ³⁷Cl. Calculate the relative atomic mass of Chlorine from these isotopes.",
+			"ua": "Природний Хлор складається на 75 % з атомів ³⁵Cl і на 25 % з атомів ³⁷Cl. Обчисліть відносну атомну масу Хлору за цими ізотопами."
+		},
+		"solution": {
+			"en": "Ar = 35 · 0.75 + 37 · 0.25 = 26.25 + 9.25 = 35.5. The simple average 36 ignores the shares of the isotopes.",
+			"ua": "Ar = 35 · 0,75 + 37 · 0,25 = 26,25 + 9,25 = 35,5. Просте середнє 36 не враховує часток ізотопів."
+		},
+		"answer": 35.5
+	},
+	{
+		"id": "q48-8",
+		"theory": 48,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "In a neutral atom the nucleon number is 27 and there are 13 electrons. How many neutrons does its nucleus contain?",
+			"ua": "У нейтральному атомі нуклонне число дорівнює 27, а електронів 13. Скільки нейтронів містить його ядро?"
+		},
+		"solution": {
+			"en": "A neutral atom has as many protons as electrons, 13, so N = 27 − 13 = 14.",
+			"ua": "У нейтральному атомі протонів стільки ж, скільки електронів, тобто 13, тому N = 27 − 13 = 14."
+		},
+		"answer": 14
+	},
+	{
+		"id": "q49-1",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "How many electrons can a p sublevel hold at most (electron structure of atoms)?",
+			"ua": "Скільки електронів щонайбільше вміщує p-підрівень (електронна будова атомів)?"
+		},
+		"solution": {
+			"en": "A p sublevel holds up to 6 electrons. The number 8 is the total for the s and p sublevels of one level.",
+			"ua": "На p-підрівні вміщується до 6 електронів. Число 8 є сумою для s- і p-підрівнів одного рівня."
+		},
+		"options": [
+			{
+				"en": "2",
+				"ua": "2"
+			},
+			{
+				"en": "6",
+				"ua": "6"
+			},
+			{
+				"en": "8",
+				"ua": "8"
+			},
+			{
+				"en": "10",
+				"ua": "10"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q49-2",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The first energy level of an atom has both s and p sublevels.",
+			"ua": "Перший енергетичний рівень атома має і s-підрівень, і p-підрівень."
+		},
+		"solution": {
+			"en": "The first level has only the s sublevel, so it holds no more than 2 electrons.",
+			"ua": "Перший рівень має лише s-підрівень, тому вміщує не більше 2 електронів."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q49-3",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In a neutral atom the number of electrons equals the number of ___ in the nucleus (electron structure of atoms).",
+			"ua": "У нейтральному атомі кількість електронів дорівнює кількості ___ в ядрі (електронна будова атомів)."
+		},
+		"solution": {
+			"en": "The positive charge of the protons balances the negative charge of the electrons.",
+			"ua": "Позитивний заряд протонів урівноважує негативний заряд електронів."
+		},
+		"accepted": {
+			"en": [
+				"protons"
+			],
+			"ua": [
+				"протонів"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q49-4",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which electron configuration belongs to an Aluminium atom (atomic number 13)?",
+			"ua": "Яка електронна формула належить атому Алюмінію (порядковий номер 13)?"
+		},
+		"solution": {
+			"en": "The 13 electrons fill 1s, 2s, 2p and 3s, and one goes to 3p. An s sublevel cannot hold 3 electrons and a p sublevel cannot hold 8.",
+			"ua": "13 електронів заповнюють 1s, 2s, 2p і 3s, а один потрапляє на 3p. На s-підрівні не може бути 3 електрони, а на p-підрівні 8."
+		},
+		"options": [
+			{
+				"en": "1s²2s²2p⁶3s²3p¹",
+				"ua": "1s²2s²2p⁶3s²3p¹"
+			},
+			{
+				"en": "1s²2s²2p⁶3s³",
+				"ua": "1s²2s²2p⁶3s³"
+			},
+			{
+				"en": "1s²2s²2p⁸3s¹",
+				"ua": "1s²2s²2p⁸3s¹"
+			},
+			{
+				"en": "1s²2s²2p⁶3s²3p³",
+				"ua": "1s²2s²2p⁶3s²3p³"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q49-5",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each element with the distribution of its electrons by energy levels.",
+			"ua": "Установіть відповідність між елементами та розподілом їхніх електронів за енергетичними рівнями."
+		},
+		"solution": {
+			"en": "The sum of the numbers equals the atomic number: 3, 8, 12 and 19.",
+			"ua": "Сума чисел дорівнює порядковому номеру: 3, 8, 12 і 19."
+		},
+		"options": [
+			{
+				"en": "Lithium",
+				"ua": "Літій"
+			},
+			{
+				"en": "Oxygen",
+				"ua": "Оксиген"
+			},
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Potassium",
+				"ua": "Калій"
+			}
+		],
+		"targets": [
+			{
+				"en": "2, 1",
+				"ua": "2, 1"
+			},
+			{
+				"en": "2, 6",
+				"ua": "2, 6"
+			},
+			{
+				"en": "2, 8, 2",
+				"ua": "2, 8, 2"
+			},
+			{
+				"en": "2, 8, 8, 1",
+				"ua": "2, 8, 8, 1"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q49-6",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the sublevels in the order in which they are filled with electrons.",
+			"ua": "Розташуйте підрівні в порядку їх заповнення електронами."
+		},
+		"solution": {
+			"en": "For the first 20 elements the order is 1s, 2s, 2p, 3s, 3p, 4s.",
+			"ua": "Для перших 20 елементів порядок такий: 1s, 2s, 2p, 3s, 3p, 4s."
+		},
+		"options": [
+			{
+				"en": "2s",
+				"ua": "2s"
+			},
+			{
+				"en": "2p",
+				"ua": "2p"
+			},
+			{
+				"en": "3s",
+				"ua": "3s"
+			},
+			{
+				"en": "3p",
+				"ua": "3p"
+			},
+			{
+				"en": "4s",
+				"ua": "4s"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q49-7",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "The electron configuration of an atom ends in 3p⁵. What is the atomic number of this element?",
+			"ua": "Електронна формула атома закінчується на 3p⁵. Який порядковий номер цього елемента?"
+		},
+		"solution": {
+			"en": "The full configuration is 1s²2s²2p⁶3s²3p⁵, so there are 2 + 2 + 6 + 2 + 5 = 17 electrons. This is Chlorine.",
+			"ua": "Повна формула 1s²2s²2p⁶3s²3p⁵, отже електронів 2 + 2 + 6 + 2 + 5 = 17. Це Хлор."
+		},
+		"answer": 17
+	},
+	{
+		"id": "q49-8",
+		"theory": 49,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student wrote the electron distribution of a Calcium atom (number 20) as 2, 8, 10. What is the correct distribution?",
+			"ua": "Учень записав розподіл електронів атома Кальцію (номер 20) як 2, 8, 10. Який розподіл правильний?"
+		},
+		"solution": {
+			"en": "The 4s sublevel is filled before 3d, so after eight electrons on the third level the next two go to the fourth level.",
+			"ua": "Підрівень 4s заповнюється раніше за 3d, тому після восьми електронів на третьому рівні два наступні потрапляють на четвертий."
+		},
+		"options": [
+			{
+				"en": "2, 8, 8, 2",
+				"ua": "2, 8, 8, 2"
+			},
+			{
+				"en": "2, 8, 9, 1",
+				"ua": "2, 8, 9, 1"
+			},
+			{
+				"en": "2, 8, 2, 8",
+				"ua": "2, 8, 2, 8"
+			},
+			{
+				"en": "2, 18",
+				"ua": "2, 18"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q51-1",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "According to the modern periodic law, on what do the properties of elements depend periodically?",
+			"ua": "Від чого, за сучасним формулюванням періодичного закону, періодично залежать властивості елементів?"
+		},
+		"solution": {
+			"en": "The modern wording uses the nuclear charge. Mendeleev originally relied on atomic mass.",
+			"ua": "Сучасне формулювання спирається на заряд ядра. Менделєєв спочатку орієнтувався на атомну масу."
+		},
+		"options": [
+			{
+				"en": "On the number of neutrons in the nucleus",
+				"ua": "Від кількості нейтронів у ядрі"
+			},
+			{
+				"en": "On the charge of the atomic nucleus",
+				"ua": "Від заряду ядра атома"
+			},
+			{
+				"en": "On the relative atomic mass",
+				"ua": "Від відносної атомної маси"
+			},
+			{
+				"en": "On the density of the simple substance",
+				"ua": "Від густини простої речовини"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q51-2",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A horizontal row of the periodic table is called a ___.",
+			"ua": "Горизонтальний ряд періодичної системи називають ___."
+		},
+		"solution": {
+			"en": "Horizontal rows are periods, and vertical columns are groups.",
+			"ua": "Горизонтальні ряди є періодами, а вертикальні стовпці групами."
+		},
+		"accepted": {
+			"en": [
+				"period"
+			],
+			"ua": [
+				"періодом",
+				"період"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q51-3",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The second period of the periodic table contains 18 elements.",
+			"ua": "Другий період періодичної системи містить 18 елементів."
+		},
+		"solution": {
+			"en": "The second period has 8 elements, from Lithium to Neon.",
+			"ua": "У другому періоді 8 елементів, від Літію до Неону."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q51-4",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these elements of the third period in order of weakening metallic properties.",
+			"ua": "Розташуйте ці елементи третього періоду в порядку послаблення металічних властивостей."
+		},
+		"solution": {
+			"en": "In a period from left to right metallic properties become weaker.",
+			"ua": "У періоді зліва направо металічні властивості слабшають."
+		},
+		"options": [
+			{
+				"en": "Sodium",
+				"ua": "Натрій"
+			},
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Aluminium",
+				"ua": "Алюміній"
+			},
+			{
+				"en": "Silicon",
+				"ua": "Силіцій"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q51-5",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these atoms has the largest radius (trends in the periodic table)?",
+			"ua": "Який із цих атомів має найбільший радіус (закономірності періодичної системи)?"
+		},
+		"solution": {
+			"en": "In a main subgroup the radius grows from top to bottom, so Potassium has the most energy levels of these atoms.",
+			"ua": "У головній підгрупі радіус зростає зверху вниз, тому з цих атомів Калій має найбільше енергетичних рівнів."
+		},
+		"options": [
+			{
+				"en": "Lithium",
+				"ua": "Літію"
+			},
+			{
+				"en": "Sodium",
+				"ua": "Натрію"
+			},
+			{
+				"en": "Potassium",
+				"ua": "Калію"
+			},
+			{
+				"en": "Fluorine",
+				"ua": "Флуору"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q51-6",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each element with its position in the periodic table (short form).",
+			"ua": "Установіть відповідність між елементами та їхнім положенням у періодичній системі (коротка форма)."
+		},
+		"solution": {
+			"en": "The period shows the number of energy levels, and the group of a main subgroup element shows the number of outer electrons.",
+			"ua": "Період показує кількість енергетичних рівнів, а група для елемента головної підгрупи кількість зовнішніх електронів."
+		},
+		"options": [
+			{
+				"en": "Carbon",
+				"ua": "Карбон"
+			},
+			{
+				"en": "Phosphorus",
+				"ua": "Фосфор"
+			},
+			{
+				"en": "Calcium",
+				"ua": "Кальцій"
+			},
+			{
+				"en": "Chlorine",
+				"ua": "Хлор"
+			}
+		],
+		"targets": [
+			{
+				"en": "period 2, group IV",
+				"ua": "2 період, IV група"
+			},
+			{
+				"en": "period 3, group V",
+				"ua": "3 період, V група"
+			},
+			{
+				"en": "period 4, group II",
+				"ua": "4 період, II група"
+			},
+			{
+				"en": "period 3, group VII",
+				"ua": "3 період, VII група"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q51-7",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which statement about changes from left to right in the third period of the periodic table is correct?",
+			"ua": "Яке твердження про зміни зліва направо в третьому періоді періодичної системи правильне?"
+		},
+		"solution": {
+			"en": "All these atoms have three levels, and the growing nuclear charge pulls the electrons closer.",
+			"ua": "Усі ці атоми мають три рівні, а більший заряд ядра сильніше притягує електрони."
+		},
+		"options": [
+			{
+				"en": "The atomic radius grows because there are more electrons",
+				"ua": "Радіус атома зростає, бо електронів стає більше"
+			},
+			{
+				"en": "The radius decreases and electronegativity increases",
+				"ua": "Радіус зменшується, а електронегативність зростає"
+			},
+			{
+				"en": "The number of energy levels grows by one with each element",
+				"ua": "Кількість енергетичних рівнів з кожним елементом зростає на один"
+			},
+			{
+				"en": "The oxides change from acidic to basic",
+				"ua": "Оксиди змінюються від кислотних до основних"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q51-8",
+		"theory": 51,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "An element is in the third period and in the main subgroup of group VI of the periodic table. What is its atomic number?",
+			"ua": "Елемент розташований у третьому періоді та в головній підгрупі VI групи періодичної системи. Який його порядковий номер?"
+		},
+		"solution": {
+			"en": "It has three levels with 6 outer electrons: 2, 8, 6, which is 16 electrons. This is Sulfur.",
+			"ua": "У нього три рівні та 6 зовнішніх електронів: 2, 8, 6, тобто 16 електронів. Це Сульфур."
+		},
+		"answer": 16
+	},
+	{
+		"id": "q54-1",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the oxidation number of an element in a simple substance?",
+			"ua": "Чому дорівнює ступінь окиснення елемента в простій речовині?"
+		},
+		"solution": {
+			"en": "In a simple substance the atoms are of one element, so the electrons are not shifted to either of them.",
+			"ua": "У простій речовині атоми одного елемента, тому електрони не зміщуються до жодного з них."
+		},
+		"options": [
+			{
+				"en": "+1",
+				"ua": "+1"
+			},
+			{
+				"en": "0",
+				"ua": "0"
+			},
+			{
+				"en": "The group number",
+				"ua": "Номеру групи"
+			},
+			{
+				"en": "−2",
+				"ua": "−2"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q54-2",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In compounds Fluorine always has the oxidation number −1.",
+			"ua": "У сполуках Флуор завжди має ступінь окиснення −1."
+		},
+		"solution": {
+			"en": "Fluorine is the most electronegative element, so shared electrons are always shifted to it.",
+			"ua": "Флуор є найбільш електронегативним елементом, тому спільні електрони завжди зміщені до нього."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q54-3",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The sum of the oxidation numbers of all atoms in a neutral compound equals ___.",
+			"ua": "Сума ступенів окиснення всіх атомів у нейтральній сполуці дорівнює ___."
+		},
+		"solution": {
+			"en": "A compound as a whole has no charge.",
+			"ua": "Сполука загалом не має заряду."
+		},
+		"accepted": {
+			"en": [
+				"zero",
+				"0"
+			],
+			"ua": [
+				"нулю",
+				"0",
+				"нуль"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q54-4",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "What is the oxidation number of Sulfur in sulfuric acid H₂SO₄ (finding oxidation numbers)? Write it as a number.",
+			"ua": "Який ступінь окиснення Сульфуру в сульфатній кислоті H₂SO₄ (визначення ступеня окиснення)? Запишіть числом."
+		},
+		"solution": {
+			"en": "2 · (+1) + x + 4 · (−2) = 0, so x = +6.",
+			"ua": "2 · (+1) + x + 4 · (−2) = 0, отже x = +6."
+		},
+		"answer": 6
+	},
+	{
+		"id": "q54-5",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each formula with the oxidation number of Nitrogen in it.",
+			"ua": "Установіть відповідність між формулами та ступенем окиснення Нітрогену в них."
+		},
+		"solution": {
+			"en": "Hydrogen has +1 and Oxygen −2, and in the simple substance the value is 0.",
+			"ua": "Гідроген має +1, Оксиген −2, а в простій речовині значення дорівнює 0."
+		},
+		"options": [
+			{
+				"en": "NH₃",
+				"ua": "NH₃"
+			},
+			{
+				"en": "N₂",
+				"ua": "N₂"
+			},
+			{
+				"en": "NO",
+				"ua": "NO"
+			},
+			{
+				"en": "NO₂",
+				"ua": "NO₂"
+			}
+		],
+		"targets": [
+			{
+				"en": "−3",
+				"ua": "−3"
+			},
+			{
+				"en": "0",
+				"ua": "0"
+			},
+			{
+				"en": "+2",
+				"ua": "+2"
+			},
+			{
+				"en": "+4",
+				"ua": "+4"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q54-6",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which is the formula of the compound of Aluminium (oxidation number +3) with Sulfur (oxidation number −2)?",
+			"ua": "Яка формула сполуки Алюмінію (ступінь окиснення +3) із Сульфуром (ступінь окиснення −2)?"
+		},
+		"solution": {
+			"en": "The least common multiple of 3 and 2 is 6, so there are 2 Aluminium atoms and 3 Sulfur atoms.",
+			"ua": "Найменше спільне кратне 3 і 2 дорівнює 6, тому атомів Алюмінію 2, а Сульфуру 3."
+		},
+		"options": [
+			{
+				"en": "Al₃S₂",
+				"ua": "Al₃S₂"
+			},
+			{
+				"en": "Al₂S₃",
+				"ua": "Al₂S₃"
+			},
+			{
+				"en": "AlS",
+				"ua": "AlS"
+			},
+			{
+				"en": "AlS₃",
+				"ua": "AlS₃"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q54-7",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What is the oxidation number of Chromium in the dichromate ion Cr₂O₇²⁻? Write it as a number.",
+			"ua": "Який ступінь окиснення Хрому в дихромат-йоні Cr₂O₇²⁻? Запишіть числом."
+		},
+		"solution": {
+			"en": "2x + 7 · (−2) = −2, so 2x = +12 and x = +6.",
+			"ua": "2x + 7 · (−2) = −2, звідси 2x = +12 і x = +6."
+		},
+		"answer": 6
+	},
+	{
+		"id": "q54-8",
+		"theory": 54,
+		"group": "atomic-structure-and-the-periodic-law",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "In which compound does Oxygen have the oxidation number −1?",
+			"ua": "У якій сполуці Оксиген має ступінь окиснення −1?"
+		},
+		"solution": {
+			"en": "In the peroxide H₂O₂ each Oxygen atom has −1. In OF₂ it has +2, and in water and calcium oxide −2.",
+			"ua": "У пероксиді H₂O₂ кожен атом Оксигену має −1. В OF₂ він має +2, а у воді та кальцій оксиді −2."
+		},
+		"options": [
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "CaO",
+				"ua": "CaO"
+			},
+			{
+				"en": "H₂O₂",
+				"ua": "H₂O₂"
+			},
+			{
+				"en": "OF₂",
+				"ua": "OF₂"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q56-1",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "By what is a covalent bond formed?",
+			"ua": "Чим утворюється ковалентний зв’язок?"
+		},
+		"solution": {
+			"en": "In a covalent bond the atoms share pairs of electrons. Attraction of ions is an ionic bond.",
+			"ua": "У ковалентному зв’язку атоми мають спільні пари електронів. Притягання йонів є йонним зв’язком."
+		},
+		"options": [
+			{
+				"en": "By shared electron pairs",
+				"ua": "Спільними електронними парами"
+			},
+			{
+				"en": "By attraction of oppositely charged ions",
+				"ua": "Притяганням протилежно заряджених йонів"
+			},
+			{
+				"en": "By the transfer of protons between nuclei",
+				"ua": "Переходом протонів між ядрами"
+			},
+			{
+				"en": "By attraction of two nuclei to each other",
+				"ua": "Притяганням двох ядер одне до одного"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q56-2",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In the nitrogen molecule N₂ the atoms are joined by a triple covalent bond.",
+			"ua": "У молекулі азоту N₂ атоми сполучені потрійним ковалентним зв’язком."
+		},
+		"solution": {
+			"en": "Each Nitrogen atom lacks 3 electrons, so the atoms form three shared pairs.",
+			"ua": "Кожному атому Нітрогену бракує 3 електронів, тому атоми утворюють три спільні пари."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q56-3",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A covalent bond in which the shared pair is shifted to one of the atoms is called ___.",
+			"ua": "Ковалентний зв’язок, у якому спільна пара зміщена до одного з атомів, називають ___."
+		},
+		"solution": {
+			"en": "The pair is shifted to the more electronegative atom, so the bond has two poles.",
+			"ua": "Пара зміщена до більш електронегативного атома, тому зв’язок має два полюси."
+		},
+		"accepted": {
+			"en": [
+				"polar",
+				"a polar bond"
+			],
+			"ua": [
+				"полярним",
+				"полярний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q56-4",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which substances have a covalent nonpolar bond?",
+			"ua": "У яких речовинах зв’язок ковалентний неполярний?"
+		},
+		"solution": {
+			"en": "A nonpolar bond joins identical non-metal atoms. In HCl and water the bonds are polar, and NaCl is ionic.",
+			"ua": "Неполярний зв’язок сполучає однакові неметалічні атоми. У HCl та воді зв’язки полярні, а в NaCl зв’язок йонний."
+		},
+		"options": [
+			{
+				"en": "Cl₂",
+				"ua": "Cl₂"
+			},
+			{
+				"en": "H₂",
+				"ua": "H₂"
+			},
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "NaCl",
+				"ua": "NaCl"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q56-5",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each molecule with the number of shared electron pairs in it.",
+			"ua": "Установіть відповідність між молекулами та кількістю спільних електронних пар у них."
+		},
+		"solution": {
+			"en": "Each of these molecules has single bonds only, one for every Hydrogen atom.",
+			"ua": "У кожній із цих молекул лише одинарні зв’язки, по одному на кожен атом Гідрогену."
+		},
+		"options": [
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "NH₃",
+				"ua": "NH₃"
+			},
+			{
+				"en": "CH₄",
+				"ua": "CH₄"
+			}
+		],
+		"targets": [
+			{
+				"en": "one",
+				"ua": "одна"
+			},
+			{
+				"en": "two",
+				"ua": "дві"
+			},
+			{
+				"en": "three",
+				"ua": "три"
+			},
+			{
+				"en": "four",
+				"ua": "чотири"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q56-6",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "In the hydrogen fluoride molecule H–F, to which atom is the shared electron pair shifted?",
+			"ua": "До якого атома зміщена спільна електронна пара в молекулі гідроген флуориду (фтороводню) H–F?"
+		},
+		"solution": {
+			"en": "Fluorine is more electronegative, so the electron density and the charge δ− are on it.",
+			"ua": "Флуор електронегативніший, тому електронна густина та заряд δ− зосереджені на ньому."
+		},
+		"options": [
+			{
+				"en": "To Hydrogen, which gets a partial negative charge",
+				"ua": "До Гідрогену, який набуває часткового негативного заряду"
+			},
+			{
+				"en": "To Fluorine, which gets a partial negative charge",
+				"ua": "До Флуору, який набуває часткового негативного заряду"
+			},
+			{
+				"en": "To Fluorine, which gets a partial positive charge",
+				"ua": "До Флуору, який набуває часткового позитивного заряду"
+			},
+			{
+				"en": "To neither atom, the pair is in the middle",
+				"ua": "До жодного, пара розміщена посередині"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q56-7",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many shared electron pairs are there in a molecule of ethene C₂H₄, where the Carbon atoms are joined by a double bond?",
+			"ua": "Скільки спільних електронних пар у молекулі етену C₂H₄, в якій атоми Карбону сполучені подвійним зв’язком?"
+		},
+		"solution": {
+			"en": "The double bond C=C is 2 pairs, and four C–H bonds are 4 more: 6 in all.",
+			"ua": "Подвійний зв’язок C=C містить 2 пари, а чотири зв’язки C–H ще 4: разом 6."
+		},
+		"answer": 6
+	},
+	{
+		"id": "q56-8",
+		"theory": 56,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student says that the bond in the oxygen molecule O₂ is polar because Oxygen is very electronegative. What is wrong?",
+			"ua": "Учень стверджує, що зв’язок у молекулі кисню O₂ полярний, бо Оксиген дуже електронегативний. У чому помилка?"
+		},
+		"solution": {
+			"en": "Polarity depends on the difference in electronegativity, which is zero here. A double bond between different atoms, as in C=O, is polar.",
+			"ua": "Полярність залежить від різниці електронегативностей, а тут вона дорівнює нулю. Подвійний зв’язок між різними атомами, як C=O, полярний."
+		},
+		"options": [
+			{
+				"en": "Oxygen is in fact not electronegative",
+				"ua": "Насправді Оксиген не є електронегативним"
+			},
+			{
+				"en": "The bond in O₂ is ionic",
+				"ua": "Зв’язок в O₂ йонний"
+			},
+			{
+				"en": "Two identical atoms attract the shared pairs equally",
+				"ua": "Два однакові атоми притягують спільні пари однаково"
+			},
+			{
+				"en": "A double bond can never be polar",
+				"ua": "Подвійний зв’язок ніколи не буває полярним"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q58-1",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is an ionic bond?",
+			"ua": "Що таке йонний зв’язок?"
+		},
+		"solution": {
+			"en": "An ionic bond is the electrostatic attraction of cations and anions.",
+			"ua": "Йонний зв’язок є електростатичним притяганням катіонів та аніонів."
+		},
+		"options": [
+			{
+				"en": "A shared electron pair between two identical atoms",
+				"ua": "Спільна електронна пара між двома однаковими атомами"
+			},
+			{
+				"en": "The attraction between oppositely charged ions",
+				"ua": "Притягання між протилежно зарядженими йонами"
+			},
+			{
+				"en": "The attraction between two molecules",
+				"ua": "Притягання між двома молекулами"
+			},
+			{
+				"en": "The repulsion between ions with the same charge",
+				"ua": "Відштовхування між однаково зарядженими йонами"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q58-2",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Dry crystals of sodium chloride do not conduct electricity, but its melt does.",
+			"ua": "Сухі кристали натрій хлориду не проводять електричного струму, а його розплав проводить."
+		},
+		"solution": {
+			"en": "In a crystal the ions are fixed in place, and in the melt they can move.",
+			"ua": "У кристалі йони закріплені на місцях, а в розплаві можуть рухатися."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q58-3",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A positively charged ion is called a ___ (ionic bonding).",
+			"ua": "Позитивно заряджений йон називають ___ (йонний зв’язок)."
+		},
+		"solution": {
+			"en": "Positive ions are cations, and negative ions are anions.",
+			"ua": "Позитивні йони називають катіонами, а негативні аніонами."
+		},
+		"accepted": {
+			"en": [
+				"cation"
+			],
+			"ua": [
+				"катіоном",
+				"катіон"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q58-4",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these substances have an ionic bond?",
+			"ua": "Які з цих речовин мають йонний зв’язок?"
+		},
+		"solution": {
+			"en": "KBr and MgO are compounds of an active metal with a non-metal. The others contain only non-metals and have covalent bonds.",
+			"ua": "KBr і MgO є сполуками активних металічних елементів із неметалічними. Інші містять лише неметалічні елементи й мають ковалентні зв’язки."
+		},
+		"options": [
+			{
+				"en": "KBr",
+				"ua": "KBr"
+			},
+			{
+				"en": "MgO",
+				"ua": "MgO"
+			},
+			{
+				"en": "HBr",
+				"ua": "HBr"
+			},
+			{
+				"en": "O₂",
+				"ua": "O₂"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q58-5",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each particle with the distribution of its electrons by levels.",
+			"ua": "Установіть відповідність між частинками та розподілом їхніх електронів за рівнями."
+		},
+		"solution": {
+			"en": "A cation has lost its outer electrons, and an anion has completed its outer level.",
+			"ua": "Катіон втратив зовнішні електрони, а аніон доповнив свій зовнішній рівень."
+		},
+		"options": [
+			{
+				"en": "Li⁺",
+				"ua": "Li⁺"
+			},
+			{
+				"en": "F⁻",
+				"ua": "F⁻"
+			},
+			{
+				"en": "K⁺",
+				"ua": "K⁺"
+			},
+			{
+				"en": "Na (atom)",
+				"ua": "Na (атом)"
+			}
+		],
+		"targets": [
+			{
+				"en": "2",
+				"ua": "2"
+			},
+			{
+				"en": "2, 8",
+				"ua": "2, 8"
+			},
+			{
+				"en": "2, 8, 8",
+				"ua": "2, 8, 8"
+			},
+			{
+				"en": "2, 8, 1",
+				"ua": "2, 8, 1"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q58-6",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "What happens when a Magnesium atom turns into the ion Mg²⁺?",
+			"ua": "Що відбувається, коли атом Магнію перетворюється на йон Mg²⁺?"
+		},
+		"solution": {
+			"en": "The nucleus does not change. Losing two negative electrons leaves a charge of 2+.",
+			"ua": "Ядро не змінюється. Після втрати двох негативних електронів залишається заряд 2+."
+		},
+		"options": [
+			{
+				"en": "It takes two electrons",
+				"ua": "Він приймає два електрони"
+			},
+			{
+				"en": "It gives away two electrons",
+				"ua": "Він віддає два електрони"
+			},
+			{
+				"en": "It takes two protons",
+				"ua": "Він приймає два протони"
+			},
+			{
+				"en": "It gives away two protons",
+				"ua": "Він віддає два протони"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q58-7",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many electrons does the sulfide ion S²⁻ contain if the atomic number of Sulfur is 16 (ionic bonding)?",
+			"ua": "Скільки електронів містить сульфід-йон S²⁻, якщо порядковий номер Сульфуру 16 (йонний зв’язок)?"
+		},
+		"solution": {
+			"en": "A neutral atom has 16 electrons, and the charge 2− means two more: 16 + 2 = 18.",
+			"ua": "У нейтральному атомі 16 електронів, а заряд 2− означає ще два: 16 + 2 = 18."
+		},
+		"answer": 18
+	},
+	{
+		"id": "q58-8",
+		"theory": 58,
+		"group": "chemical-bonds-and-structure-of-substances",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which formula does the ionic compound of Aluminium and Oxygen have?",
+			"ua": "Яку формулу має йонна сполука Алюмінію з Оксигеном?"
+		},
+		"solution": {
+			"en": "The ions are Al³⁺ and O²⁻. Two cations give 6+ and three anions give 6−, so the total charge is zero.",
+			"ua": "Йони Al³⁺ та O²⁻. Два катіони дають 6+, а три аніони 6−, тому загальний заряд дорівнює нулю."
+		},
+		"options": [
+			{
+				"en": "AlO",
+				"ua": "AlO"
+			},
+			{
+				"en": "Al₃O₂",
+				"ua": "Al₃O₂"
+			},
+			{
+				"en": "Al₂O₃",
+				"ua": "Al₂O₃"
+			},
+			{
+				"en": "AlO₃",
+				"ua": "AlO₃"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q64-1",
+		"theory": 64,
+		"group": "solutions",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which ratio gives the mass fraction of a solute in a solution?",
+			"ua": "Яке відношення дає масову частку розчиненої речовини в розчині?"
+		},
+		"solution": {
+			"en": "The solute is compared with the whole solution, not only with the solvent.",
+			"ua": "Розчинену речовину порівнюють з усім розчином, а не лише з розчинником."
+		},
+		"options": [
+			{
+				"en": "Mass of solute to mass of solution",
+				"ua": "Маси речовини до маси розчину"
+			},
+			{
+				"en": "Mass of solute to mass of solvent",
+				"ua": "Маси речовини до маси розчинника"
+			},
+			{
+				"en": "Mass of solvent to mass of solution",
+				"ua": "Маси розчинника до маси розчину"
+			},
+			{
+				"en": "Mass of solution to mass of solute",
+				"ua": "Маси розчину до маси речовини"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q64-2",
+		"theory": 64,
+		"group": "solutions",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In a solution, the mass of the solution is the sum of the masses of the solute and the ___.",
+			"ua": "Маса розчину дорівнює сумі мас розчиненої речовини та ___."
+		},
+		"solution": {
+			"en": "A solution consists of a solute and a solvent, so their masses add up.",
+			"ua": "Розчин складається з розчиненої речовини та розчинника, тому їхні маси додають."
+		},
+		"accepted": {
+			"en": [
+				"solvent"
+			],
+			"ua": [
+				"розчинника",
+				"розчинник"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q64-3",
+		"theory": 64,
+		"group": "solutions",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A 5% sugar solution with a mass of 100 g contains 100 g of water.",
+			"ua": "У розчині цукру масою 100 г з масовою часткою 5% міститься 100 г води."
+		},
+		"solution": {
+			"en": "The mass of the solution includes the sugar: 0.05 · 100 = 5 g of sugar and 95 g of water.",
+			"ua": "Маса розчину охоплює і цукор: 0,05 · 100 = 5 г цукру та 95 г води."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q64-4",
+		"theory": 64,
+		"group": "solutions",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "20 g of salt are dissolved in 180 g of water. What is the mass fraction of salt in the solution, in percent?",
+			"ua": "20 г солі розчинили у 180 г води. Чому дорівнює масова частка солі в розчині у відсотках?"
+		},
+		"solution": {
+			"en": "The solution has a mass of 200 g, and 20 : 200 = 0.1, which is 10%.",
+			"ua": "Маса розчину 200 г, а 20 : 200 = 0,1, тобто 10%."
+		},
+		"answer": 10
+	},
+	{
+		"id": "q64-5",
+		"theory": 64,
+		"group": "solutions",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many grams of water are needed to prepare 300 g of a sodium chloride solution with a mass fraction of 4%?",
+			"ua": "Скільки грамів води потрібно, щоб приготувати 300 г розчину натрій хлориду з масовою часткою 4%?"
+		},
+		"solution": {
+			"en": "The salt mass is 0.04 · 300 = 12 g, so the water mass is 300 − 12 = 288 g.",
+			"ua": "Маса солі 0,04 · 300 = 12 г, отже маса води 300 − 12 = 288 г."
+		},
+		"answer": 288
+	},
+	{
+		"id": "q64-6",
+		"theory": 64,
+		"group": "solutions",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each salt solution (mass of salt and mass of water) with the mass fraction of salt.",
+			"ua": "Установіть відповідність між розчином солі (маса солі та маса води) і масовою часткою солі."
+		},
+		"solution": {
+			"en": "In each case the salt mass is divided by the sum of the salt and water masses.",
+			"ua": "У кожному разі масу солі ділять на суму мас солі та води."
+		},
+		"options": [
+			{
+				"en": "10 g of salt and 90 g of water",
+				"ua": "10 г солі та 90 г води"
+			},
+			{
+				"en": "10 g of salt and 40 g of water",
+				"ua": "10 г солі та 40 г води"
+			},
+			{
+				"en": "30 g of salt and 70 g of water",
+				"ua": "30 г солі та 70 г води"
+			},
+			{
+				"en": "5 g of salt and 95 g of water",
+				"ua": "5 г солі та 95 г води"
+			}
+		],
+		"targets": [
+			{
+				"en": "10%",
+				"ua": "10%"
+			},
+			{
+				"en": "20%",
+				"ua": "20%"
+			},
+			{
+				"en": "30%",
+				"ua": "30%"
+			},
+			{
+				"en": "5%",
+				"ua": "5%"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q64-7",
+		"theory": 64,
+		"group": "solutions",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "100 g of a 10% salt solution are mixed with 300 g of a 30% solution of the same salt. What is the mass fraction of salt in the new solution, in percent?",
+			"ua": "100 г розчину солі з масовою часткою 10% змішали з 300 г розчину тієї самої солі з масовою часткою 30%. Яка масова частка солі в новому розчині у відсотках?"
+		},
+		"solution": {
+			"en": "The salt mass is 10 + 90 = 100 g and the solution mass is 400 g, so 100 : 400 = 25%.",
+			"ua": "Маса солі 10 + 90 = 100 г, маса розчину 400 г, отже 100 : 400 = 25%."
+		},
+		"answer": 25
+	},
+	{
+		"id": "q64-8",
+		"theory": 64,
+		"group": "solutions",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "250 g of an 8% salt solution are evaporated, removing 50 g of water, and no salt crystallizes. What is the mass fraction of salt now, in percent?",
+			"ua": "З 250 г розчину солі з масовою часткою 8% випарували 50 г води, сіль не кристалізувалася. Якою стала масова частка солі у відсотках?"
+		},
+		"solution": {
+			"en": "The salt mass stays 20 g and the solution mass becomes 200 g, so 20 : 200 = 10%.",
+			"ua": "Маса солі лишається 20 г, а маса розчину стає 200 г, отже 20 : 200 = 10%."
+		},
+		"answer": 10
+	},
+	{
+		"id": "q71-1",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these substances is a non-electrolyte in aqueous solution?",
+			"ua": "Яка з цих речовин є неелектролітом у водному розчині?"
+		},
+		"solution": {
+			"en": "Sugar dissolves as whole molecules and forms no ions. Salts, alkalis and acids are electrolytes.",
+			"ua": "Цукор розчиняється цілими молекулами та йонів не утворює. Солі, луги й кислоти є електролітами."
+		},
+		"options": [
+			{
+				"en": "Sugar",
+				"ua": "Цукор"
+			},
+			{
+				"en": "Sodium chloride",
+				"ua": "Натрій хлорид"
+			},
+			{
+				"en": "Potassium hydroxide",
+				"ua": "Калій гідроксид"
+			},
+			{
+				"en": "Nitric acid",
+				"ua": "Нітратна кислота"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q71-2",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "Positively charged ions formed during electrolytic dissociation are called ___.",
+			"ua": "Позитивно заряджені йони, що утворюються під час електролітичної дисоціації, називають ___."
+		},
+		"solution": {
+			"en": "Positive ions are cations, and negative ions are anions.",
+			"ua": "Позитивні йони називають катіонами, а негативні аніонами."
+		},
+		"accepted": {
+			"en": [
+				"cations",
+				"cation"
+			],
+			"ua": [
+				"катіонами",
+				"катіони"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q71-3",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Electrolytic dissociation happens only when an electric current passes through the solution.",
+			"ua": "Електролітична дисоціація відбувається лише тоді, коли через розчин пропускають електричний струм."
+		},
+		"solution": {
+			"en": "Ions appear during dissolving or melting. The current only makes them move in a directed way.",
+			"ua": "Йони з’являються під час розчинення чи плавлення. Струм лише змушує їх рухатися напрямлено."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q71-4",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation correctly shows the dissociation of calcium chloride?",
+			"ua": "Яке рівняння правильно показує дисоціацію кальцій хлориду?"
+		},
+		"solution": {
+			"en": "The index 2 becomes the coefficient before the chloride ion, and the charges add up to zero.",
+			"ua": "Індекс 2 стає коефіцієнтом перед хлорид-йоном, а сума зарядів дорівнює нулю."
+		},
+		"options": [
+			{
+				"en": "CaCl₂ → Ca²⁺ + 2Cl⁻",
+				"ua": "CaCl₂ → Ca²⁺ + 2Cl⁻"
+			},
+			{
+				"en": "CaCl₂ → Ca²⁺ + Cl₂⁻",
+				"ua": "CaCl₂ → Ca²⁺ + Cl₂⁻"
+			},
+			{
+				"en": "CaCl₂ → Ca⁺ + 2Cl⁻",
+				"ua": "CaCl₂ → Ca⁺ + 2Cl⁻"
+			},
+			{
+				"en": "CaCl₂ → Ca²⁺ + Cl²⁻",
+				"ua": "CaCl₂ → Ca²⁺ + Cl²⁻"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q71-5",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each electrolyte with the ions it gives during dissociation.",
+			"ua": "Установіть відповідність між електролітом та йонами, які він дає під час дисоціації."
+		},
+		"solution": {
+			"en": "The index shows how many ions of each kind appear, and complex ions stay whole.",
+			"ua": "Індекс показує, скільки йонів кожного виду утворюється, а складні йони не розпадаються."
+		},
+		"options": [
+			{
+				"en": "H₂SO₄",
+				"ua": "H₂SO₄"
+			},
+			{
+				"en": "Ba(OH)₂",
+				"ua": "Ba(OH)₂"
+			},
+			{
+				"en": "K₂CO₃",
+				"ua": "K₂CO₃"
+			},
+			{
+				"en": "Mg(NO₃)₂",
+				"ua": "Mg(NO₃)₂"
+			}
+		],
+		"targets": [
+			{
+				"en": "2H⁺ and SO₄²⁻",
+				"ua": "2H⁺ та SO₄²⁻"
+			},
+			{
+				"en": "Ba²⁺ and 2OH⁻",
+				"ua": "Ba²⁺ та 2OH⁻"
+			},
+			{
+				"en": "2K⁺ and CO₃²⁻",
+				"ua": "2K⁺ та CO₃²⁻"
+			},
+			{
+				"en": "Mg²⁺ and 2NO₃⁻",
+				"ua": "Mg²⁺ та 2NO₃⁻"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q71-6",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these substances are weak electrolytes in aqueous solution?",
+			"ua": "Які з цих речовин є слабкими електролітами у водному розчині?"
+		},
+		"solution": {
+			"en": "Ethanoic acid and hydrogen sulfide dissociate only partly. The other three dissociate almost completely.",
+			"ua": "Етанова кислота та сірководень дисоціюють лише частково. Три інші речовини дисоціюють майже повністю."
+		},
+		"options": [
+			{
+				"en": "Ethanoic acid CH₃COOH",
+				"ua": "Етанова кислота CH₃COOH"
+			},
+			{
+				"en": "Hydrogen sulfide H₂S",
+				"ua": "Сірководень H₂S"
+			},
+			{
+				"en": "Hydrogen chloride HCl",
+				"ua": "Гідроген хлорид HCl"
+			},
+			{
+				"en": "Sodium hydroxide NaOH",
+				"ua": "Натрій гідроксид NaOH"
+			},
+			{
+				"en": "Potassium nitrate KNO₃",
+				"ua": "Калій нітрат KNO₃"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q71-7",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many moles of ions are formed in the complete dissociation of 2 mol of aluminium sulfate Al₂(SO₄)₃?",
+			"ua": "Скільки молів йонів утворюється під час повної дисоціації 2 моль алюміній сульфату Al₂(SO₄)₃?"
+		},
+		"solution": {
+			"en": "One mole gives 2 mol of Al³⁺ and 3 mol of SO₄²⁻, 5 mol of ions, so 2 mol give 10.",
+			"ua": "Один моль дає 2 моль Al³⁺ та 3 моль SO₄²⁻, тобто 5 моль йонів, а 2 моль дають 10."
+		},
+		"answer": 10
+	},
+	{
+		"id": "q71-8",
+		"theory": 71,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Solutions contain 1 mol of each salt and dissociation is complete. Which salt gives the largest total number of ions?",
+			"ua": "У розчинах є по 1 моль кожної солі, дисоціація повна. Яка сіль дає найбільше йонів загалом?"
+		},
+		"solution": {
+			"en": "Fe₂(SO₄)₃ gives 5 mol of ions, K₃PO₄ gives 4, Ca(NO₃)₂ gives 3 and CuSO₄ gives 2.",
+			"ua": "Fe₂(SO₄)₃ дає 5 моль йонів, K₃PO₄ дає 4, Ca(NO₃)₂ дає 3, а CuSO₄ дає 2."
+		},
+		"options": [
+			{
+				"en": "Fe₂(SO₄)₃",
+				"ua": "Fe₂(SO₄)₃"
+			},
+			{
+				"en": "K₃PO₄",
+				"ua": "K₃PO₄"
+			},
+			{
+				"en": "Ca(NO₃)₂",
+				"ua": "Ca(NO₃)₂"
+			},
+			{
+				"en": "CuSO₄",
+				"ua": "CuSO₄"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q75-1",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "multi",
+		"text": {
+			"en": "Which products allow an ion exchange reaction in solution to go to the end?",
+			"ua": "Утворення яких продуктів дає змогу реакції йонного обміну в розчині відбутися до кінця?"
+		},
+		"solution": {
+			"en": "Ions must leave the solution or bind: into a precipitate, gas or water.",
+			"ua": "Йони мають залишити розчин або зв’язатися: в осад, газ чи воду."
+		},
+		"options": [
+			{
+				"en": "A precipitate",
+				"ua": "Осаду"
+			},
+			{
+				"en": "A gas",
+				"ua": "Газу"
+			},
+			{
+				"en": "Water",
+				"ua": "Води"
+			},
+			{
+				"en": "A soluble strong electrolyte",
+				"ua": "Розчинного сильного електроліту"
+			},
+			{
+				"en": "Only free ions",
+				"ua": "Лише вільних йонів"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q75-2",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In an ion exchange reaction, an insoluble product that falls out of the solution is called a ___.",
+			"ua": "Нерозчинний продукт реакції йонного обміну, який випадає з розчину, називають ___."
+		},
+		"solution": {
+			"en": "A precipitate is marked with the arrow ↓ in the equation.",
+			"ua": "Осад позначають у рівнянні стрілкою ↓."
+		},
+		"accepted": {
+			"en": [
+				"precipitate"
+			],
+			"ua": [
+				"осадом",
+				"осад"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q75-3",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In an ionic equation of an exchange reaction, the insoluble salt BaSO₄ is written as separate ions.",
+			"ua": "У йонному рівнянні реакції обміну нерозчинну сіль BaSO₄ записують окремими йонами."
+		},
+		"solution": {
+			"en": "A precipitate is written as a whole formula, BaSO₄↓.",
+			"ua": "Осад записують цілою формулою BaSO₄↓."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q75-4",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which pair of aqueous solutions reacts with the formation of a precipitate in an ion exchange reaction?",
+			"ua": "Яка пара водних розчинів вступає в реакцію йонного обміну з утворенням осаду?"
+		},
+		"solution": {
+			"en": "Ag⁺ and Cl⁻ form insoluble AgCl. In the other pairs all possible products are soluble.",
+			"ua": "Ag⁺ і Cl⁻ утворюють нерозчинний AgCl. В інших парах усі можливі продукти розчинні."
+		},
+		"options": [
+			{
+				"en": "AgNO₃ and KCl",
+				"ua": "AgNO₃ та KCl"
+			},
+			{
+				"en": "NaNO₃ and KCl",
+				"ua": "NaNO₃ та KCl"
+			},
+			{
+				"en": "NaCl and K₂SO₄",
+				"ua": "NaCl та K₂SO₄"
+			},
+			{
+				"en": "NaOH and KNO₃",
+				"ua": "NaOH та KNO₃"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q75-5",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each pair of reactants with the net ionic equation of their ion exchange reaction.",
+			"ua": "Установіть відповідність між парою реагентів і скороченим йонним рівнянням реакції йонного обміну."
+		},
+		"solution": {
+			"en": "Only the ions that form water, a precipitate or a gas remain in the net equation.",
+			"ua": "У скороченому рівнянні лишаються тільки йони, що утворюють воду, осад або газ."
+		},
+		"options": [
+			{
+				"en": "NaOH and HNO₃",
+				"ua": "NaOH та HNO₃"
+			},
+			{
+				"en": "BaCl₂ and H₂SO₄",
+				"ua": "BaCl₂ та H₂SO₄"
+			},
+			{
+				"en": "K₂CO₃ and HCl",
+				"ua": "K₂CO₃ та HCl"
+			},
+			{
+				"en": "CuCl₂ and KOH",
+				"ua": "CuCl₂ та KOH"
+			}
+		],
+		"targets": [
+			{
+				"en": "H⁺ + OH⁻ → H₂O",
+				"ua": "H⁺ + OH⁻ → H₂O"
+			},
+			{
+				"en": "Ba²⁺ + SO₄²⁻ → BaSO₄↓",
+				"ua": "Ba²⁺ + SO₄²⁻ → BaSO₄↓"
+			},
+			{
+				"en": "CO₃²⁻ + 2H⁺ → H₂O + CO₂↑",
+				"ua": "CO₃²⁻ + 2H⁺ → H₂O + CO₂↑"
+			},
+			{
+				"en": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓",
+				"ua": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q75-6",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the steps of writing a net ionic equation for an ion exchange reaction in order.",
+			"ua": "Розташуйте за порядком кроки складання скороченого йонного рівняння реакції йонного обміну."
+		},
+		"solution": {
+			"en": "The full ionic form comes from the molecular one, and the net equation from the full one.",
+			"ua": "Повне йонне рівняння складають із молекулярного, а скорочене з повного."
+		},
+		"options": [
+			{
+				"en": "Write and balance the molecular equation",
+				"ua": "Записати молекулярне рівняння та дібрати коефіцієнти"
+			},
+			{
+				"en": "Write the full ionic equation",
+				"ua": "Записати повне йонне рівняння"
+			},
+			{
+				"en": "Cross out the identical ions on both sides",
+				"ua": "Викреслити однакові йони в обох частинах"
+			},
+			{
+				"en": "Check atoms and charges in the net equation",
+				"ua": "Перевірити атоми й заряди в скороченому рівнянні"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q75-7",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "In the net ionic equation of the ion exchange reaction of Fe₂(SO₄)₃ solution with NaOH solution, written with the smallest whole coefficients, what is the coefficient before OH⁻?",
+			"ua": "У скороченому йонному рівнянні реакції йонного обміну між розчинами Fe₂(SO₄)₃ та NaOH з найменшими цілими коефіцієнтами який коефіцієнт стоїть перед OH⁻?"
+		},
+		"solution": {
+			"en": "The smallest equation is Fe³⁺ + 3OH⁻ → Fe(OH)₃↓.",
+			"ua": "Найпростіше рівняння: Fe³⁺ + 3OH⁻ → Fe(OH)₃↓."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q75-8",
+		"theory": 75,
+		"group": "electrolytes-and-reactions-in-solutions",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which molecular equation of an ion exchange reaction corresponds to the net ionic equation H⁺ + OH⁻ → H₂O?",
+			"ua": "Яке молекулярне рівняння реакції йонного обміну відповідає скороченому йонному рівнянню H⁺ + OH⁻ → H₂O?"
+		},
+		"solution": {
+			"en": "Both the alkali and the acid must be strong and soluble. Cu(OH)₂, CuO and H₂S are not split into ions.",
+			"ua": "І луг, і кислота мають бути сильними та розчинними. Cu(OH)₂, CuO та H₂S на йони не розписують."
+		},
+		"options": [
+			{
+				"en": "KOH + HCl → KCl + H₂O",
+				"ua": "KOH + HCl → KCl + H₂O"
+			},
+			{
+				"en": "Cu(OH)₂ + 2HCl → CuCl₂ + 2H₂O",
+				"ua": "Cu(OH)₂ + 2HCl → CuCl₂ + 2H₂O"
+			},
+			{
+				"en": "KOH + H₂S → KHS + H₂O",
+				"ua": "KOH + H₂S → KHS + H₂O"
+			},
+			{
+				"en": "CuO + 2HCl → CuCl₂ + H₂O",
+				"ua": "CuO + 2HCl → CuCl₂ + H₂O"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q80-1",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these substances is a basic oxide?",
+			"ua": "Яка з цих речовин є основним оксидом?"
+		},
+		"solution": {
+			"en": "CaO is a metal oxide to which the base Ca(OH)₂ corresponds. SO₃ and P₂O₅ are acidic, and CO is non-salt-forming.",
+			"ua": "CaO є оксидом металічного елемента, якому відповідає основа Ca(OH)₂. SO₃ та P₂O₅ кислотні, а CO несолетворний."
+		},
+		"options": [
+			{
+				"en": "CaO",
+				"ua": "CaO"
+			},
+			{
+				"en": "SO₃",
+				"ua": "SO₃"
+			},
+			{
+				"en": "CO",
+				"ua": "CO"
+			},
+			{
+				"en": "P₂O₅",
+				"ua": "P₂O₅"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q80-2",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In oxides, the oxidation number of the element ___ is −2.",
+			"ua": "В оксидах ступінь окиснення −2 має елемент ___."
+		},
+		"solution": {
+			"en": "By definition an oxide is a compound of two elements with Oxygen in the oxidation number −2.",
+			"ua": "За означенням оксид є сполукою двох елементів з Оксигеном у ступені окиснення −2."
+		},
+		"accepted": {
+			"en": [
+				"Oxygen",
+				"O"
+			],
+			"ua": [
+				"Оксиген",
+				"O"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q80-3",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Carbon(II) oxide CO is a non-salt-forming oxide.",
+			"ua": "Карбон(II) оксид CO є несолетворним оксидом."
+		},
+		"solution": {
+			"en": "CO forms no salts in ordinary reactions with acids or alkalis at school level.",
+			"ua": "CO не утворює солей у звичайних реакціях з кислотами чи лугами, які вивчають у школі."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q80-4",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each acidic oxide with the acid that corresponds to it.",
+			"ua": "Установіть відповідність між кислотним оксидом і кислотою, що йому відповідає."
+		},
+		"solution": {
+			"en": "The oxidation number of the element is the same in the oxide and in its acid.",
+			"ua": "Ступінь окиснення елемента в оксиді та у відповідній кислоті однаковий."
+		},
+		"options": [
+			{
+				"en": "SO₃",
+				"ua": "SO₃"
+			},
+			{
+				"en": "SO₂",
+				"ua": "SO₂"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			},
+			{
+				"en": "P₂O₅",
+				"ua": "P₂O₅"
+			}
+		],
+		"targets": [
+			{
+				"en": "H₂SO₄",
+				"ua": "H₂SO₄"
+			},
+			{
+				"en": "H₂SO₃",
+				"ua": "H₂SO₃"
+			},
+			{
+				"en": "H₂CO₃",
+				"ua": "H₂CO₃"
+			},
+			{
+				"en": "H₃PO₄",
+				"ua": "H₃PO₄"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q80-5",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which oxide reacts with water under ordinary conditions to form an alkali?",
+			"ua": "Який оксид за звичайних умов реагує з водою з утворенням лугу?"
+		},
+		"solution": {
+			"en": "Sodium oxide gives NaOH. CuO and SiO₂ do not react with water, and SO₂ gives an acid.",
+			"ua": "Натрій оксид дає NaOH. CuO та SiO₂ з водою не реагують, а SO₂ дає кислоту."
+		},
+		"options": [
+			{
+				"en": "Na₂O",
+				"ua": "Na₂O"
+			},
+			{
+				"en": "CuO",
+				"ua": "CuO"
+			},
+			{
+				"en": "SiO₂",
+				"ua": "SiO₂"
+			},
+			{
+				"en": "SO₂",
+				"ua": "SO₂"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q80-6",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "With which of these substances does calcium oxide CaO react?",
+			"ua": "З якими з цих речовин реагує кальцій оксид CaO?"
+		},
+		"solution": {
+			"en": "A basic oxide reacts with acids, acidic oxides and, for calcium, with water. It does not react with alkalis or basic oxides.",
+			"ua": "Основний оксид реагує з кислотами, кислотними оксидами, а кальцій оксид і з водою. З лугами та основними оксидами він не реагує."
+		},
+		"options": [
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "MgO",
+				"ua": "MgO"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q80-7",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "In the equation of the reaction of the oxide P₂O₅ with sodium hydroxide that gives sodium phosphate Na₃PO₄ and water, what is the coefficient before NaOH?",
+			"ua": "У рівнянні реакції оксиду P₂O₅ з натрій гідроксидом, що дає натрій ортофосфат Na₃PO₄ та воду, який коефіцієнт стоїть перед NaOH?"
+		},
+		"solution": {
+			"en": "P₂O₅ + 6NaOH → 2Na₃PO₄ + 3H₂O.",
+			"ua": "P₂O₅ + 6NaOH → 2Na₃PO₄ + 3H₂O."
+		},
+		"answer": 6
+	},
+	{
+		"id": "q80-8",
+		"theory": 80,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "In the oxide transformation chain Cu → CuO → CuSO₄, which substance turns CuO into CuSO₄?",
+			"ua": "У ланцюжку перетворень з оксидом Cu → CuO → CuSO₄ яка речовина перетворює CuO на CuSO₄?"
+		},
+		"solution": {
+			"en": "CuO is a basic oxide, so it reacts with sulfuric acid: CuO + H₂SO₄ → CuSO₄ + H₂O.",
+			"ua": "CuO є основним оксидом, тож реагує з сульфатною кислотою: CuO + H₂SO₄ → CuSO₄ + H₂O."
+		},
+		"options": [
+			{
+				"en": "H₂SO₄",
+				"ua": "H₂SO₄"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "SO₂",
+				"ua": "SO₂"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q82-1",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these bases is an alkali?",
+			"ua": "Яка з цих основ є лугом?"
+		},
+		"solution": {
+			"en": "Potassium hydroxide dissolves well in water. The other three bases are practically insoluble.",
+			"ua": "Калій гідроксид добре розчиняється у воді. Три інші основи практично нерозчинні."
+		},
+		"options": [
+			{
+				"en": "KOH",
+				"ua": "KOH"
+			},
+			{
+				"en": "Cu(OH)₂",
+				"ua": "Cu(OH)₂"
+			},
+			{
+				"en": "Fe(OH)₃",
+				"ua": "Fe(OH)₃"
+			},
+			{
+				"en": "Mg(OH)₂",
+				"ua": "Mg(OH)₂"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q82-2",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The reaction between a base and an acid that forms a salt and water is called ___.",
+			"ua": "Реакцію між основою та кислотою, що дає сіль і воду, називають реакцією ___."
+		},
+		"solution": {
+			"en": "In neutralization the base and the acid cancel each other’s properties.",
+			"ua": "Під час нейтралізації основа та кислота взаємно позбавляють одна одну своїх властивостей."
+		},
+		"accepted": {
+			"en": [
+				"neutralization",
+				"neutralisation"
+			],
+			"ua": [
+				"нейтралізації"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q82-3",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Phenolphthalein turns crimson in a solution of an alkali.",
+			"ua": "У розчині лугу фенолфталеїн стає малиновим."
+		},
+		"solution": {
+			"en": "The hydroxide ions of an alkali give phenolphthalein a crimson color.",
+			"ua": "Гідроксид-йони лугу надають фенолфталеїну малинового кольору."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q82-4",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each base formula with its name.",
+			"ua": "Установіть відповідність між формулою основи та її назвою."
+		},
+		"solution": {
+			"en": "The number of OH groups shows the oxidation number of the metallic element.",
+			"ua": "Кількість груп OH показує ступінь окиснення металічного елемента."
+		},
+		"options": [
+			{
+				"en": "Fe(OH)₂",
+				"ua": "Fe(OH)₂"
+			},
+			{
+				"en": "Fe(OH)₃",
+				"ua": "Fe(OH)₃"
+			},
+			{
+				"en": "Ca(OH)₂",
+				"ua": "Ca(OH)₂"
+			},
+			{
+				"en": "LiOH",
+				"ua": "LiOH"
+			}
+		],
+		"targets": [
+			{
+				"en": "Iron(II) hydroxide",
+				"ua": "Ферум(II) гідроксид"
+			},
+			{
+				"en": "Iron(III) hydroxide",
+				"ua": "Ферум(III) гідроксид"
+			},
+			{
+				"en": "Calcium hydroxide",
+				"ua": "Кальцій гідроксид"
+			},
+			{
+				"en": "Lithium hydroxide",
+				"ua": "Літій гідроксид"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q82-5",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation correctly shows the thermal decomposition of the base iron(III) hydroxide?",
+			"ua": "Яке рівняння правильно показує розкладання основи ферум(III) гідроксиду під час нагрівання?"
+		},
+		"solution": {
+			"en": "An insoluble base decomposes into an oxide with the same oxidation number and water, with balanced atoms.",
+			"ua": "Нерозчинна основа розкладається на оксид з тим самим ступенем окиснення та воду, а атоми мають бути зрівняні."
+		},
+		"options": [
+			{
+				"en": "2Fe(OH)₃ → Fe₂O₃ + 3H₂O",
+				"ua": "2Fe(OH)₃ → Fe₂O₃ + 3H₂O"
+			},
+			{
+				"en": "Fe(OH)₃ → FeO + H₂O",
+				"ua": "Fe(OH)₃ → FeO + H₂O"
+			},
+			{
+				"en": "2Fe(OH)₃ → 2Fe + 3H₂O + O₂",
+				"ua": "2Fe(OH)₃ → 2Fe + 3H₂O + O₂"
+			},
+			{
+				"en": "Fe(OH)₃ → Fe₂O₃ + H₂O",
+				"ua": "Fe(OH)₃ → Fe₂O₃ + H₂O"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q82-6",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "With which of these substances does a solution of the base sodium hydroxide react?",
+			"ua": "З якими з цих речовин реагує розчин основи натрій гідроксиду?"
+		},
+		"solution": {
+			"en": "An alkali reacts with acids, acidic oxides and salts that give a precipitate. KCl gives none and CaO is basic.",
+			"ua": "Луг реагує з кислотами, кислотними оксидами та солями, що дають осад. З KCl осаду немає, а CaO є основним оксидом."
+		},
+		"options": [
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "CO₂",
+				"ua": "CO₂"
+			},
+			{
+				"en": "CuSO₄",
+				"ua": "CuSO₄"
+			},
+			{
+				"en": "KCl",
+				"ua": "KCl"
+			},
+			{
+				"en": "CaO",
+				"ua": "CaO"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q82-7",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "In the reaction of the base Ca(OH)₂ with phosphoric acid H₃PO₄ giving the salt Ca₃(PO₄)₂ and water, with the smallest whole coefficients, what is the coefficient before water?",
+			"ua": "У реакції основи Ca(OH)₂ з ортофосфатною кислотою H₃PO₄ з утворенням солі Ca₃(PO₄)₂ та води за найменших цілих коефіцієнтів який коефіцієнт стоїть перед водою?"
+		},
+		"solution": {
+			"en": "3Ca(OH)₂ + 2H₃PO₄ → Ca₃(PO₄)₂ + 6H₂O.",
+			"ua": "3Ca(OH)₂ + 2H₃PO₄ → Ca₃(PO₄)₂ + 6H₂O."
+		},
+		"answer": 6
+	},
+	{
+		"id": "q82-8",
+		"theory": 82,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A blue precipitate of a base formed after two solutions were mixed, and on heating it turned black. Which pair of solutions was mixed?",
+			"ua": "Після змішування двох розчинів утворився блакитний осад основи, який при нагріванні почорнів. Яку пару розчинів змішали?"
+		},
+		"solution": {
+			"en": "The blue precipitate is Cu(OH)₂, which decomposes into black CuO.",
+			"ua": "Блакитний осад є Cu(OH)₂, який розкладається до чорного CuO."
+		},
+		"options": [
+			{
+				"en": "CuSO₄ and NaOH",
+				"ua": "CuSO₄ та NaOH"
+			},
+			{
+				"en": "FeCl₃ and NaOH",
+				"ua": "FeCl₃ та NaOH"
+			},
+			{
+				"en": "MgCl₂ and KOH",
+				"ua": "MgCl₂ та KOH"
+			},
+			{
+				"en": "BaCl₂ and Na₂SO₄",
+				"ua": "BaCl₂ та Na₂SO₄"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-1",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these formulas belongs to an acid?",
+			"ua": "Яка з цих формул належить кислоті?"
+		},
+		"solution": {
+			"en": "H₂SO₄ consists of hydrogen atoms and the acid residue SO₄. NaOH is a base, CaO an oxide and KCl a salt.",
+			"ua": "H₂SO₄ складається з атомів Гідрогену та кислотного залишку SO₄. NaOH є основою, CaO оксидом, а KCl сіллю."
+		},
+		"options": [
+			{
+				"en": "H₂SO₄",
+				"ua": "H₂SO₄"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "CaO",
+				"ua": "CaO"
+			},
+			{
+				"en": "KCl",
+				"ua": "KCl"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-2",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In a solution of an acid, litmus turns ___.",
+			"ua": "У розчині кислоти лакмус забарвлюється в ___ колір."
+		},
+		"solution": {
+			"en": "Acids give hydrogen ions, which turn litmus red.",
+			"ua": "Кислоти дають йони Гідрогену, через які лакмус стає червоним."
+		},
+		"accepted": {
+			"en": [
+				"red"
+			],
+			"ua": [
+				"червоний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q84-3",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Phosphate (orthophosphate) acid H₃PO₄ is a tribasic acid.",
+			"ua": "Фосфатна (ортофосфатна) кислота H₃PO₄ є триосновною."
+		},
+		"solution": {
+			"en": "Its molecule has three hydrogen atoms that can be replaced by metal atoms.",
+			"ua": "Її молекула має три атоми Гідрогену, здатні заміщуватися на атоми металу."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-4",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each acid formula with its name.",
+			"ua": "Установіть відповідність між формулою кислоти та її назвою."
+		},
+		"solution": {
+			"en": "The name of an acid comes from its main element: chlorine, nitrogen, sulfur or carbon.",
+			"ua": "Назва кислоти походить від її головного елемента: Хлору, Нітрогену, Сульфуру чи Карбону."
+		},
+		"options": [
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "HNO₃",
+				"ua": "HNO₃"
+			},
+			{
+				"en": "H₂SO₃",
+				"ua": "H₂SO₃"
+			},
+			{
+				"en": "H₂CO₃",
+				"ua": "H₂CO₃"
+			}
+		],
+		"targets": [
+			{
+				"en": "chloride (hydrochloric) acid",
+				"ua": "хлоридна кислота"
+			},
+			{
+				"en": "nitrate (nitric) acid",
+				"ua": "нітратна кислота"
+			},
+			{
+				"en": "sulfite acid",
+				"ua": "сульфітна кислота"
+			},
+			{
+				"en": "carbonate acid",
+				"ua": "карбонатна кислота"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q84-5",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which metals displace hydrogen from dilute hydrochloric acid?",
+			"ua": "Які метали витісняють водень із розведеної хлоридної кислоти?"
+		},
+		"solution": {
+			"en": "Zinc and magnesium stand before hydrogen in the activity series, copper and silver stand after it.",
+			"ua": "Цинк і магній стоять у ряду активності до водню, а мідь і срібло після нього."
+		},
+		"options": [
+			{
+				"en": "Zinc",
+				"ua": "Цинк"
+			},
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Copper",
+				"ua": "Мідь"
+			},
+			{
+				"en": "Silver",
+				"ua": "Срібло"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q84-6",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "What forms when an acid reacts with a basic oxide?",
+			"ua": "Що утворюється під час реакції кислоти з основним оксидом?"
+		},
+		"solution": {
+			"en": "For example, CuO + H₂SO₄ → CuSO₄ + H₂O. Hydrogen is released with metals, not with oxides.",
+			"ua": "Наприклад, CuO + H₂SO₄ → CuSO₄ + H₂O. Водень виділяється з металами, а не з оксидами."
+		},
+		"options": [
+			{
+				"en": "A salt and water",
+				"ua": "Сіль і вода"
+			},
+			{
+				"en": "A salt and hydrogen",
+				"ua": "Сіль і водень"
+			},
+			{
+				"en": "A base and water",
+				"ua": "Основа і вода"
+			},
+			{
+				"en": "A salt and oxygen",
+				"ua": "Сіль і кисень"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-7",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "Write and balance the equation of the reaction of magnesium oxide with hydrochloric acid. What is the sum of all its coefficients?",
+			"ua": "Складіть і збалансуйте рівняння реакції магній оксиду з хлоридною кислотою. Чому дорівнює сума всіх його коефіцієнтів?"
+		},
+		"solution": {
+			"en": "MgO + 2HCl → MgCl₂ + H₂O, so the sum is 1 + 2 + 1 + 1 = 5.",
+			"ua": "MgO + 2HCl → MgCl₂ + H₂O, тому сума дорівнює 1 + 2 + 1 + 1 = 5."
+		},
+		"answer": 5
+	},
+	{
+		"id": "q84-8",
+		"theory": 84,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which list contains only substances that react with dilute sulfate (sulfuric) acid?",
+			"ua": "У якому переліку лише речовини, що реагують із розведеною сульфатною кислотою?"
+		},
+		"solution": {
+			"en": "Iron is before hydrogen, MgO is a basic oxide and NaOH is a base. Cu and Ag do not react, and CO₂ is an acidic oxide.",
+			"ua": "Залізо стоїть до водню, MgO є основним оксидом, а NaOH основою. Cu та Ag не реагують, а CO₂ є кислотним оксидом."
+		},
+		"options": [
+			{
+				"en": "Fe, MgO, NaOH",
+				"ua": "Fe, MgO, NaOH"
+			},
+			{
+				"en": "Cu, MgO, NaOH",
+				"ua": "Cu, MgO, NaOH"
+			},
+			{
+				"en": "Fe, CO₂, KOH",
+				"ua": "Fe, CO₂, KOH"
+			},
+			{
+				"en": "Ag, CuO, Ca(OH)₂",
+				"ua": "Ag, CuO, Ca(OH)₂"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-1",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these substances is an acid salt?",
+			"ua": "Яка з цих речовин є кислою сіллю?"
+		},
+		"solution": {
+			"en": "NaHCO₃ has a metal and an acid residue that still contains hydrogen. H₂CO₃ is an acid, not a salt.",
+			"ua": "NaHCO₃ містить метал і кислотний залишок, у якому ще є Гідроген. H₂CO₃ є кислотою, а не сіллю."
+		},
+		"options": [
+			{
+				"en": "NaHCO₃",
+				"ua": "NaHCO₃"
+			},
+			{
+				"en": "Na₂CO₃",
+				"ua": "Na₂CO₃"
+			},
+			{
+				"en": "H₂CO₃",
+				"ua": "H₂CO₃"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-2",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A salt in which all the replaceable hydrogen of the acid is replaced by a metal is called a ___ salt.",
+			"ua": "Сіль, у якій весь Гідроген кислоти, здатний заміщуватися, заміщений на метал, називають ___ сіллю."
+		},
+		"solution": {
+			"en": "A normal salt such as Na₂SO₄ keeps no replaceable hydrogen.",
+			"ua": "Середня сіль, наприклад Na₂SO₄, не зберігає Гідрогену, здатного заміщуватися."
+		},
+		"accepted": {
+			"en": [
+				"normal"
+			],
+			"ua": [
+				"середньою",
+				"середня",
+				"нормальною"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q88-3",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Iron can displace copper from a solution of copper(II) sulfate.",
+			"ua": "Залізо може витіснити мідь із розчину купрум(II) сульфату."
+		},
+		"solution": {
+			"en": "Iron is more active than copper: Fe + CuSO₄ → FeSO₄ + Cu.",
+			"ua": "Залізо активніше за мідь: Fe + CuSO₄ → FeSO₄ + Cu."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-4",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each salt formula with its name.",
+			"ua": "Установіть відповідність між формулою солі та її назвою."
+		},
+		"solution": {
+			"en": "SO₄ is sulfate, SO₃ sulfite, S sulfide, and hydrogen left in the residue is named hydrogen.",
+			"ua": "SO₄ є сульфатом, SO₃ сульфітом, S сульфідом, а Гідроген у залишку позначають часткою «гідроген»."
+		},
+		"options": [
+			{
+				"en": "K₂SO₄",
+				"ua": "K₂SO₄"
+			},
+			{
+				"en": "KHSO₄",
+				"ua": "KHSO₄"
+			},
+			{
+				"en": "K₂SO₃",
+				"ua": "K₂SO₃"
+			},
+			{
+				"en": "K₂S",
+				"ua": "K₂S"
+			}
+		],
+		"targets": [
+			{
+				"en": "potassium sulfate",
+				"ua": "калій сульфат"
+			},
+			{
+				"en": "potassium hydrogensulfate",
+				"ua": "калій гідрогенсульфат"
+			},
+			{
+				"en": "potassium sulfite",
+				"ua": "калій сульфіт"
+			},
+			{
+				"en": "potassium sulfide",
+				"ua": "калій сульфід"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q88-5",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which pair of salt solutions forms a white precipitate?",
+			"ua": "Яка пара розчинів солей утворює білий осад?"
+		},
+		"solution": {
+			"en": "Silver chloride is insoluble: Ag⁺ + Cl⁻ → AgCl↓. The other pairs give only soluble salts.",
+			"ua": "Аргентум хлорид нерозчинний: Ag⁺ + Cl⁻ → AgCl↓. Інші пари дають лише розчинні солі."
+		},
+		"options": [
+			{
+				"en": "AgNO₃ and NaCl",
+				"ua": "AgNO₃ та NaCl"
+			},
+			{
+				"en": "NaNO₃ and KCl",
+				"ua": "NaNO₃ та KCl"
+			},
+			{
+				"en": "K₂SO₄ and NaCl",
+				"ua": "K₂SO₄ та NaCl"
+			},
+			{
+				"en": "NaCl and KNO₃",
+				"ua": "NaCl та KNO₃"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-6",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which substances react with a solution of copper(II) chloride?",
+			"ua": "Які речовини реагують із розчином купрум(II) хлориду?"
+		},
+		"solution": {
+			"en": "NaOH gives a precipitate of Cu(OH)₂, and zinc is more active than copper. Silver and KNO₃ do not react.",
+			"ua": "NaOH дає осад Cu(OH)₂, а цинк активніший за мідь. Срібло та KNO₃ не реагують."
+		},
+		"options": [
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "Zinc",
+				"ua": "Цинк"
+			},
+			{
+				"en": "Silver",
+				"ua": "Срібло"
+			},
+			{
+				"en": "KNO₃",
+				"ua": "KNO₃"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q88-7",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "In the equation of the reaction between barium chloride BaCl₂ and sodium sulfate Na₂SO₄, what coefficient stands before NaCl?",
+			"ua": "У рівнянні реакції між барій хлоридом BaCl₂ і натрій сульфатом Na₂SO₄ який коефіцієнт стоїть перед NaCl?"
+		},
+		"solution": {
+			"en": "BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl: there are two sodium and two chlorine atoms on each side.",
+			"ua": "BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl: з обох боків по два атоми Натрію та Хлору."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q88-8",
+		"theory": 88,
+		"group": "main-classes-of-inorganic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which substance turns the acid salt NaHCO₃ into the normal salt Na₂CO₃ without releasing a gas?",
+			"ua": "Яка речовина перетворює кислу сіль NaHCO₃ на середню сіль Na₂CO₃ без виділення газу?"
+		},
+		"solution": {
+			"en": "NaHCO₃ + NaOH → Na₂CO₃ + H₂O. An acid such as HCl would release carbon dioxide instead.",
+			"ua": "NaHCO₃ + NaOH → Na₂CO₃ + H₂O. Кислота, як-от HCl, натомість вивільнила б вуглекислий газ."
+		},
+		"options": [
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "NaCl",
+				"ua": "NaCl"
+			},
+			{
+				"en": "Na₂SO₄",
+				"ua": "Na₂SO₄"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q92-1",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What do the coefficients in a balanced chemical equation show about the substances?",
+			"ua": "Що показують коефіцієнти в збалансованому хімічному рівнянні щодо речовин?"
+		},
+		"solution": {
+			"en": "Coefficients count particles, so they give the mole ratio. The mass ratio is found only after using molar masses.",
+			"ua": "Коефіцієнти рахують частинки, тому задають співвідношення в молях. Маси знаходять лише з урахуванням молярних мас."
+		},
+		"options": [
+			{
+				"en": "The ratio of their amounts of substance",
+				"ua": "Співвідношення їхніх кількостей речовини"
+			},
+			{
+				"en": "The ratio of their masses in grams",
+				"ua": "Співвідношення їхніх мас у грамах"
+			},
+			{
+				"en": "The ratio of their molar masses",
+				"ua": "Співвідношення їхніх молярних мас"
+			},
+			{
+				"en": "The ratio of their densities",
+				"ua": "Співвідношення їхніх густин"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q92-2",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In calculations with equations, the amount of substance is found by dividing the mass by the ___ mass.",
+			"ua": "В обчисленнях за рівняннями кількість речовини знаходять, поділивши масу на ___ масу."
+		},
+		"solution": {
+			"en": "n = m : M, where M is the molar mass in g/mol.",
+			"ua": "n = m : M, де M молярна маса в г/моль."
+		},
+		"accepted": {
+			"en": [
+				"molar"
+			],
+			"ua": [
+				"молярну",
+				"молярна"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q92-3",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "For gases measured under the same conditions, the volumes of reactants relate as their coefficients in the equation.",
+			"ua": "Для газів, виміряних за однакових умов, об’єми реагентів відносяться як їхні коефіцієнти в рівнянні."
+		},
+		"solution": {
+			"en": "Equal amounts of any gases occupy equal volumes under the same conditions.",
+			"ua": "Однакові кількості будь-яких газів за однакових умов займають однакові об’єми."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q92-4",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the steps of finding a product mass from a reactant mass by an equation in order.",
+			"ua": "Розташуйте за порядком кроки обчислення маси продукту за масою реагенту за рівнянням."
+		},
+		"solution": {
+			"en": "The equation gives the ratio, so it comes first; mass is calculated last from the moles of the product.",
+			"ua": "Рівняння задає співвідношення, тому воно перше; масу обчислюють наприкінці за кількістю речовини продукту."
+		},
+		"options": [
+			{
+				"en": "Write and balance the equation",
+				"ua": "Записати рівняння та дібрати коефіцієнти"
+			},
+			{
+				"en": "Find the moles of the reactant",
+				"ua": "Знайти кількість речовини реагенту"
+			},
+			{
+				"en": "Find the moles of the product by the coefficients",
+				"ua": "Знайти кількість речовини продукту за коефіцієнтами"
+			},
+			{
+				"en": "Turn the moles of the product into mass",
+				"ua": "Перевести кількість речовини продукту в масу"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q92-5",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "According to 2H₂ + O₂ → 2H₂O, how many moles of oxygen are needed to burn 6 mol of hydrogen?",
+			"ua": "За рівнянням 2H₂ + O₂ → 2H₂O скільки молів кисню потрібно для згоряння 6 моль водню?"
+		},
+		"solution": {
+			"en": "The ratio H₂ : O₂ is 2 : 1, so 6 mol of hydrogen need 3 mol of oxygen.",
+			"ua": "Співвідношення H₂ : O₂ дорівнює 2 : 1, тому на 6 моль водню треба 3 моль кисню."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q92-6",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "What mass of water in grams forms when 4 g of hydrogen burn completely, 2H₂ + O₂ → 2H₂O? (M of H₂ is 2 g/mol, M of H₂O is 18 g/mol.)",
+			"ua": "Яка маса води в грамах утвориться під час повного згоряння 4 г водню, 2H₂ + O₂ → 2H₂O? (M водню H₂ 2 г/моль, M води 18 г/моль.)"
+		},
+		"solution": {
+			"en": "n(H₂) = 4 : 2 = 2 mol, n(H₂O) = 2 mol, and 2 × 18 = 36 g.",
+			"ua": "n(H₂) = 4 : 2 = 2 моль, n(H₂O) = 2 моль, а 2 × 18 = 36 г."
+		},
+		"answer": 36
+	},
+	{
+		"id": "q92-7",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What volume of hydrogen in liters (standard conditions) is released when 5.4 g of aluminum react, 2Al + 6HCl → 2AlCl₃ + 3H₂? (M of Al is 27 g/mol, molar volume 22.4 L/mol.)",
+			"ua": "Який об’єм водню в літрах (н. у.) виділиться під час реакції 5,4 г алюмінію, 2Al + 6HCl → 2AlCl₃ + 3H₂? (M Al 27 г/моль, молярний об’єм 22,4 л/моль.)"
+		},
+		"solution": {
+			"en": "n(Al) = 0.2 mol, n(H₂) = 0.2 × 3 : 2 = 0.3 mol, and 0.3 × 22.4 = 6.72 L.",
+			"ua": "n(Al) = 0,2 моль, n(H₂) = 0,2 × 3 : 2 = 0,3 моль, а 0,3 × 22,4 = 6,72 л."
+		},
+		"answer": 6.72
+	},
+	{
+		"id": "q92-8",
+		"theory": 92,
+		"group": "calculations-with-reaction-equations",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil solving a problem on 2Mg + O₂ → 2MgO wrote that 48 g of magnesium need 24 g of oxygen. What is wrong? (Mg 24, O 16.)",
+			"ua": "Учень, розв’язуючи задачу за рівнянням 2Mg + O₂ → 2MgO, записав, що на 48 г магнію потрібно 24 г кисню. У чому помилка? (Mg 24, O 16.)"
+		},
+		"solution": {
+			"en": "48 g of Mg are 2 mol, they need 1 mol of O₂, which is 32 g.",
+			"ua": "48 г Mg це 2 моль, для них потрібен 1 моль O₂, тобто 32 г."
+		},
+		"options": [
+			{
+				"en": "The mole ratio 2 : 1 was applied to grams, but 32 g of oxygen are needed",
+				"ua": "Співвідношення молів 2 : 1 застосовано до грамів, а потрібно 32 г кисню"
+			},
+			{
+				"en": "Oxygen was treated as a gas, but 48 g of oxygen are needed",
+				"ua": "Кисень вважали газом, а потрібно 48 г кисню"
+			},
+			{
+				"en": "The equation is not balanced, but 16 g of oxygen are needed",
+				"ua": "Рівняння не збалансоване, а потрібно 16 г кисню"
+			},
+			{
+				"en": "The molar mass of Mg is 12 g/mol, so 64 g of oxygen are needed",
+				"ua": "Молярна маса Mg 12 г/моль, тому потрібно 64 г кисню"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q100-1",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What are isomers in organic chemistry?",
+			"ua": "Що таке ізомери в органічній хімії?"
+		},
+		"solution": {
+			"en": "Isomers share the composition but differ in the order of bonds. The CH₂ difference describes homologs, and atoms with different neutrons are isotopes.",
+			"ua": "Ізомери мають однаковий склад, але різний порядок зв’язків. Різниця на CH₂ характеризує гомологи, а атоми з різними нейтронами є ізотопами."
+		},
+		"options": [
+			{
+				"en": "Substances with the same molecular formula but different structure",
+				"ua": "Речовини з однаковою молекулярною формулою, але різною будовою"
+			},
+			{
+				"en": "Substances of one class that differ by CH₂ groups",
+				"ua": "Речовини одного класу, що відрізняються на групи CH₂"
+			},
+			{
+				"en": "Atoms of one element with different numbers of neutrons",
+				"ua": "Атоми одного елемента з різною кількістю нейтронів"
+			},
+			{
+				"en": "Substances with different formulas but the same structure",
+				"ua": "Речовини з різними формулами, але однаковою будовою"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q100-2",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In organic compounds the valency of carbon equals ___ (write a number or a word).",
+			"ua": "В органічних сполуках валентність Карбону дорівнює ___ (напишіть число або слово)."
+		},
+		"solution": {
+			"en": "A carbon atom forms four bonds in organic molecules.",
+			"ua": "Атом Карбону в органічних молекулах утворює чотири зв’язки."
+		},
+		"accepted": {
+			"en": [
+				"4",
+				"four"
+			],
+			"ua": [
+				"чотири",
+				"4",
+				"IV"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q100-3",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The properties of an organic substance depend only on its composition, not on the order in which its atoms are bonded.",
+			"ua": "Властивості органічної речовини залежать лише від її складу, а не від порядку сполучення атомів у молекулі."
+		},
+		"solution": {
+			"en": "They depend on both. Isomers have the same composition but different structure and different properties.",
+			"ua": "Вони залежать і від складу, і від будови. Ізомери мають однаковий склад, але різну будову та різні властивості."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q100-4",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each pair of substances with how they are related.",
+			"ua": "Установіть відповідність між парою речовин та їхнім співвідношенням."
+		},
+		"solution": {
+			"en": "CH₄ and C₂H₆ differ by CH₂, the alcohol and ether share C₂H₆O, and writing a formula from the other end changes nothing.",
+			"ua": "CH₄ і C₂H₆ відрізняються на CH₂, спирт та етер мають C₂H₆O, а запис формули з іншого кінця нічого не змінює."
+		},
+		"options": [
+			{
+				"en": "CH₄ and C₂H₆",
+				"ua": "CH₄ та C₂H₆"
+			},
+			{
+				"en": "CH₃–CH₂–OH and CH₃–O–CH₃",
+				"ua": "CH₃–CH₂–OH та CH₃–O–CH₃"
+			},
+			{
+				"en": "CH₃–CH₂–OH and HO–CH₂–CH₃",
+				"ua": "CH₃–CH₂–OH та HO–CH₂–CH₃"
+			}
+		],
+		"targets": [
+			{
+				"en": "homologs",
+				"ua": "гомологи"
+			},
+			{
+				"en": "isomers",
+				"ua": "ізомери"
+			},
+			{
+				"en": "the same substance",
+				"ua": "одна й та сама речовина"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q100-5",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which substance is a homolog of ethane CH₃–CH₃?",
+			"ua": "Яка речовина є гомологом етану CH₃–CH₃?"
+		},
+		"solution": {
+			"en": "Propane has a similar structure and differs from ethane by one CH₂ group. The others belong to different classes.",
+			"ua": "Пропан має схожу будову та відрізняється від етану на одну групу CH₂. Інші речовини належать до інших класів."
+		},
+		"options": [
+			{
+				"en": "CH₃–CH₂–CH₃",
+				"ua": "CH₃–CH₂–CH₃"
+			},
+			{
+				"en": "CH₂=CH₂",
+				"ua": "CH₂=CH₂"
+			},
+			{
+				"en": "CH≡CH",
+				"ua": "CH≡CH"
+			},
+			{
+				"en": "CH₃–CH₂–OH",
+				"ua": "CH₃–CH₂–OH"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q100-6",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which formulas show isomers of pentane C₅H₁₂?",
+			"ua": "Які формули показують ізомери пентану C₅H₁₂?"
+		},
+		"solution": {
+			"en": "The first two contain C₅H₁₂ with branched chains. The third is C₄H₁₀ and the fourth C₆H₁₄.",
+			"ua": "Перші дві мають склад C₅H₁₂ і розгалужений ланцюг. Третя є C₄H₁₀, а четверта C₆H₁₄."
+		},
+		"options": [
+			{
+				"en": "CH₃–CH(CH₃)–CH₂–CH₃",
+				"ua": "CH₃–CH(CH₃)–CH₂–CH₃"
+			},
+			{
+				"en": "CH₃–C(CH₃)₂–CH₃",
+				"ua": "CH₃–C(CH₃)₂–CH₃"
+			},
+			{
+				"en": "CH₃–CH(CH₃)–CH₃",
+				"ua": "CH₃–CH(CH₃)–CH₃"
+			},
+			{
+				"en": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₃",
+				"ua": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₃"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q100-7",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many structural isomers have the molecular formula C₄H₁₀?",
+			"ua": "Скільки структурних ізомерів має молекулярна формула C₄H₁₀?"
+		},
+		"solution": {
+			"en": "They are butane with a straight chain and isobutane (2-methylpropane) with a branched one.",
+			"ua": "Це бутан із прямим ланцюгом та ізобутан (2-метилпропан) із розгалуженим."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q100-8",
+		"theory": 100,
+		"group": "structure-of-organic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil says that CH₃–CH₂–CH₂–CH₃ and a chain of four carbon atoms drawn in a zigzag are two isomers of butane. Why is this wrong?",
+			"ua": "Учень стверджує, що CH₃–CH₂–CH₂–CH₃ і зигзагоподібно намальований ланцюг із чотирьох атомів Карбону є двома ізомерами бутану. Чому це хибно?"
+		},
+		"solution": {
+			"en": "Isomers differ in the order of bonding, not in how a chain is drawn. Butane does have an isomer, the branched one.",
+			"ua": "Ізомери відрізняються порядком сполучення, а не способом зображення ланцюга. У бутану є ізомер, але з розгалуженим ланцюгом."
+		},
+		"options": [
+			{
+				"en": "The order of bonds is the same, so it is one substance",
+				"ua": "Порядок зв’язків той самий, тому це одна речовина"
+			},
+			{
+				"en": "Their molecular formulas differ by CH₂, so they are homologs",
+				"ua": "Їхні молекулярні формули відрізняються на CH₂, тож це гомологи"
+			},
+			{
+				"en": "Butane cannot have any isomers at all",
+				"ua": "Бутан взагалі не може мати ізомерів"
+			},
+			{
+				"en": "A zigzag chain has a different number of hydrogen atoms",
+				"ua": "Зигзагоподібний ланцюг має іншу кількість атомів Гідрогену"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-1",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the general formula of alkanes?",
+			"ua": "Яка загальна формула алканів?"
+		},
+		"solution": {
+			"en": "Alkanes have only single bonds, so they hold the most hydrogen: CₙH₂ₙ₊₂. CₙH₂ₙ is the formula of alkenes.",
+			"ua": "Алкани мають лише прості зв’язки й містять найбільше Гідрогену: CₙH₂ₙ₊₂. CₙH₂ₙ є формулою алкенів."
+		},
+		"options": [
+			{
+				"en": "CₙH₂ₙ₊₂",
+				"ua": "CₙH₂ₙ₊₂"
+			},
+			{
+				"en": "CₙH₂ₙ",
+				"ua": "CₙH₂ₙ"
+			},
+			{
+				"en": "CₙH₂ₙ₋₂",
+				"ua": "CₙH₂ₙ₋₂"
+			},
+			{
+				"en": "CₙH₂ₙ₊₁OH",
+				"ua": "CₙH₂ₙ₊₁OH"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-2",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The alkane with the formula CH₄ is called ___.",
+			"ua": "Алкан із формулою CH₄ називають ___."
+		},
+		"solution": {
+			"en": "Methane is the first member of the alkane series.",
+			"ua": "Метан є першим представником ряду алканів."
+		},
+		"accepted": {
+			"en": [
+				"methane"
+			],
+			"ua": [
+				"метаном",
+				"метан"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q106-3",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Alkanes easily undergo addition reactions, because their molecules have double bonds.",
+			"ua": "Алкани легко вступають у реакції приєднання, бо в їхніх молекулах є подвійні зв’язки."
+		},
+		"solution": {
+			"en": "Alkanes have only single bonds between carbon atoms. They are saturated and do not undergo addition reactions.",
+			"ua": "В алканах між атомами Карбону є лише прості зв’язки. Вони насичені й не вступають у реакції приєднання."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q106-4",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each alkane name with its molecular formula.",
+			"ua": "Установіть відповідність між назвою алкану та його молекулярною формулою."
+		},
+		"solution": {
+			"en": "The name gives the number of carbon atoms, and hydrogen is 2n + 2.",
+			"ua": "Назва показує кількість атомів Карбону, а Гідрогену 2n + 2."
+		},
+		"options": [
+			{
+				"en": "Ethane",
+				"ua": "Етан"
+			},
+			{
+				"en": "Propane",
+				"ua": "Пропан"
+			},
+			{
+				"en": "Pentane",
+				"ua": "Пентан"
+			},
+			{
+				"en": "Octane",
+				"ua": "Октан"
+			}
+		],
+		"targets": [
+			{
+				"en": "C₂H₆",
+				"ua": "C₂H₆"
+			},
+			{
+				"en": "C₃H₈",
+				"ua": "C₃H₈"
+			},
+			{
+				"en": "C₅H₁₂",
+				"ua": "C₅H₁₂"
+			},
+			{
+				"en": "C₈H₁₈",
+				"ua": "C₈H₁₈"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q106-5",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which products form first when methane reacts with chlorine in light in a 1 : 1 ratio?",
+			"ua": "Які продукти насамперед утворюються під час реакції метану з хлором на світлі у співвідношенні 1 : 1?"
+		},
+		"solution": {
+			"en": "This is substitution: one hydrogen is replaced by chlorine, CH₄ + Cl₂ → CH₃Cl + HCl. Alkanes do not add chlorine.",
+			"ua": "Це реакція заміщення: один атом Гідрогену замінюється на Хлор, CH₄ + Cl₂ → CH₃Cl + HCl. Алкани хлор не приєднують."
+		},
+		"options": [
+			{
+				"en": "CH₃Cl and HCl",
+				"ua": "CH₃Cl та HCl"
+			},
+			{
+				"en": "CH₄Cl₂ only",
+				"ua": "лише CH₄Cl₂"
+			},
+			{
+				"en": "CH₃Cl and H₂",
+				"ua": "CH₃Cl та H₂"
+			},
+			{
+				"en": "C and HCl",
+				"ua": "C та HCl"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-6",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many hydrogen atoms are in a molecule of an alkane with 7 carbon atoms?",
+			"ua": "Скільки атомів Гідрогену в молекулі алкану з 7 атомами Карбону?"
+		},
+		"solution": {
+			"en": "By CₙH₂ₙ₊₂, 2 × 7 + 2 = 16.",
+			"ua": "За формулою CₙH₂ₙ₊₂ маємо 2 × 7 + 2 = 16."
+		},
+		"answer": 16
+	},
+	{
+		"id": "q106-7",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What volume of oxygen in liters is needed to burn 4 L of propane C₃H₈ completely? Volumes are measured under the same conditions.",
+			"ua": "Який об’єм кисню в літрах потрібен для повного згоряння 4 л пропану C₃H₈? Об’єми виміряні за однакових умов."
+		},
+		"solution": {
+			"en": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, so 4 L of propane need 4 × 5 = 20 L of oxygen.",
+			"ua": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, тому для 4 л пропану треба 4 × 5 = 20 л кисню."
+		},
+		"answer": 20
+	},
+	{
+		"id": "q106-8",
+		"theory": 106,
+		"group": "hydrocarbons",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "An alkane has a relative molecular mass of 72. Which formula is it? (C 12, H 1.)",
+			"ua": "Відносна молекулярна маса алкану дорівнює 72. Яка це формула? (C 12, H 1.)"
+		},
+		"solution": {
+			"en": "14n + 2 = 72 gives n = 5. C₅H₁₀ has Mr = 70 and is not an alkane.",
+			"ua": "З рівняння 14n + 2 = 72 маємо n = 5. C₅H₁₀ має Mr = 70 і не є алканом."
+		},
+		"options": [
+			{
+				"en": "C₅H₁₂",
+				"ua": "C₅H₁₂"
+			},
+			{
+				"en": "C₅H₁₀",
+				"ua": "C₅H₁₀"
+			},
+			{
+				"en": "C₆H₁₄",
+				"ua": "C₆H₁₄"
+			},
+			{
+				"en": "C₄H₁₀",
+				"ua": "C₄H₁₀"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q110-1",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which general formula describes the alkenes?",
+			"ua": "Яка загальна формула описує алкени?"
+		},
+		"solution": {
+			"en": "An alkene with one double bond has two hydrogen atoms fewer than the alkane CₙH₂ₙ₊₂.",
+			"ua": "Алкен з одним подвійним зв’язком має на два атоми Гідрогену менше, ніж алкан CₙH₂ₙ₊₂."
+		},
+		"options": [
+			{
+				"en": "CₙH₂ₙ",
+				"ua": "CₙH₂ₙ"
+			},
+			{
+				"en": "CₙH₂ₙ₊₂",
+				"ua": "CₙH₂ₙ₊₂"
+			},
+			{
+				"en": "CₙH₂ₙ₋₂",
+				"ua": "CₙH₂ₙ₋₂"
+			},
+			{
+				"en": "CₙH₂ₙ₊₁",
+				"ua": "CₙH₂ₙ₊₁"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q110-2",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A molecule of the alkene ethene contains a double bond between the two carbon atoms.",
+			"ua": "У молекулі алкену етену між двома атомами Карбону є подвійний зв’язок."
+		},
+		"solution": {
+			"en": "The formula of ethene is CH₂=CH₂.",
+			"ua": "Формула етену CH₂=CH₂."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q110-3",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The reaction in which an alkene and bromine form a single product is called an ___ reaction.",
+			"ua": "Реакцію, під час якої алкен і бром утворюють один продукт, називають реакцією ___."
+		},
+		"solution": {
+			"en": "In addition, two substances combine into one, and the double bond becomes single.",
+			"ua": "Під час приєднання дві речовини сполучаються в одну, а подвійний зв’язок стає одинарним."
+		},
+		"accepted": {
+			"en": [
+				"addition"
+			],
+			"ua": [
+				"приєднання"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q110-4",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each reagent added to ethene (an alkene) with the product of the reaction.",
+			"ua": "Установіть відповідність між реагентом, що приєднується до етену (алкену), та продуктом реакції."
+		},
+		"solution": {
+			"en": "The double bond becomes single, and the parts of the reagent join the two carbon atoms.",
+			"ua": "Подвійний зв’язок стає одинарним, а частини реагенту приєднуються до двох атомів Карбону."
+		},
+		"options": [
+			{
+				"en": "H₂",
+				"ua": "H₂"
+			},
+			{
+				"en": "Br₂",
+				"ua": "Br₂"
+			},
+			{
+				"en": "HCl",
+				"ua": "HCl"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			}
+		],
+		"targets": [
+			{
+				"en": "CH₃–CH₃",
+				"ua": "CH₃–CH₃"
+			},
+			{
+				"en": "CH₂Br–CH₂Br",
+				"ua": "CH₂Br–CH₂Br"
+			},
+			{
+				"en": "CH₃–CH₂Cl",
+				"ua": "CH₃–CH₂Cl"
+			},
+			{
+				"en": "CH₃–CH₂–OH",
+				"ua": "CH₃–CH₂–OH"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q110-5",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "There are two gases, ethane and ethene. How can the alkene be identified?",
+			"ua": "Є два гази: етан і етен. Як розпізнати серед них алкен?"
+		},
+		"solution": {
+			"en": "Only ethene decolorizes bromine water. Both gases are colorless and both burn.",
+			"ua": "Лише етен знебарвлює бромну воду. Обидва гази безбарвні й обидва горять."
+		},
+		"options": [
+			{
+				"en": "Pass each gas through bromine water",
+				"ua": "Пропустити кожен газ крізь бромну воду"
+			},
+			{
+				"en": "Compare the color of the gases",
+				"ua": "Порівняти колір газів"
+			},
+			{
+				"en": "Pass each gas through pure water",
+				"ua": "Пропустити кожен газ крізь чисту воду"
+			},
+			{
+				"en": "Check whether each gas burns",
+				"ua": "Перевірити, чи горить кожен газ"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q110-6",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "An alkene has 5 carbon atoms in its molecule. How many hydrogen atoms does it have?",
+			"ua": "У молекулі алкену 5 атомів Карбону. Скільки в ній атомів Гідрогену?"
+		},
+		"solution": {
+			"en": "By the formula CₙH₂ₙ, 2 × 5 = 10.",
+			"ua": "За формулою CₙH₂ₙ маємо 2 × 5 = 10."
+		},
+		"answer": 10
+	},
+	{
+		"id": "q110-7",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of bromine, in grams, adds to 11.2 L of the alkene ethene (STP)? The molar mass of Br₂ is 160 g/mol.",
+			"ua": "Яка маса брому в грамах приєднається до 11,2 л алкену етену (н. у.)? Молярна маса Br₂ дорівнює 160 г/моль."
+		},
+		"solution": {
+			"en": "n(C₂H₄) = 11.2 : 22.4 = 0.5 mol, the ratio with Br₂ is 1 : 1, so m = 0.5 × 160 = 80 g.",
+			"ua": "n(C₂H₄) = 11,2 : 22,4 = 0,5 моль, співвідношення з Br₂ 1 : 1, тому m = 0,5 × 160 = 80 г."
+		},
+		"answer": 80
+	},
+	{
+		"id": "q110-8",
+		"theory": 110,
+		"group": "hydrocarbons",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student wrote for an alkene: CH₂=CH₂ + Br₂ → CH₂=CHBr + HBr. What is the mistake if ethene reacts with bromine water?",
+			"ua": "Учень записав для алкену: CH₂=CH₂ + Br₂ → CH₂=CHBr + HBr. У чому помилка, якщо етен реагує з бромною водою?"
+		},
+		"solution": {
+			"en": "The correct equation is CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. The atoms in the student’s equation balance, but the reaction is addition.",
+			"ua": "Правильне рівняння: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. Атоми в записі учня зрівняні, але ця реакція є приєднанням."
+		},
+		"options": [
+			{
+				"en": "Bromine adds at the double bond, giving one product",
+				"ua": "Бром приєднується по подвійному зв’язку, і продукт один"
+			},
+			{
+				"en": "Ethene does not react with bromine water at all",
+				"ua": "Етен узагалі не реагує з бромною водою"
+			},
+			{
+				"en": "The product should be ethane and bromine gas",
+				"ua": "Продуктами мають бути етан і бром"
+			},
+			{
+				"en": "The only error is a wrong number of hydrogen atoms",
+				"ua": "Помилка лише в кількості атомів Гідрогену"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q118-1",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which functional group is present in the molecules of alcohols?",
+			"ua": "Яка функціональна група є в молекулах спиртів?"
+		},
+		"solution": {
+			"en": "The –OH group determines the typical properties of alcohols.",
+			"ua": "Саме група –OH визначає характерні властивості спиртів."
+		},
+		"options": [
+			{
+				"en": "Hydroxyl group –OH",
+				"ua": "Гідроксильна група –OH"
+			},
+			{
+				"en": "Carboxyl group –COOH",
+				"ua": "Карбоксильна група –COOH"
+			},
+			{
+				"en": "Double bond C=C",
+				"ua": "Подвійний зв’язок C=C"
+			},
+			{
+				"en": "Methyl group –CH₃",
+				"ua": "Метильна група –CH₃"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q118-2",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The alcohol methanol is a strong poison that can cause blindness and death.",
+			"ua": "Спирт метанол є сильною отрутою, що може спричинити сліпоту й смерть."
+		},
+		"solution": {
+			"en": "Even a small amount of methanol is dangerous to life.",
+			"ua": "Навіть невелика кількість метанолу небезпечна для життя."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q118-3",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The saturated monohydric alcohol with the formula C₂H₅OH is called ___.",
+			"ua": "Насичений одноатомний спирт із формулою C₂H₅OH називають ___."
+		},
+		"solution": {
+			"en": "The name comes from ethane with the ending -ol.",
+			"ua": "Назва походить від етану з суфіксом -ол."
+		},
+		"accepted": {
+			"en": [
+				"ethanol",
+				"ethyl alcohol"
+			],
+			"ua": [
+				"етанол",
+				"етанолом",
+				"етиловий спирт",
+				"етиловим спиртом"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q118-4",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each substance related to alcohols with its formula.",
+			"ua": "Установіть відповідність між речовиною, пов’язаною зі спиртами, та її формулою."
+		},
+		"solution": {
+			"en": "Methanol has one carbon atom and ethanol two. Ethanol is made from glucose or from ethene.",
+			"ua": "У метанолі один атом Карбону, в етанолі два. Етанол добувають із глюкози або з етену."
+		},
+		"options": [
+			{
+				"en": "Methanol",
+				"ua": "Метанол"
+			},
+			{
+				"en": "Ethanol",
+				"ua": "Етанол"
+			},
+			{
+				"en": "Glucose, fermented to make ethanol",
+				"ua": "Глюкоза, з якої бродінням добувають етанол"
+			},
+			{
+				"en": "Ethene, hydrated to make ethanol",
+				"ua": "Етен, з якого гідратацією добувають етанол"
+			}
+		],
+		"targets": [
+			{
+				"en": "CH₃OH",
+				"ua": "CH₃OH"
+			},
+			{
+				"en": "C₂H₅OH",
+				"ua": "C₂H₅OH"
+			},
+			{
+				"en": "C₆H₁₂O₆",
+				"ua": "C₆H₁₂O₆"
+			},
+			{
+				"en": "C₂H₄",
+				"ua": "C₂H₄"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q118-5",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation shows the alcoholic fermentation that produces ethanol?",
+			"ua": "Яке рівняння відповідає спиртовому бродінню, під час якого утворюється етанол?"
+		},
+		"solution": {
+			"en": "Fermentation turns glucose into ethanol and carbon dioxide. Adding water to ethene is hydration.",
+			"ua": "Під час бродіння глюкоза перетворюється на етанол і вуглекислий газ. Приєднання води до етену є гідратацією."
+		},
+		"options": [
+			{
+				"en": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+				"ua": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
+			},
+			{
+				"en": "CH₂=CH₂ + H₂O → C₂H₅OH",
+				"ua": "CH₂=CH₂ + H₂O → C₂H₅OH"
+			},
+			{
+				"en": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+				"ua": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O"
+			},
+			{
+				"en": "CH₂=CH₂ + H₂ → CH₃–CH₃",
+				"ua": "CH₂=CH₂ + H₂ → CH₃–CH₃"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q118-6",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "What is the coefficient before O₂ in the balanced equation of the combustion of one mole of the alcohol ethanol, C₂H₅OH + O₂ → CO₂ + H₂O?",
+			"ua": "Який коефіцієнт стоїть перед O₂ в рівнянні горіння одного моля спирту етанолу C₂H₅OH + O₂ → CO₂ + H₂O?"
+		},
+		"solution": {
+			"en": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O: there are 7 oxygen atoms on each side.",
+			"ua": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O: з кожного боку по 7 атомів Оксигену."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q118-7",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What volume of carbon dioxide (STP), in liters, forms in the complete combustion of 23 g of the alcohol ethanol? The molar mass of ethanol is 46 g/mol.",
+			"ua": "Який об’єм вуглекислого газу (н. у.) в літрах утвориться під час повного згоряння 23 г спирту етанолу? Молярна маса етанолу 46 г/моль."
+		},
+		"solution": {
+			"en": "n = 23 : 46 = 0.5 mol of ethanol gives 1 mol of CO₂, which is 22.4 L.",
+			"ua": "n = 23 : 46 = 0,5 моль етанолу дає 1 моль CO₂, тобто 22,4 л."
+		},
+		"answer": 22.4
+	},
+	{
+		"id": "q118-8",
+		"theory": 118,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student says that the alcohol ethanol is a base because its formula contains OH. What is correct?",
+			"ua": "Учень стверджує, що спирт етанол є основою, бо в його формулі є OH. Що правильно?"
+		},
+		"solution": {
+			"en": "In ethanol the OH group is bound covalently and no hydroxide ions appear. Ethanol mixes with water and does not change indicators.",
+			"ua": "В етанолі група OH зв’язана ковалентно, і гідроксид-йони не утворюються. Етанол змішується з водою та не змінює кольору індикаторів."
+		},
+		"options": [
+			{
+				"en": "It does not split into ions in water, so it is not a base",
+				"ua": "У воді він не розпадається на йони, тому не є основою"
+			},
+			{
+				"en": "It is a base that turns phenolphthalein crimson",
+				"ua": "Це основа, що забарвлює фенолфталеїн у малиновий колір"
+			},
+			{
+				"en": "It is an acid that turns litmus red",
+				"ua": "Це кислота, що забарвлює лакмус у червоний колір"
+			},
+			{
+				"en": "It is a base, but it does not dissolve in water",
+				"ua": "Це основа, але вона не розчиняється у воді"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q126-1",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which group is characteristic of carboxylic acids?",
+			"ua": "Яка група характерна для карбонових кислот?"
+		},
+		"solution": {
+			"en": "The carboxyl group –COOH determines the acidic properties of these substances.",
+			"ua": "Карбоксильна група –COOH визначає кислотні властивості цих речовин."
+		},
+		"options": [
+			{
+				"en": "–COOH",
+				"ua": "–COOH"
+			},
+			{
+				"en": "–OH",
+				"ua": "–OH"
+			},
+			{
+				"en": "–CH₃",
+				"ua": "–CH₃"
+			},
+			{
+				"en": "C=C",
+				"ua": "C=C"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q126-2",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Table vinegar is a dilute solution of a carboxylic acid called ethanoic (acetic) acid.",
+			"ua": "Столовий оцет є розбавленим розчином карбонової кислоти, яку називають етановою (оцтовою)."
+		},
+		"solution": {
+			"en": "Vinegar contains a few percent of ethanoic acid in water.",
+			"ua": "Оцет містить кілька відсотків етанової кислоти у воді."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q126-3",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The reaction of a carboxylic acid with an alcohol that gives an ester and water is called ___.",
+			"ua": "Реакцію карбонової кислоти зі спиртом з утворенням естеру та води називають реакцією ___."
+		},
+		"solution": {
+			"en": "Esterification is the formation of an ester from an acid and an alcohol.",
+			"ua": "Естерифікація є утворенням естеру з кислоти та спирту."
+		},
+		"accepted": {
+			"en": [
+				"esterification"
+			],
+			"ua": [
+				"естерифікації",
+				"етерифікації"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q126-4",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each reagent reacting with ethanoic acid (a carboxylic acid) with the products.",
+			"ua": "Установіть відповідність між реагентом, що взаємодіє з етановою (карбоновою) кислотою, та продуктами реакції."
+		},
+		"solution": {
+			"en": "Metals release hydrogen, bases neutralize, carbonates release CO₂, alcohols give esters.",
+			"ua": "Метали витісняють водень, основи нейтралізують, карбонати дають CO₂, а спирти утворюють естери."
+		},
+		"options": [
+			{
+				"en": "Mg",
+				"ua": "Mg"
+			},
+			{
+				"en": "NaOH",
+				"ua": "NaOH"
+			},
+			{
+				"en": "Na₂CO₃",
+				"ua": "Na₂CO₃"
+			},
+			{
+				"en": "C₂H₅OH",
+				"ua": "C₂H₅OH"
+			}
+		],
+		"targets": [
+			{
+				"en": "salt and hydrogen",
+				"ua": "сіль і водень"
+			},
+			{
+				"en": "salt and water only",
+				"ua": "лише сіль і вода"
+			},
+			{
+				"en": "salt, water and carbon dioxide",
+				"ua": "сіль, вода та вуглекислий газ"
+			},
+			{
+				"en": "ester and water",
+				"ua": "естер і вода"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q126-5",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which substance does NOT react with the carboxylic acid ethanoic acid to release hydrogen?",
+			"ua": "Яка речовина НЕ реагує з карбоновою (етановою) кислотою з виділенням водню?"
+		},
+		"solution": {
+			"en": "Copper stands after hydrogen in the activity series and cannot displace it.",
+			"ua": "Мідь стоїть у ряду активності після водню й не може його витіснити."
+		},
+		"options": [
+			{
+				"en": "Copper",
+				"ua": "Мідь"
+			},
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Zinc",
+				"ua": "Цинк"
+			},
+			{
+				"en": "Calcium",
+				"ua": "Кальцій"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q126-6",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many hydrogen atoms in one molecule of the carboxylic acid CH₃COOH can be replaced by a metal?",
+			"ua": "Скільки атомів Гідрогену в одній молекулі карбонової кислоти CH₃COOH може заміститися на метал?"
+		},
+		"solution": {
+			"en": "Only the hydrogen of the carboxyl group splits off; the three atoms of the CH₃ group do not.",
+			"ua": "Відщеплюється лише Гідроген карбоксильної групи, а три атоми групи CH₃ не заміщуються."
+		},
+		"answer": 1
+	},
+	{
+		"id": "q126-7",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of sodium hydroxide, in grams, is needed to neutralize 30 g of the carboxylic acid CH₃COOH? Molar masses: CH₃COOH 60 g/mol, NaOH 40 g/mol.",
+			"ua": "Яка маса натрій гідроксиду в грамах потрібна для нейтралізації 30 г карбонової кислоти CH₃COOH? Молярні маси: CH₃COOH 60 г/моль, NaOH 40 г/моль."
+		},
+		"solution": {
+			"en": "n = 30 : 60 = 0.5 mol, the ratio is 1 : 1, so m(NaOH) = 0.5 × 40 = 20 g.",
+			"ua": "n = 30 : 60 = 0,5 моль, співвідношення 1 : 1, тому m(NaOH) = 0,5 × 40 = 20 г."
+		},
+		"answer": 20
+	},
+	{
+		"id": "q126-8",
+		"theory": 126,
+		"group": "oxygen-containing-organic-compounds",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which equation of a carboxylic acid with magnesium is written correctly?",
+			"ua": "Яке рівняння реакції карбонової кислоти з магнієм записано правильно?"
+		},
+		"solution": {
+			"en": "Magnesium has a charge of 2+, so it needs two acid ions, and hydrogen gas is released.",
+			"ua": "Магній має заряд 2+, тому сполучається з двома кислотними залишками, а виділяється водень."
+		},
+		"options": [
+			{
+				"en": "2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂↑",
+				"ua": "2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂↑"
+			},
+			{
+				"en": "CH₃COOH + Mg → CH₃COOMg + H₂↑",
+				"ua": "CH₃COOH + Mg → CH₃COOMg + H₂↑"
+			},
+			{
+				"en": "2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂O",
+				"ua": "2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂O"
+			},
+			{
+				"en": "CH₃COOH + Mg → CH₂MgCOOH + H₂↑",
+				"ua": "CH₃COOH + Mg → CH₂MgCOOH + H₂↑"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q146-1",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does a reducing agent do in a redox reaction?",
+			"ua": "Що робить відновник в окисно-відновній реакції?"
+		},
+		"solution": {
+			"en": "The reducing agent loses electrons, so its oxidation number rises: it is oxidized.",
+			"ua": "Відновник втрачає електрони, тому його ступінь окиснення зростає: він окиснюється."
+		},
+		"options": [
+			{
+				"en": "Gives electrons and is oxidized",
+				"ua": "Віддає електрони та окиснюється"
+			},
+			{
+				"en": "Gives electrons and is reduced",
+				"ua": "Віддає електрони та відновлюється"
+			},
+			{
+				"en": "Takes electrons and is oxidized",
+				"ua": "Приймає електрони та окиснюється"
+			},
+			{
+				"en": "Takes electrons and is reduced",
+				"ua": "Приймає електрони та відновлюється"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q146-2",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In a redox reaction, the oxidizing agent gives up electrons and is itself oxidized.",
+			"ua": "В окисно-відновній реакції окисник віддає електрони, а сам окиснюється."
+		},
+		"solution": {
+			"en": "The oxidizing agent takes electrons and is reduced. The reducing agent gives them up and is oxidized.",
+			"ua": "Окисник приймає електрони й відновлюється. Віддає електрони й окиснюється відновник."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q146-3",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In redox reactions, the process in which an atom loses electrons is called ___.",
+			"ua": "В окисно-відновних реакціях процес віддавання електронів атомом називають ___."
+		},
+		"solution": {
+			"en": "When electrons are lost the oxidation number rises, and this is oxidation.",
+			"ua": "Під час віддавання електронів ступінь окиснення зростає, це окиснення."
+		},
+		"accepted": {
+			"en": [
+				"oxidation"
+			],
+			"ua": [
+				"окисненням",
+				"окиснення",
+				"окисленням"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q146-4",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which substance is the oxidizing agent in the reaction CuO + H₂ → Cu + H₂O?",
+			"ua": "Яка речовина є окисником у реакції CuO + H₂ → Cu + H₂O?"
+		},
+		"solution": {
+			"en": "Copper goes from +2 to 0, so it takes electrons. CuO is therefore the oxidizing agent.",
+			"ua": "Купрум переходить із +2 до 0, тобто приймає електрони. Тому окисником є CuO."
+		},
+		"options": [
+			{
+				"en": "CuO",
+				"ua": "CuO"
+			},
+			{
+				"en": "H₂",
+				"ua": "H₂"
+			},
+			{
+				"en": "Cu",
+				"ua": "Cu"
+			},
+			{
+				"en": "H₂O",
+				"ua": "H₂O"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q146-5",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each sulfur atom or compound with what sulfur in it can do in redox reactions.",
+			"ua": "Установіть відповідність між речовиною та тим, що може робити Сульфур у ній в окисно-відновних реакціях."
+		},
+		"solution": {
+			"en": "The lowest state can only rise, the highest can only fall, and an intermediate state can do both.",
+			"ua": "Найнижчий ступінь може лише зростати, найвищий лише зменшуватися, а проміжний і те, і інше."
+		},
+		"options": [
+			{
+				"en": "H₂S, sulfur −2",
+				"ua": "H₂S, Сульфур −2"
+			},
+			{
+				"en": "H₂SO₄, sulfur +6",
+				"ua": "H₂SO₄, Сульфур +6"
+			},
+			{
+				"en": "SO₂, sulfur +4",
+				"ua": "SO₂, Сульфур +4"
+			}
+		],
+		"targets": [
+			{
+				"en": "only give electrons",
+				"ua": "лише віддавати електрони"
+			},
+			{
+				"en": "only take electrons",
+				"ua": "лише приймати електрони"
+			},
+			{
+				"en": "both give and take electrons",
+				"ua": "і віддавати, і приймати електрони"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q146-6",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many electrons does one molecule of O₂ take when oxygen is reduced to the oxidation number −2?",
+			"ua": "Скільки електронів приймає одна молекула O₂, коли Оксиген відновлюється до ступеня окиснення −2?"
+		},
+		"solution": {
+			"en": "Each of the two atoms takes 2 electrons: 2 × 2 = 4.",
+			"ua": "Кожен із двох атомів приймає по 2 електрони: 2 × 2 = 4."
+		},
+		"answer": 4
+	},
+	{
+		"id": "q146-7",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "Balance the redox equation NH₃ + O₂ → N₂ + H₂O. With the smallest whole coefficients, what is the coefficient before O₂?",
+			"ua": "Зрівняйте окисно-відновну реакцію NH₃ + O₂ → N₂ + H₂O. Який коефіцієнт перед O₂ за найменших цілих коефіцієнтів?"
+		},
+		"solution": {
+			"en": "4NH₃ + 3O₂ → 2N₂ + 6H₂O: four N atoms give 12 electrons, three O₂ molecules take 12.",
+			"ua": "4NH₃ + 3O₂ → 2N₂ + 6H₂O: чотири атоми N віддають 12 електронів, три молекули O₂ приймають 12."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q146-8",
+		"theory": 146,
+		"group": "redox-rate-and-equilibrium",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these reactions is NOT a redox reaction, because no oxidation number changes?",
+			"ua": "Яка з цих реакцій НЕ є окисно-відновною, бо жоден ступінь окиснення не змінюється?"
+		},
+		"solution": {
+			"en": "Neutralization is an ion exchange. In the other reactions a free element changes its oxidation number.",
+			"ua": "Нейтралізація є йонним обміном. В інших реакціях вільний елемент змінює ступінь окиснення."
+		},
+		"options": [
+			{
+				"en": "NaOH + HCl → NaCl + H₂O",
+				"ua": "NaOH + HCl → NaCl + H₂O"
+			},
+			{
+				"en": "Zn + 2HCl → ZnCl₂ + H₂↑",
+				"ua": "Zn + 2HCl → ZnCl₂ + H₂↑"
+			},
+			{
+				"en": "2Mg + O₂ → 2MgO",
+				"ua": "2Mg + O₂ → 2MgO"
+			},
+			{
+				"en": "Fe + CuSO₄ → FeSO₄ + Cu",
+				"ua": "Fe + CuSO₄ → FeSO₄ + Cu"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q164-1",
+		"theory": 164,
+		"group": "metals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which metal is a liquid under normal conditions?",
+			"ua": "Який метал за звичайних умов є рідиною?"
+		},
+		"solution": {
+			"en": "All metals except mercury are solids under normal conditions.",
+			"ua": "За звичайних умов усі метали, крім ртуті, є твердими."
+		},
+		"options": [
+			{
+				"en": "Mercury",
+				"ua": "Ртуть"
+			},
+			{
+				"en": "Sodium",
+				"ua": "Натрій"
+			},
+			{
+				"en": "Lead",
+				"ua": "Свинець"
+			},
+			{
+				"en": "Silver",
+				"ua": "Срібло"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q164-2",
+		"theory": 164,
+		"group": "metals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In chemical reactions metals give up electrons and act as reducing agents.",
+			"ua": "У хімічних реакціях метали віддають електрони та є відновниками."
+		},
+		"solution": {
+			"en": "Metal atoms lose electrons and turn into positive ions.",
+			"ua": "Атоми металів віддають електрони й перетворюються на позитивні йони."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q164-3",
+		"theory": 164,
+		"group": "metals",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In the activity series of metals, the element that is not a metal but serves as the border for reactions with acids is ___.",
+			"ua": "У ряду активності металів елементом, який не є металом, але слугує межею для реакцій з кислотами, є ___."
+		},
+		"solution": {
+			"en": "Metals to the left of hydrogen displace it from acids such as hydrochloric acid.",
+			"ua": "Метали ліворуч від водню витісняють його з кислот, наприклад хлоридної."
+		},
+		"accepted": {
+			"en": [
+				"hydrogen",
+				"H₂",
+				"H"
+			],
+			"ua": [
+				"водень",
+				"Гідроген",
+				"H₂",
+				"H"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q164-4",
+		"theory": 164,
+		"group": "metals",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these metals in order of the activity series, from the most active to the least active.",
+			"ua": "Розташуйте метали за рядом активності від найактивнішого до найменш активного."
+		},
+		"solution": {
+			"en": "The series runs Na, Zn, Fe, (H₂), Cu, Ag.",
+			"ua": "У ряду активності: Na, Zn, Fe, (H₂), Cu, Ag."
+		},
+		"options": [
+			{
+				"en": "Sodium",
+				"ua": "Натрій"
+			},
+			{
+				"en": "Zinc",
+				"ua": "Цинк"
+			},
+			{
+				"en": "Iron",
+				"ua": "Залізо"
+			},
+			{
+				"en": "Copper",
+				"ua": "Мідь"
+			},
+			{
+				"en": "Silver",
+				"ua": "Срібло"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q164-5",
+		"theory": 164,
+		"group": "metals",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these metals displace hydrogen from hydrochloric acid according to the activity series?",
+			"ua": "Які з цих металів за рядом активності витісняють водень із хлоридної кислоти?"
+		},
+		"solution": {
+			"en": "Magnesium and zinc stand before hydrogen; copper and silver stand after it.",
+			"ua": "Магній і цинк стоять перед воднем, а мідь і срібло після нього."
+		},
+		"options": [
+			{
+				"en": "Magnesium",
+				"ua": "Магній"
+			},
+			{
+				"en": "Zinc",
+				"ua": "Цинк"
+			},
+			{
+				"en": "Copper",
+				"ua": "Мідь"
+			},
+			{
+				"en": "Silver",
+				"ua": "Срібло"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q164-6",
+		"theory": 164,
+		"group": "metals",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which reaction between a metal and a salt solution goes according to the activity series?",
+			"ua": "Яка реакція металу з розчином солі відбувається згідно з рядом активності?"
+		},
+		"solution": {
+			"en": "Iron stands to the left of copper, so it displaces copper. A metal further right cannot displace one further left.",
+			"ua": "Залізо стоїть лівіше від міді, тому витісняє її. Метал, що правіше, не може витіснити лівіший."
+		},
+		"options": [
+			{
+				"en": "Fe + CuSO₄ → FeSO₄ + Cu",
+				"ua": "Fe + CuSO₄ → FeSO₄ + Cu"
+			},
+			{
+				"en": "Cu + FeSO₄ → CuSO₄ + Fe",
+				"ua": "Cu + FeSO₄ → CuSO₄ + Fe"
+			},
+			{
+				"en": "Ag + CuCl₂ → AgCl₂ + Cu",
+				"ua": "Ag + CuCl₂ → AgCl₂ + Cu"
+			},
+			{
+				"en": "Cu + ZnCl₂ → CuCl₂ + Zn",
+				"ua": "Cu + ZnCl₂ → CuCl₂ + Zn"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q164-7",
+		"theory": 164,
+		"group": "metals",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "What mass of copper, in grams, is released when 6.5 g of zinc reacts with excess copper(II) sulfate solution? Ar: Zn 65, Cu 64. Use the activity series to check the reaction.",
+			"ua": "Яка маса міді в грамах виділиться під час взаємодії 6,5 г цинку з надлишком розчину купрум(II) сульфату? Ar: Zn 65, Cu 64. Перевірте реакцію за рядом активності."
+		},
+		"solution": {
+			"en": "n(Zn) = 6.5 : 65 = 0.1 mol, so 0.1 mol of copper forms: 0.1 × 64 = 6.4 g.",
+			"ua": "n(Zn) = 6,5 : 65 = 0,1 моль, тож утворюється 0,1 моль міді: 0,1 × 64 = 6,4 г."
+		},
+		"answer": 6.4
+	},
+	{
+		"id": "q164-8",
+		"theory": 164,
+		"group": "metals",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student wants to displace copper from copper(II) sulfate solution with sodium, a metal far to the left in the activity series. What happens first?",
+			"ua": "Учень хоче витіснити мідь із розчину купрум(II) сульфату натрієм, металом далеко ліворуч у ряду активності. Що відбудеться спочатку?"
+		},
+		"solution": {
+			"en": "Very active metals react first with the water of the solution. The base formed then gives a precipitate of copper(II) hydroxide instead of copper.",
+			"ua": "Дуже активні метали спочатку реагують з водою розчину. Утворена основа далі дає осад купрум(II) гідроксиду, а не мідь."
+		},
+		"options": [
+			{
+				"en": "Sodium reacts with water, releasing hydrogen",
+				"ua": "Натрій прореагує з водою з виділенням водню"
+			},
+			{
+				"en": "Sodium turns directly into sodium sulfate and copper",
+				"ua": "Натрій одразу дасть натрій сульфат і мідь"
+			},
+			{
+				"en": "Sodium does not react with the solution",
+				"ua": "Натрій не реагуватиме з розчином"
+			},
+			{
+				"en": "Sodium dissolves without any chemical change",
+				"ua": "Натрій розчиниться без хімічних змін"
+			}
+		],
+		"answer": 0
+	}
+]

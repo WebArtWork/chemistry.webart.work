@@ -1,0 +1,52 @@
+{
+	"n": 82,
+	"slug": "082-bases",
+	"title": {
+		"en": "Bases",
+		"ua": "Основи"
+	},
+	"short": {
+		"en": "Bases are compounds made of a metallic element and one or more hydroxide groups OH. Examples are sodium hydroxide NaOH and copper(II) hydroxide Cu(OH)₂. Water-soluble bases are called alkalis. All bases react with acids to form a salt and water. Alkalis also react with acidic oxides and with some salts, and they change the color of indicators. Insoluble bases decompose on heating.",
+		"ua": "Основи є сполуками, що складаються з металічного елемента та однієї чи кількох гідроксильних груп OH. Приклади: натрій гідроксид NaOH і купрум(II) гідроксид Cu(OH)₂. Розчинні у воді основи називають лугами. Усі основи реагують з кислотами з утворенням солі та води. Луги також реагують з кислотними оксидами й деякими солями та змінюють забарвлення індикаторів. Нерозчинні основи розкладаються при нагріванні."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Bases are used widely. Sodium hydroxide is needed to make soap and paper, slaked lime, calcium hydroxide, is used in construction and for whitewashing, and lime water helps to detect carbon(IV) oxide. Some cleaning agents contain alkalis, so it is important to know that they damage skin and eyes. The properties of bases help to predict reactions, to write equations and to tell apart soluble and insoluble substances in exam tasks. Slaked lime is also used to reduce the acidity of soil.",
+			"rules": "The general formula of a base is Me(OH)ₙ, where n equals the oxidation number of the metallic element. When an alkali dissolves in water, it dissociates into metal cations and hydroxide ions OH⁻. The hydroxide ions are responsible for the common properties of alkalis. Insoluble bases practically give no ions into solution, so they react differently: they do not change the color of indicators, but they do react with acids and break down when heated. If there are several OH groups, they are put in brackets and their number is written as an index.",
+			"method": "The name is the name of the metallic element and the word hydroxide: potassium hydroxide, iron(III) hydroxide. Alkalis include LiOH, NaOH, KOH, Ba(OH)₂ and the slightly soluble Ca(OH)₂. Insoluble bases are, for example, Mg(OH)₂, Cu(OH)₂, Fe(OH)₂ and Fe(OH)₃. In an alkaline medium phenolphthalein turns crimson, litmus turns blue and methyl orange turns yellow. A reaction of a base with an acid that gives a salt and water is called neutralization. Alkalis can be obtained, for example, by the reaction of an alkali metal with water: 2Na + 2H₂O → 2NaOH + H₂↑.",
+			"example": "First check in the solubility table whether the base is an alkali. For any base you may write a reaction with a strong acid. For an alkali also check an acidic oxide: the salt takes the acid residue that matches the oxide. With a salt an alkali reacts only if both initial substances are soluble and the products include a precipitate or a gas. For an insoluble base, on heating write an oxide with the same oxidation number and water.",
+			"mistakes": "Task: which equations are possible for copper(II) hydroxide: with HCl, with NaCl, on heating? Solution: with the acid: Cu(OH)₂ + 2HCl → CuCl₂ + 2H₂O. With sodium chloride solution there is no reaction, because an insoluble base does not enter exchange with this salt. On heating: Cu(OH)₂ → CuO + H₂O, and the blue solid turns black. So the first and third are possible. Try it: write the equation for potassium hydroxide with carbon(IV) oxide in excess of alkali. (Answer: 2KOH + CO₂ → K₂CO₃ + H₂O.)",
+			"practice": "First mistake: writing that insoluble bases react with acidic oxides or salts in the same way as alkalis. At school level these reactions are written for alkalis. Second: losing brackets and writing CaOH₂ instead of Ca(OH)₂. Third: thinking that all bases decompose on heating. Sodium and potassium hydroxides do not decompose at ordinary heating, they only melt. Alkalis are corrosive: work with them in class only under a teacher’s supervision. Amphoteric hydroxides are a separate topic. If an alkali gets on the skin, rinse the place with water for a long time and tell the teacher.",
+			"related": "Oxides (#80); Acids (#84); Ion exchange reactions (#75); Salts (#88)"
+		},
+		"ua": {
+			"idea": "Основи мають широке застосування. Натрій гідроксид потрібен для виготовлення мила та паперу, гашене вапно, тобто кальцій гідроксид, використовують у будівництві та для побілки, а вапняна вода допомагає виявити карбон(IV) оксид. Деякі засоби для чищення містять луги, тому важливо знати, що вони пошкоджують шкіру й очі. Властивості основ допомагають передбачати реакції, складати рівняння та розрізняти розчинні й нерозчинні речовини в завданнях. Гашеним вапном також зменшують кислотність ґрунту.",
+			"rules": "Загальна формула основи Me(OH)ₙ, де n дорівнює ступеню окиснення металічного елемента. Коли луг розчиняється у воді, він дисоціює на катіони металічного елемента та гідроксид-йони OH⁻. Саме гідроксид-йони зумовлюють спільні властивості лугів. Нерозчинні основи практично не дають йонів у розчин, тому поводяться інакше: вони не змінюють забарвлення індикаторів, але реагують з кислотами та розкладаються під час нагрівання. Якщо груп OH кілька, їх беруть у дужки, а кількість пишуть індексом.",
+			"method": "Назва складається з назви металічного елемента та слова «гідроксид»: калій гідроксид, ферум(III) гідроксид. До лугів належать LiOH, NaOH, KOH, Ba(OH)₂ і малорозчинний Ca(OH)₂. Нерозчинними основами є, наприклад, Mg(OH)₂, Cu(OH)₂, Fe(OH)₂ і Fe(OH)₃. У лужному середовищі фенолфталеїн стає малиновим, лакмус синім, а метиловий оранжевий жовтим. Реакцію основи з кислотою, що дає сіль і воду, називають реакцією нейтралізації. Луги можна добути, зокрема, реакцією лужного металу з водою: 2Na + 2H₂O → 2NaOH + H₂↑.",
+			"example": "Спочатку перевірте за таблицею розчинності, чи є основа лугом. Для будь-якої основи можна записати реакцію з сильною кислотою. Для лугу перевірте також кислотний оксид: сіль дістає кислотний залишок, що відповідає оксиду. Із сіллю луг реагує лише тоді, коли обидві вихідні речовини розчинні, а серед продуктів є осад або газ. Для нерозчинної основи під час нагрівання запишіть оксид з тим самим ступенем окиснення та воду.",
+			"mistakes": "Завдання: які реакції можливі для купрум(II) гідроксиду: з HCl, з NaCl, під час нагрівання? Розв’язання: з кислотою: Cu(OH)₂ + 2HCl → CuCl₂ + 2H₂O. Із розчином натрій хлориду реакції немає, бо нерозчинна основа не вступає в обмін із цією сіллю. Під час нагрівання: Cu(OH)₂ → CuO + H₂O, блакитна тверда речовина чорніє. Отже, можливі перша та третя. Спробуйте самі: запишіть рівняння реакції калій гідроксиду з карбон(IV) оксидом за надлишку лугу. (Відповідь: 2KOH + CO₂ → K₂CO₃ + H₂O.)",
+			"practice": "Перша помилка: писати, що нерозчинні основи реагують з кислотними оксидами чи солями так само, як луги. У шкільному курсі ці реакції записують для лугів. Друга: губити дужки та писати CaOH₂ замість Ca(OH)₂. Третя: вважати, що всі основи розкладаються під час нагрівання. Натрій і калій гідроксиди при звичайному нагріванні не розкладаються, а лише плавляться. Луги їдкі: працюйте з ними в класі лише під наглядом учителя. Амфотерні гідроксиди є окремою темою. Якщо луг потрапив на шкіру, це місце довго промивають водою та повідомляють учителя.",
+			"related": "Оксиди (#80); Кислоти (#84); Реакції йонного обміну (#75); Солі (#88)"
+		}
+	}
+}

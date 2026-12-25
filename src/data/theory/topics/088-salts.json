@@ -1,0 +1,52 @@
+{
+	"n": 88,
+	"slug": "088-salts",
+	"title": {
+		"en": "Salts",
+		"ua": "Солі"
+	},
+	"short": {
+		"en": "Salts are compounds made of metal atoms (or ions) and acid residues. In a normal salt, all the replaceable hydrogen of the acid is replaced by a metal, as in sodium sulfate Na₂SO₄. In an acid salt, part of the hydrogen remains, as in sodium hydrogencarbonate NaHCO₃ (baking soda). Salts can react with metals, acids, alkalis and other salts. For example, iron displaces copper: Fe + CuSO₄ → FeSO₄ + Cu.",
+		"ua": "Солі є складними речовинами, що складаються з атомів (йонів) металу та кислотних залишків. У середній солі весь Гідроген кислоти заміщений на метал, як у натрій сульфаті Na₂SO₄. У кислій солі частина Гідрогену залишається, як у натрій гідрогенкарбонаті NaHCO₃ (харчовій соді). Солі можуть реагувати з металами, кислотами, лугами та іншими солями. Наприклад, залізо витісняє мідь: Fe + CuSO₄ → FeSO₄ + Cu."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Salts are all around us. Sodium chloride is table salt, calcium carbonate forms chalk, limestone and marble, and sodium hydrogencarbonate is baking soda. Many fertilizers are salts too. Knowing how salts react lets you predict which substances will form a precipitate, release a gas or push a metal out of a solution. These questions appear in lessons and exam tasks.",
+			"rules": "A salt is the product of replacing hydrogen in an acid with a metal. The positive part is a metal ion, the negative part is an acid residue ion, and their total charge is zero. In water, soluble salts break into these ions. A salt reaction with an acid, alkali or another salt is an exchange of ions, and it goes to the end only if a precipitate, a gas or a weak electrolyte such as water forms. For example, iron(III) chloride has one ion Fe³⁺ and three ions Cl⁻, so their charges cancel out.",
+			"method": "A normal salt has no replaceable hydrogen: NaCl sodium chloride, K₂SO₄ potassium sulfate, FeCl₃ iron(III) chloride, Ca₃(PO₄)₂ calcium orthophosphate. An acid salt forms when a polybasic acid is only partly neutralized: NaHSO₄ sodium hydrogensulfate, Ca(HCO₃)₂ calcium hydrogencarbonate, NaH₂PO₄ sodium dihydrogenorthophosphate. A name consists of the metal and the residue; a metal with a variable valency gets a Roman numeral. Residue names: Cl chloride, S sulfide, SO₃ sulfite, SO₄ sulfate, NO₃ nitrate, CO₃ carbonate; hydrogen left in a residue adds the word part hydrogen. Silver chloride AgCl and barium sulfate BaSO₄ are white insoluble salts: AgNO₃ + NaCl → AgCl↓ + NaNO₃. Monobasic acids such as HCl and HNO₃ form no acid salts. A table of solubility shows which salts dissolve in water.",
+			"example": "First name the partners and check the conditions. Metal and salt: the metal must be more active than the metal in the salt, and the salt must be soluble. Acid and salt: a precipitate or a gas must form. Alkali and salt, or two salts: both starting substances must be soluble, and a precipitate (or, with an alkali, sometimes a gas) must form. Then exchange the partners, write formulas using the charges and balance the equation. In the final equation, mark a precipitate with ↓ and a gas with ↑, and check that the number of each kind of atom is the same on both sides.",
+			"mistakes": "Task: which of the substances reacts with copper(II) sulfate solution to form a blue precipitate: HCl, NaOH or silver? Solution: an alkali gives an insoluble base. CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄. HCl forms neither a precipitate nor a gas, and silver is less active than copper. Answer: NaOH. Try it: what forms when calcium carbonate reacts with hydrochloric acid? (Answer: calcium chloride, water and carbon dioxide: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑.)",
+			"practice": "Very active metals such as sodium, potassium and calcium are not used to displace metals from salt solutions, because they react with water first. A common mistake is to think that any two salts react: if both products are soluble, nothing visible happens and there is no reaction to write. Another is to forget brackets: calcium nitrate is Ca(NO₃)₂, not CaNO₃. Students also call NaHCO₃ a normal salt, although the hydrogen in its formula shows it is an acid salt. An acid salt can be turned into a normal one with an alkali: NaHCO₃ + NaOH → Na₂CO₃ + H₂O.",
+			"related": "Acids (#84); Bases (#82); Ion exchange reactions (#75); Metals and the activity series (#164)"
+		},
+		"ua": {
+			"idea": "Солі оточують нас усюди. Натрій хлорид є кухонною сіллю, кальцій карбонат утворює крейду, вапняк і мармур, а натрій гідрогенкарбонат є харчовою содою. Солями є й багато добрив. Знаючи, як реагують солі, можна передбачити, коли випаде осад, виділиться газ або з розчину виділиться інший метал. Такі запитання є на уроках і в іспитових завданнях.",
+			"rules": "Сіль є продуктом заміщення Гідрогену в кислоті на метал. Позитивну частину складає йон металу, негативну йон кислотного залишку, а їхній сумарний заряд дорівнює нулю. У воді розчинні солі розпадаються на ці йони. Реакція солі з кислотою, лугом або іншою сіллю є обміном йонами, і вона відбувається до кінця лише тоді, коли утворюється осад, газ або слабкий електроліт, наприклад вода. Наприклад, у ферум(III) хлориді на один йон Fe³⁺ припадають три йони Cl⁻, тож їхні заряди взаємно компенсуються.",
+			"method": "Середня сіль не має Гідрогену, здатного заміщуватися: NaCl натрій хлорид, K₂SO₄ калій сульфат, FeCl₃ ферум(III) хлорид, Ca₃(PO₄)₂ кальцій ортофосфат. Кисла сіль утворюється, коли багатоосновна кислота нейтралізована лише частково: NaHSO₄ натрій гідрогенсульфат, Ca(HCO₃)₂ кальцій гідрогенкарбонат, NaH₂PO₄ натрій дигідрогенортофосфат. Назва складається з назви металу та залишку; для металу зі змінною валентністю дописують римську цифру. Назви залишків: Cl хлорид, S сульфід, SO₃ сульфіт, SO₄ сульфат, NO₃ нітрат, CO₃ карбонат; якщо в залишку є Гідроген, у назву додають «гідроген». Аргентум хлорид AgCl і барій сульфат BaSO₄ є білими нерозчинними солями: AgNO₃ + NaCl → AgCl↓ + NaNO₃. Одноосновні кислоти, такі як HCl та HNO₃, кислих солей не утворюють. Таблиця розчинності показує, які солі розчиняються у воді.",
+			"example": "Спочатку визначте реагенти та перевірте умови. Метал і сіль: метал має бути активнішим за метал у складі солі, а сіль розчинною. Кислота і сіль: має утворитися осад або газ. Луг і сіль або дві солі: обидві вихідні речовини мають бути розчинними, а в результаті має випасти осад (з лугом інколи виділяється газ). Потім обміняйте складові частини, складіть формули за зарядами й доберіть коефіцієнти. У готовому рівнянні позначте осад знаком ↓, а газ знаком ↑, і перевірте, що кількість атомів кожного виду в обох частинах однакова.",
+			"mistakes": "Завдання: яка з речовин утворює з розчином купрум(II) сульфату блакитний осад: HCl, NaOH чи срібло? Розв’язання: луг дає нерозчинну основу. CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄. HCl не утворює ні осаду, ні газу, а срібло менш активне за мідь. Відповідь: NaOH. Спробуйте самі: що утворюється під час реакції кальцій карбонату з хлоридною кислотою? (Відповідь: кальцій хлорид, вода та вуглекислий газ: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑.)",
+			"practice": "Дуже активні метали, такі як натрій, калій і кальцій, не використовують для витіснення металів із розчинів солей, бо спершу вони реагують з водою. Часта помилка: вважати, що будь-які дві солі реагують. Якщо обидва продукти розчинні, видимих змін немає і реакцію не записують. Інша помилка: забувати дужки, адже кальцій нітрат має формулу Ca(NO₃)₂, а не CaNO₃. Учні також називають NaHCO₃ середньою сіллю, хоча атом Гідрогену у формулі свідчить, що це кисла сіль. Кислу сіль можна перетворити на середню лугом: NaHCO₃ + NaOH → Na₂CO₃ + H₂O.",
+			"related": "Кислоти (#84); Основи (#82); Реакції йонного обміну (#75); Метали та ряд активності (#164)"
+		}
+	}
+}

@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Chemistry",
+	"title": "Chemistry | Learn it, practise it, prove it",
+	"description": "30 Chemistry theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://chemistry.webart.work",
+	"image": "https://chemistry.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Chemistry | Learn it, practise it, prove it",
+		"description": "30 Chemistry theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Chemistry | Learn it, practise it, prove it",
+			"description": "30 Chemistry theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Chemistry theories",
+			"description": "Explore all 30 Chemistry theories across 22 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Chemistry theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Chemistry theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Chemistry practice",
+			"description": "Chemistry questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Chemistry climb",
+			"description": "Chemistry questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Chemistry World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Chemistry handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Chemistry learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Chemistry.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Chemistry profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/010-simple-and-compound-substances-metals-and-non-metals": {
+			"title": "Simple and compound substances, metals and non-metals",
+			"description": "A simple substance is made of atoms of one chemical element, and a compound of atoms of two or more elements. Oxygen O₂ and iron Fe are simple substances, while water H₂O is a comp",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/012-chemical-formulas-and-valency": {
+			"title": "Chemical formulas and valency",
+			"description": "A chemical formula shows which elements a substance contains and in what ratio. In H₂O there are two Hydrogen atoms for one Oxygen atom. Valency is the number of chemical bonds an ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-mixtures-and-separation-methods": {
+			"title": "Mixtures and separation methods",
+			"description": "A mixture consists of several substances that are not chemically bonded, so each keeps its own properties. Mixtures are homogeneous, like salt dissolved in water, or heterogeneous,",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/026-conservation-of-mass-and-balancing-equations": {
+			"title": "Conservation of mass and balancing equations",
+			"description": "In a chemical reaction atoms are not created or destroyed, they only regroup. Therefore the mass of the reactants equals the mass of the products. A chemical equation shows this: t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/029-relative-atomic-and-molecular-mass": {
+			"title": "Relative atomic and molecular mass",
+			"description": "Atoms are far too light to be weighed in grams conveniently, so their masses are compared with 1/12 of the mass of a Carbon-12 atom. The result is the relative atomic mass Ar, a nu",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/030-mass-fraction-of-an-element": {
+			"title": "Mass fraction of an element",
+			"description": "The mass fraction of an element shows what part of the mass of a compound belongs to that element. It is found by dividing the mass of all the atoms of the element in the formula b",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/031-amount-of-substance-and-molar-mass": {
+			"title": "Amount of substance and molar mass",
+			"description": "Amount of substance shows how many structural particles (molecules, atoms or formula units) a portion of a substance contains. It is measured in moles. One mole contains 6.02·10²³ ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/033-avogadros-law-and-molar-volume": {
+			"title": "Avogadro's law and molar volume",
+			"description": "Avogadro's law says that equal volumes of different gases at the same temperature and pressure contain the same number of molecules. It follows that one mole of any gas takes up th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/039-oxygen": {
+			"title": "Oxygen",
+			"description": "Oxygen O₂ is a colorless gas without smell or taste that makes up about 21 % of the volume of air. It supports burning and breathing. In a school laboratory it is obtained by decom",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/048-atomic-composition-nuclides-and-isotopes": {
+			"title": "Atomic composition, nuclides and isotopes",
+			"description": "An atom consists of a positively charged nucleus, made of protons and neutrons, and electrons around it. The number of protons, called the proton number, decides which element it i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/049-electron-configurations": {
+			"title": "Electron configurations",
+			"description": "Electrons in an atom are arranged in energy levels, and the levels are divided into sublevels. The order of filling is shown by an electron configuration. For example, sodium has 1",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/051-the-periodic-law-and-table": {
+			"title": "The periodic law and table",
+			"description": "The periodic law says that the properties of elements and of their compounds depend periodically on the charge of the atomic nucleus. The periodic table is its graphic form. Horizo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/054-oxidation-numbers": {
+			"title": "Oxidation numbers",
+			"description": "The oxidation number is the conditional charge that an atom in a compound would have if all the bonding electrons passed completely to the more electronegative atom. It can be posi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/056-covalent-bonding": {
+			"title": "Covalent bonding",
+			"description": "A covalent bond is a bond between atoms formed by shared electron pairs. Each atom usually gives one electron to a pair, and the pair belongs to both nuclei. In the hydrogen molecu",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/058-ionic-bonding": {
+			"title": "Ionic bonding",
+			"description": "An ionic bond is the electrostatic attraction between oppositely charged ions. An ion is formed when an atom gives away or takes electrons. In sodium chloride a Sodium atom gives o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/064-mass-fraction-of-a-solute": {
+			"title": "Mass fraction of a solute",
+			"description": "The mass fraction of a solute shows what part of the mass of a solution is the dissolved substance. To find it, divide the mass of the solute by the mass of the whole solution. It ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/071-electrolytic-dissociation": {
+			"title": "Electrolytic dissociation",
+			"description": "Electrolytic dissociation is the breaking up of a substance into ions when it dissolves in water or melts. Substances whose solutions or melts conduct electric current are called e",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/075-ion-exchange-reactions": {
+			"title": "Ion exchange reactions",
+			"description": "In an ion exchange reaction two electrolytes in solution swap ions. Such a reaction goes to the end when the ions bind into a precipitate, a gas or water. For example, when solutio",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/080-oxides": {
+			"title": "Oxides",
+			"description": "Oxides are compounds of two elements, one of which is Oxygen with the oxidation number −2. Examples are water H₂O, carbon(IV) oxide CO₂ and calcium oxide CaO. Most salt-forming oxi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/082-bases": {
+			"title": "Bases",
+			"description": "Bases are compounds made of a metallic element and one or more hydroxide groups OH. Examples are sodium hydroxide NaOH and copper(II) hydroxide Cu(OH)₂. Water-soluble bases are cal",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/084-acids": {
+			"title": "Acids",
+			"description": "Acids are compounds whose molecules consist of hydrogen atoms that can be replaced by metal atoms, and an acid residue. Examples are hydrochloric acid HCl and sulfate (sulfuric) ac",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/088-salts": {
+			"title": "Salts",
+			"description": "Salts are compounds made of metal atoms (or ions) and acid residues. In a normal salt, all the replaceable hydrogen of the acid is replaced by a metal, as in sodium sulfate Na₂SO₄.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/092-calculations-with-reaction-equations": {
+			"title": "Calculations with reaction equations",
+			"description": "The coefficients of a balanced equation show in what ratio of amounts of substance the reactants are used up and the products form. So from the mass or volume of one substance you ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/100-structure-theory-and-isomerism": {
+			"title": "Structure theory and isomerism",
+			"description": "The theory of structure says that the atoms in a molecule are joined in a definite order according to their valency, and that the properties of a substance depend on its compositio",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/106-alkanes": {
+			"title": "Alkanes",
+			"description": "Alkanes are hydrocarbons in which carbon atoms are joined only by single bonds. Their general formula is CₙH₂ₙ₊₂, and the simplest one is methane CH₄, the main part of natural gas.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/110-alkenes": {
+			"title": "Alkenes",
+			"description": "Alkenes are hydrocarbons with one double bond between two carbon atoms in an open chain. Their general formula is CₙH₂ₙ, and the simplest one is ethene (ethylene), CH₂=CH₂. One par",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/118-saturated-monohydric-alcohols": {
+			"title": "Saturated monohydric alcohols",
+			"description": "Saturated monohydric alcohols are organic substances in which one hydroxyl group –OH is attached to a chain of carbon atoms with single bonds only. The simplest are methanol CH₃–OH",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/126-carboxylic-acids": {
+			"title": "Carboxylic acids",
+			"description": "Carboxylic acids are organic substances whose molecules contain the carboxyl group –COOH. The simplest are methanoic (formic) acid HCOOH and ethanoic (acetic) acid CH₃COOH. Table v",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/146-oxidising-and-reducing-agents": {
+			"title": "Oxidising and reducing agents",
+			"description": "In redox reactions electrons pass from some particles to others, so oxidation numbers change. The substance that gives electrons is the reducing agent: it is oxidized. The substanc",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/164-metals-and-the-activity-series": {
+			"title": "Metals and the activity series",
+			"description": "Metals shine, conduct heat and electric current and can be forged. In reactions they give electrons, so they are reducing agents. The activity series lists metals from more active ",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

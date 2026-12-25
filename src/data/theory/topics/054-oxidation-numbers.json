@@ -1,0 +1,52 @@
+{
+	"n": 54,
+	"slug": "054-oxidation-numbers",
+	"title": {
+		"en": "Oxidation numbers",
+		"ua": "Ступінь окиснення"
+	},
+	"short": {
+		"en": "The oxidation number is the conditional charge that an atom in a compound would have if all the bonding electrons passed completely to the more electronegative atom. It can be positive, negative or zero. In water Hydrogen has +1 and Oxygen −2. The sum for all atoms of a neutral compound is zero: 2 · (+1) + (−2) = 0. This rule lets you find an unknown value from a formula.",
+		"ua": "Ступінь окиснення є умовним зарядом, який мав би атом у сполуці, якби всі електрони зв’язків повністю перейшли до більш електронегативного атома. Він буває додатним, від’ємним або нульовим. У воді Гідроген має +1, а Оксиген −2. Сума для всіх атомів нейтральної сполуки дорівнює нулю: 2 · (+1) + (−2) = 0. Це правило дає змогу знайти невідоме значення за формулою."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The oxidation number is a convenient way to keep count of electrons. With it you can write the formula of a compound, name it correctly, for example iron(II) oxide and iron(III) oxide, and later find which substance gives away electrons in a reaction and which takes them. It is a model: in covalent substances atoms do not have such full charges. It also helps to check a formula: if the sum of the values is not zero, the formula of the compound is written wrongly.",
+			"rules": "In a bond between different atoms the electrons are shifted to the more electronegative one, the one that attracts them more strongly. We imagine that they moved to it completely. The atom that took electrons gets a negative oxidation number, the atom that gave them away gets a positive one. The sign is written before the number: +2, −3. In the charge of an ion the sign comes after the number: Ca²⁺. For example, in hydrogen chloride HCl the pair is shifted to Chlorine, so Chlorine has −1 and Hydrogen +1. In the molecule Cl₂ the two atoms are equal, the pair is not shifted, and both have 0.",
+			"method": "In a simple substance the oxidation number is 0: H₂, O₂, Fe, S. Fluorine in compounds always has −1. Alkali metals have +1, Magnesium, Calcium and Barium +2, Aluminium +3. Oxygen usually has −2, but −1 in peroxides such as H₂O₂, and +2 in OF₂. Hydrogen usually has +1, but −1 in hydrides of metals, such as NaH. The sum in a compound is zero, and in a polyatomic ion it equals the charge of the ion. For many elements of main subgroups the highest oxidation number equals the group number, and the lowest one of a non-metal equals the group number minus 8. Oxygen and Fluorine do not follow the first rule. Many elements have several values: Ferrum +2 and +3, Copper +1 and +2, Sulfur −2, +4 and +6, Carbon from −4 to +4. That is why the value of such an element is written in the name, for example copper(II) oxide CuO and copper(I) oxide Cu₂O.",
+			"example": "To find an unknown value, first write the known oxidation numbers over the symbols. Multiply each by the number of atoms. Call the unknown x and make an equation: the sum equals zero or the charge of the ion. To write a formula from oxidation numbers, find the least common multiple of their absolute values and divide it by each of them: the results are the indices. The element with the positive value is usually written first.",
+			"mistakes": "Task: find the oxidation number of Manganese in K₂MnO₄. Solution: Potassium has +1, Oxygen −2. Equation: 2 · (+1) + x + 4 · (−2) = 0, so x − 6 = 0 and x = +6. Second task: write the formula of the oxide of Phosphorus(V). The values are +5 and −2, the least common multiple is 10, the indices are 10 : 5 = 2 and 10 : 2 = 5, so the formula is P₂O₅. Try it: find the oxidation number of Sulfur in SO₄²⁻. (Answer: +6.)",
+			"practice": "The oxidation number and the valency are not the same. Valency has no sign and shows the number of bonds. In the molecule N≡N the valency of Nitrogen is III, but its oxidation number is 0. The first common mistake is to forget to multiply by the index. The second is to set the sum in an ion equal to zero instead of its charge. The third is to give Oxygen −2 in peroxides too. In some substances the calculation gives a fraction, which is only an average value.",
+			"related": "Chemical formulas and valency (#12); Covalent bonding (#56); Ionic bonding (#58); Oxidising and reducing agents (#146)"
+		},
+		"ua": {
+			"idea": "Ступінь окиснення дає зручний спосіб рахувати електрони. За ним складають формули сполук, правильно називають речовини, наприклад ферум(II) оксид і ферум(III) оксид, а згодом визначають, яка речовина в реакції віддає електрони, а яка приймає. Це модель: у ковалентних речовинах атоми не мають таких повних зарядів. Він також допомагає перевірити формулу: якщо сума значень не дорівнює нулю, формулу сполуки записано неправильно.",
+			"rules": "У зв’язку між різними атомами електрони зміщені до більш електронегативного, тобто того, що притягує їх сильніше. Ми уявляємо, що вони перейшли до нього повністю. Атом, який прийняв електрони, отримує від’ємний ступінь окиснення, а той, що віддав, додатний. Знак пишуть перед числом: +2, −3. У заряді йона знак стоїть після числа: Ca²⁺. Наприклад, у гідроген хлориді HCl пара зміщена до Хлору, тому Хлор має −1, а Гідроген +1. У молекулі Cl₂ обидва атоми однакові, пара не зміщена, і кожен має 0.",
+			"method": "У простій речовині ступінь окиснення дорівнює 0: H₂, O₂, Fe, S. Флуор у сполуках завжди має −1. Лужні металічні елементи мають +1, Магній, Кальцій і Барій +2, Алюміній +3. Оксиген зазвичай має −2, але в пероксидах, як-от H₂O₂, −1, а в OF₂ +2. Гідроген зазвичай має +1, але в гідридах металічних елементів, наприклад NaH, −1. Сума в сполуці дорівнює нулю, а в багатоатомному йоні заряду йона. Для багатьох елементів головних підгруп найвищий ступінь окиснення дорівнює номеру групи, а найнижчий у неметалічного елемента номеру групи мінус 8. Оксиген і Флуор не підлягають першому з цих правил. Багато елементів мають кілька значень: Ферум +2 і +3, Купрум +1 і +2, Сульфур −2, +4 і +6, Карбон від −4 до +4. Тому значення для такого елемента вказують у назві, наприклад купрум(II) оксид CuO та купрум(I) оксид Cu₂O.",
+			"example": "Щоб знайти невідоме значення, спочатку підпишіть над символами відомі ступені окиснення. Кожен помножте на кількість атомів. Позначте невідомий через x і складіть рівняння: сума дорівнює нулю або заряду йона. Щоб скласти формулу за ступенями окиснення, знайдіть найменше спільне кратне їхніх модулів і поділіть його на кожен із них: отримаєте індекси. Елемент із додатним значенням зазвичай пишуть першим.",
+			"mistakes": "Завдання: визначте ступінь окиснення Мангану в K₂MnO₄. Розв’язання: Калій має +1, Оксиген −2. Рівняння: 2 · (+1) + x + 4 · (−2) = 0, звідси x − 6 = 0 і x = +6. Друге завдання: складіть формулу оксиду Фосфору(V). Значення +5 і −2, найменше спільне кратне 10, індекси 10 : 5 = 2 та 10 : 2 = 5, отже формула P₂O₅. Спробуйте самі: визначте ступінь окиснення Сульфуру в SO₄²⁻. (Відповідь: +6.)",
+			"practice": "Ступінь окиснення і валентність не те саме. Валентність не має знака й показує кількість зв’язків. У молекулі N≡N валентність Нітрогену III, а ступінь окиснення 0. Перша типова помилка: забути помножити на індекс. Друга: прирівняти суму в йоні до нуля, а не до його заряду. Третя: приписати Оксигену −2 і в пероксидах. Для деяких речовин розрахунок дає дробове число, яке є лише середнім значенням.",
+			"related": "Хімічна формула і валентність (#12); Ковалентний зв’язок (#56); Йонний зв’язок (#58); Окисники та відновники (#146)"
+		}
+	}
+}

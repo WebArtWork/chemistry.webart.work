@@ -1,0 +1,156 @@
+[
+	{
+		"id": "chemistry-first-steps",
+		"label": "Chemistry: first steps",
+		"labelUa": "Хімія: перші кроки",
+		"from": 1,
+		"to": 6
+	},
+	{
+		"id": "atoms-elements-and-substances",
+		"label": "Atoms, elements and substances",
+		"labelUa": "Атоми, елементи та речовини",
+		"from": 7,
+		"to": 16
+	},
+	{
+		"id": "mixtures",
+		"label": "Mixtures",
+		"labelUa": "Суміші",
+		"from": 17,
+		"to": 22
+	},
+	{
+		"id": "phenomena-and-chemical-equations",
+		"label": "Phenomena and chemical equations",
+		"labelUa": "Явища та хімічні рівняння",
+		"from": 23,
+		"to": 28
+	},
+	{
+		"id": "quantitative-laws-of-chemistry",
+		"label": "Quantitative laws of chemistry",
+		"labelUa": "Кількісні закони хімії",
+		"from": 29,
+		"to": 37
+	},
+	{
+		"id": "gases-around-us",
+		"label": "Gases around us",
+		"labelUa": "Гази довкілля",
+		"from": 38,
+		"to": 47
+	},
+	{
+		"id": "atomic-structure-and-the-periodic-law",
+		"label": "Atomic structure and the periodic law",
+		"labelUa": "Будова атома та періодичний закон",
+		"from": 48,
+		"to": 55
+	},
+	{
+		"id": "chemical-bonds-and-structure-of-substances",
+		"label": "Chemical bonds and structure of substances",
+		"labelUa": "Хімічний зв’язок і будова речовини",
+		"from": 56,
+		"to": 62
+	},
+	{
+		"id": "solutions",
+		"label": "Solutions",
+		"labelUa": "Розчини",
+		"from": 63,
+		"to": 70
+	},
+	{
+		"id": "electrolytes-and-reactions-in-solutions",
+		"label": "Electrolytes and reactions in solutions",
+		"labelUa": "Електроліти та реакції в розчинах",
+		"from": 71,
+		"to": 79
+	},
+	{
+		"id": "main-classes-of-inorganic-compounds",
+		"label": "Main classes of inorganic compounds",
+		"labelUa": "Основні класи неорганічних сполук",
+		"from": 80,
+		"to": 91
+	},
+	{
+		"id": "calculations-with-reaction-equations",
+		"label": "Calculations with reaction equations",
+		"labelUa": "Обчислення за хімічними рівняннями",
+		"from": 92,
+		"to": 99
+	},
+	{
+		"id": "structure-of-organic-compounds",
+		"label": "Structure of organic compounds",
+		"labelUa": "Будова органічних сполук",
+		"from": 100,
+		"to": 105
+	},
+	{
+		"id": "hydrocarbons",
+		"label": "Hydrocarbons",
+		"labelUa": "Вуглеводні",
+		"from": 106,
+		"to": 117
+	},
+	{
+		"id": "oxygen-containing-organic-compounds",
+		"label": "Oxygen-containing organic compounds",
+		"labelUa": "Оксигеновмісні органічні сполуки",
+		"from": 118,
+		"to": 132
+	},
+	{
+		"id": "nitrogen-containing-organic-compounds",
+		"label": "Nitrogen-containing organic compounds",
+		"labelUa": "Нітрогеновмісні органічні сполуки",
+		"from": 133,
+		"to": 138
+	},
+	{
+		"id": "synthetic-polymers",
+		"label": "Synthetic polymers",
+		"labelUa": "Синтетичні полімери",
+		"from": 139,
+		"to": 142
+	},
+	{
+		"id": "links-between-classes-of-organic-compounds",
+		"label": "Links between classes of organic compounds",
+		"labelUa": "Зв’язки між класами органічних речовин",
+		"from": 143,
+		"to": 145
+	},
+	{
+		"id": "redox-rate-and-equilibrium",
+		"label": "Redox, rate and equilibrium",
+		"labelUa": "Окисно-відновні реакції, швидкість і рівновага",
+		"from": 146,
+		"to": 153
+	},
+	{
+		"id": "non-metals",
+		"label": "Non-metals",
+		"labelUa": "Неметали",
+		"from": 154,
+		"to": 163
+	},
+	{
+		"id": "metals",
+		"label": "Metals",
+		"labelUa": "Метали",
+		"from": 164,
+		"to": 173
+	},
+	{
+		"id": "chemistry-and-human-progress",
+		"label": "Chemistry and human progress",
+		"labelUa": "Хімія і прогрес людства",
+		"from": 174,
+		"to": 177
+	}
+]

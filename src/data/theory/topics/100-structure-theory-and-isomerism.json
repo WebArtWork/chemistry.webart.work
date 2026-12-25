@@ -1,0 +1,52 @@
+{
+	"n": 100,
+	"slug": "100-structure-theory-and-isomerism",
+	"title": {
+		"en": "Structure theory and isomerism",
+		"ua": "Теорія будови органічних сполук та ізомерія"
+	},
+	"short": {
+		"en": "The theory of structure says that the atoms in a molecule are joined in a definite order according to their valency, and that the properties of a substance depend on its composition and on this order. Isomers are substances with the same molecular formula but different structure and properties. For example, C₂H₆O is both ethanol CH₃–CH₂–OH, a liquid, and dimethyl ether CH₃–O–CH₃, a gas at room temperature.",
+		"ua": "Теорія будови стверджує, що атоми в молекулі сполучені в певному порядку відповідно до їхньої валентності, а властивості речовини залежать від її складу та цього порядку. Ізомерами називають речовини з однаковою молекулярною формулою, але різною будовою та властивостями. Наприклад, C₂H₆O відповідає і етанолу CH₃–CH₂–OH, який є рідиною, і диметиловому етеру CH₃–O–CH₃, газу за кімнатної температури."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Millions of organic compounds are built mostly from a few elements. A molecular formula alone often cannot tell which substance we have. The theory of structure explains why, lets chemists predict the properties of a substance from its structure and plan the making of new ones. The main ideas of this theory were put forward by the chemist Alexander Butlerov in 1861. This matters in daily life too: ethanol is found in alcoholic drinks and disinfectants, while its isomer dimethyl ether is used in some aerosol sprays.",
+			"rules": "Atoms in a molecule are bonded in a definite order, according to valency. Carbon in organic compounds has valency four, hydrogen one, oxygen two. Carbon atoms can join into chains, straight or branched, and into rings, by single, double or triple bonds. Properties depend not only on which atoms are present and how many, but also on the order of bonding. Atoms in a molecule influence each other. The structure can be studied through the reactions of a substance. For example, in ethanol the oxygen atom affects the hydrogen atom joined to it, so this hydrogen can be replaced by sodium, unlike the hydrogens joined to carbon.",
+			"method": "A structural formula shows the order of bonds; a condensed one is written in one line, such as CH₃–CH₂–CH₃. Homologs are substances of the same class with similar structure and chemical properties that differ by one or several CH₂ groups, such as CH₄ and C₂H₆. Together they form a homologous series. Isomers have the same molecular formula but different structure. Structural isomers differ in the order of bonding: butane and isobutane (2-methylpropane), both C₄H₁₀. Methane, ethane and propane have no isomers. Pentane C₅H₁₂ has three isomers. Isomers differ in physical properties too: butane boils at about −0.5 °C and isobutane at about −12 °C. The isomers of pentane are pentane, 2-methylbutane and 2,2-dimethylpropane.",
+			"example": "To tell isomers from homologs, first write the molecular formulas. Equal formulas with a different structure mean isomers. Formulas that differ by CH₂ (or several of them) with a similar structure mean homologs. To check whether two records are different substances, trace the longest carbon chain and see where the branches or groups stand: bending or turning a chain on paper does not create a new substance. Always check that every carbon has four bonds. To find all isomers of a small alkane, start with the straight chain, then make the main chain one atom shorter and attach the branch to inner atoms, then shorten it again.",
+			"mistakes": "Task: which of the substances is an isomer of butane CH₃–CH₂–CH₂–CH₃: CH₃–CH(CH₃)–CH₃, CH₃–CH₂–CH₃ or CH₃–CH₂–CH₂–CH₂–CH₃? Solution: butane is C₄H₁₀. The first substance has the chain branched and the formula C₄H₁₀, so it is an isomer. The second is C₃H₈ and the third C₅H₁₂, so they are homologs of butane. Answer: CH₃–CH(CH₃)–CH₃. Try it: are ethanol and dimethyl ether isomers? (Answer: yes, both are C₂H₆O but the order of atoms differs.)",
+			"practice": "Isomers of one class have similar chemical properties, but isomers from different classes, such as ethanol and dimethyl ether, behave very differently: ethanol reacts with sodium, the ether does not. A common mistake is to count the same molecule drawn with a bent chain as a new isomer. Another is to confuse homologs with isomers. A third is to think that any substances differing by CH₂ are homologs, even from different classes: they must have a similar structure.",
+			"related": "Alkanes (#106); Covalent bonding (#56); Saturated monohydric alcohols (#118); Alkenes (#110)"
+		},
+		"ua": {
+			"idea": "Мільйони органічних сполук побудовані переважно з кількох елементів. Сама молекулярна формула часто не каже, яка перед нами речовина. Теорія будови пояснює чому, дає змогу передбачати властивості речовини за її будовою та планувати добування нових. Основні положення цієї теорії висунув хімік Олександр Бутлеров у 1861 році. Це важливо й у побуті: етанол входить до складу спиртних напоїв і дезінфекційних засобів, а його ізомер диметиловий етер використовують у деяких аерозольних балончиках.",
+			"rules": "Атоми в молекулі сполучені в певній послідовності відповідно до валентності. Карбон в органічних сполуках чотиривалентний, Гідроген одновалентний, Оксиген двовалентний. Атоми Карбону можуть сполучатися в ланцюги, прямі чи розгалужені, та в цикли простими, подвійними або потрійними зв’язками. Властивості залежать не лише від того, які атоми й скільки їх, а й від порядку сполучення. Атоми в молекулі впливають один на одного. Будову речовини можна вивчити за її реакціями. Наприклад, в етанолі атом Оксигену впливає на сполучений з ним атом Гідрогену, тому саме цей атом може заміщуватися на Натрій, на відміну від атомів Гідрогену біля Карбону.",
+			"method": "Структурна формула показує порядок зв’язків, а скорочену записують в один рядок, наприклад CH₃–CH₂–CH₃. Гомологи є речовинами одного класу зі схожою будовою та хімічними властивостями, які відрізняються на одну чи кілька груп CH₂, як CH₄ і C₂H₆. Разом вони утворюють гомологічний ряд. Ізомери мають однакову молекулярну формулу, але різну будову. Структурні ізомери відрізняються порядком сполучення атомів: бутан та ізобутан (2-метилпропан), обидва C₄H₁₀. Метан, етан і пропан ізомерів не мають. Пентан C₅H₁₂ має три ізомери. Ізомери відрізняються і фізичними властивостями: бутан кипить приблизно за −0,5 °C, а ізобутан приблизно за −12 °C. Ізомерами пентану є пентан, 2-метилбутан і 2,2-диметилпропан.",
+			"example": "Щоб відрізнити ізомери від гомологів, спочатку запишіть молекулярні формули. Однакові формули за різної будови означають ізомери. Формули, що відрізняються на групу CH₂ (або кілька) за схожої будови, означають гомологи. Щоб перевірити, чи два записи позначають різні речовини, простежте найдовший карбоновий ланцюг і подивіться, де стоять відгалуження чи групи: згинання або повертання ланцюга на папері нової речовини не створює. Завжди перевіряйте, що кожен Карбон має чотири зв’язки. Щоб знайти всі ізомери невеликого алкану, почніть із прямого ланцюга, потім скоротіть головний ланцюг на один атом і приєднуйте відгалуження до внутрішніх атомів, далі скоротіть ще раз.",
+			"mistakes": "Завдання: яка з речовин є ізомером бутану CH₃–CH₂–CH₂–CH₃: CH₃–CH(CH₃)–CH₃, CH₃–CH₂–CH₃ чи CH₃–CH₂–CH₂–CH₂–CH₃? Розв’язання: бутан має формулу C₄H₁₀. Перша речовина має розгалужений ланцюг і формулу C₄H₁₀, отже це ізомер. Друга є C₃H₈, а третя C₅H₁₂, тому це гомологи бутану. Відповідь: CH₃–CH(CH₃)–CH₃. Спробуйте самі: чи є етанол і диметиловий етер ізомерами? (Відповідь: так, обидва мають формулу C₂H₆O, але порядок сполучення атомів різний.)",
+			"practice": "Ізомери одного класу мають схожі хімічні властивості, а ізомери різних класів, як етанол і диметиловий етер, поводяться зовсім по-різному: етанол реагує з натрієм, а етер ні. Часта помилка: вважати новим ізомером ту саму молекулу, записану із зігнутим ланцюгом. Інша помилка: плутати гомологи з ізомерами. Третя: вважати гомологами будь-які речовини, що відрізняються на CH₂, навіть із різних класів, хоча їхня будова має бути схожою.",
+			"related": "Алкани (#106); Ковалентний зв’язок (#56); Насичені одноатомні спирти (#118); Алкени (#110)"
+		}
+	}
+}

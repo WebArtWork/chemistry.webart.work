@@ -1,0 +1,52 @@
+{
+	"n": 106,
+	"slug": "106-alkanes",
+	"title": {
+		"en": "Alkanes",
+		"ua": "Алкани"
+	},
+	"short": {
+		"en": "Alkanes are hydrocarbons in which carbon atoms are joined only by single bonds. Their general formula is CₙH₂ₙ₊₂, and the simplest one is methane CH₄, the main part of natural gas. Alkanes burn, giving carbon dioxide and water, and give out much heat: CH₄ + 2O₂ → CO₂ + 2H₂O. In light, they also undergo substitution with chlorine.",
+		"ua": "Алкани є вуглеводнями, в яких атоми Карбону сполучені лише простими зв’язками. Їхня загальна формула CₙH₂ₙ₊₂, а найпростіший алкан метан CH₄ є головною частиною природного газу. Алкани горять, утворюючи вуглекислий газ і воду, і виділяють багато теплоти: CH₄ + 2O₂ → CO₂ + 2H₂O. На світлі вони також вступають у реакції заміщення з хлором."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Alkanes are the main part of natural gas and oil, from which fuels are made. Methane burns in a kitchen stove, a propane-butane mixture fills gas cylinders, and liquid alkanes are part of gasoline. They are also raw materials for the chemical industry. Knowing their composition and reactions helps you solve tasks about fuels and safety.",
+			"rules": "An alkane molecule contains only carbon and hydrogen, and all bonds are single. Every carbon atom has four bonds, so the molecule holds as much hydrogen as possible. Such hydrocarbons are called saturated. Because no multiple bonds are present, alkanes do not add other atoms. Their typical reactions are combustion and substitution, in which a hydrogen atom is replaced by another atom. In condensed form ethane is CH₃–CH₃ and propane is CH₃–CH₂–CH₃.",
+			"method": "The general formula is CₙH₂ₙ₊₂, where n is the number of carbon atoms. The first ten names: methane CH₄, ethane C₂H₆, propane C₃H₈, butane C₄H₁₀, pentane C₅H₁₂, hexane C₆H₁₄, heptane C₇H₁₆, octane C₈H₁₈, nonane C₉H₂₀, decane C₁₀H₂₂. Neighbors in the series differ by a CH₂ group, so they are homologs. At standard conditions the first four are gases, and pentane to decane are liquids. Alkanes barely dissolve in water and are lighter than it. They do not decolorize bromine water under ordinary conditions. Starting from butane, alkanes have structural isomers. Oil is a mixture of many hydrocarbons, among them alkanes.",
+			"example": "To find a formula, substitute n into CₙH₂ₙ₊₂. To find n from the relative molecular mass, solve 14n + 2 = Mr, since carbon is 12 and hydrogen 1. For combustion, balance carbon first, then hydrogen, and oxygen last: CₙH₂ₙ₊₂ burns to n molecules of CO₂ and n + 1 molecules of water. For gases, the volumes in an equation relate as the coefficients. For substitution by chlorine, write one chlorine replacing one hydrogen and HCl as the second product. For example, for ethane: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. If the number of oxygen atoms on the right is odd, double all coefficients.",
+			"mistakes": "Task: an alkane has a relative molecular mass of 58. Name it and find how many liters of oxygen are needed to burn 2 L of it (volumes measured under the same conditions). Solution: 14n + 2 = 58, n = 4, so it is butane C₄H₁₀. Equation: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. The volume ratio is 2 : 13, so 2 L of butane need 13 L of oxygen. Answer: butane, 13 L. Try it: how many liters of oxygen are needed to burn 3 L of methane? (Answer: 6 L.)",
+			"practice": "When oxygen is lacking, combustion is incomplete and carbon monoxide CO or soot forms; CO is poisonous and has no smell. Methane mixed with air can explode, so household gas is given a smell to reveal a leak. With chlorine in light, methane can exchange its hydrogens one by one: CH₃Cl, CH₂Cl₂, CHCl₃, CCl₄, and a mixture usually forms. Common mistakes are using CₙH₂ₙ (that is the formula of alkenes), writing an addition reaction for alkanes, and forgetting HCl in substitution. If you smell gas, do not switch on lights or light a flame, open the windows, leave the room and tell an adult.",
+			"related": "Structure theory and isomerism (#100); Alkenes (#110); Calculations with reaction equations (#92)"
+		},
+		"ua": {
+			"idea": "Алкани є головною частиною природного газу та нафти, з яких добувають пальне. Метан горить у кухонній плиті, суміш пропану й бутану заповнює газові балони, а рідкі алкани входять до складу бензину. Вони також є сировиною для хімічної промисловості. Знання їхнього складу та реакцій допомагає розв’язувати задачі про пальне й безпеку.",
+			"rules": "Молекула алкану містить лише Карбон і Гідроген, і всі зв’язки в ній прості. Кожен атом Карбону має чотири зв’язки, тому молекула містить найбільшу можливу кількість Гідрогену. Такі вуглеводні називають насиченими. Оскільки кратних зв’язків немає, алкани не приєднують інших атомів. Для них типові горіння та заміщення, під час якого атом Гідрогену замінюється іншим атомом. У скороченій формі етан записують як CH₃–CH₃, а пропан як CH₃–CH₂–CH₃.",
+			"method": "Загальна формула CₙH₂ₙ₊₂, де n кількість атомів Карбону. Перші десять назв: метан CH₄, етан C₂H₆, пропан C₃H₈, бутан C₄H₁₀, пентан C₅H₁₂, гексан C₆H₁₄, гептан C₇H₁₆, октан C₈H₁₈, нонан C₉H₂₀, декан C₁₀H₂₂. Сусідні члени ряду відрізняються на групу CH₂, тому є гомологами. За нормальних умов перші чотири є газами, а від пентану до декану рідинами. Алкани майже не розчиняються у воді й легші за неї. За звичайних умов вони не знебарвлюють бромну воду. Починаючи з бутану, алкани мають структурні ізомери. Нафта є сумішшю багатьох вуглеводнів, серед яких є алкани.",
+			"example": "Щоб скласти формулу, підставте n у CₙH₂ₙ₊₂. Щоб знайти n за відносною молекулярною масою, розв’яжіть рівняння 14n + 2 = Mr, бо Карбон 12, а Гідроген 1. Під час горіння спочатку зрівняйте Карбон, потім Гідроген, а Оксиген наприкінці: з CₙH₂ₙ₊₂ утворюється n молекул CO₂ та n + 1 молекула води. Для газів об’єми в рівнянні відносяться як коефіцієнти. Для заміщення хлором запишіть, що один атом Хлору замінює один атом Гідрогену, а другим продуктом є HCl. Наприклад, для етану: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. Якщо кількість атомів Оксигену справа непарна, подвойте всі коефіцієнти.",
+			"mistakes": "Завдання: відносна молекулярна маса алкану 58. Назвіть його та знайдіть, скільки літрів кисню потрібно для спалювання 2 л цього газу (об’єми виміряні за однакових умов). Розв’язання: 14n + 2 = 58, n = 4, отже це бутан C₄H₁₀. Рівняння: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. Співвідношення об’ємів 2 : 13, тому для 2 л бутану треба 13 л кисню. Відповідь: бутан, 13 л. Спробуйте самі: скільки літрів кисню треба для спалювання 3 л метану? (Відповідь: 6 л.)",
+			"practice": "Якщо кисню бракує, горіння неповне й утворюється чадний газ CO або сажа; CO отруйний і не має запаху. Суміш метану з повітрям може вибухнути, тому в побутовий газ додають речовину із запахом, щоб помітити витік. На світлі метан може замінювати атоми Гідрогену на Хлор один за одним: CH₃Cl, CH₂Cl₂, CHCl₃, CCl₄, і зазвичай утворюється суміш. Типові помилки: брати формулу CₙH₂ₙ (це формула алкенів), записувати для алканів реакцію приєднання та забувати HCl під час заміщення. Якщо відчули запах газу, не вмикайте світло й не запалюйте вогонь, відчиніть вікна, вийдіть із приміщення та повідомте дорослих.",
+			"related": "Теорія будови органічних сполук та ізомерія (#100); Алкени (#110); Обчислення за хімічними рівняннями (#92)"
+		}
+	}
+}
