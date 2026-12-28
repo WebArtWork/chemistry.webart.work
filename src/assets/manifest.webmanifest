@@ -1,13 +1,20 @@
 {
-  "background_color": "#282828",
+  "background_color": "#131e30",
   "icons": [
     {
-      "src": "/logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ],
   "name": "Chemistry",
-  "short_name": "Chemistry"
+  "short_name": "Chemistry",
+  "theme_color": "#2455a6"
 }
